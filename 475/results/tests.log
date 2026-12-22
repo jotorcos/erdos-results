@@ -1,0 +1,14 @@
+test_complete (test_dense.DenseTests.test_complete) ... ok
+test_duplicate_scaled_orbit (test_dense.DenseTests.test_duplicate_scaled_orbit) ... ok
+test_missing (test_dense.DenseTests.test_missing) ... ok
+test_wrong_order (test_dense.DenseTests.test_wrong_order) ... ok
+test_corruption (test_dense_stream.DenseStreamTests.test_corruption) ... ok
+test_duplicate (test_dense_stream.DenseStreamTests.test_duplicate) ... ok
+test_truncation (test_dense_stream.DenseStreamTests.test_truncation) ... ok
+test_valid (test_dense_stream.DenseStreamTests.test_valid) ... ok
+test_wrong_range (test_dense_stream.DenseStreamTests.test_wrong_range) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.061s
+
+OK

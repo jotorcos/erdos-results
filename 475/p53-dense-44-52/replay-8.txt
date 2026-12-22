@@ -1,0 +1,12 @@
+{
+  "prime": 53,
+  "min_size": 44,
+  "max_size": 44,
+  "verified_witnesses": 14472178,
+  "covered_sets": 752538150,
+  "by_size": {
+    "44": {"sets": 752538150, "orbits": 14472178}
+  }
+}
+missing=8 size=44 witnessed=14472178 skipped_noncanonical=738065972 unresolved=0 max_final_attempt_nodes=15685 seconds=102.687
+fbe0ec84044be45f13603e330d833ae791599e195806ae2af735228a3962db5a  -

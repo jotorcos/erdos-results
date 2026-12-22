@@ -1,5 +1,8 @@
 # Erdős results
 
-This repository organizes release-approved results by problem number. Existing public releases and their review links remain intact in [erdos-475-results](https://github.com/jotorcos/erdos-475-results); that repository is the permanent citation archive.
+Public MathMining results organized by problem. This repository contains only results previously released with the author's permission. The historical [erdos-475-results](https://github.com/jotorcos/erdos-475-results) remains intact, including every external review link.
 
-New unpublished research belongs in the separate private research repository.
+- [#475 results](475/README.md): p47 verification, p−4/p−5 proof, p53 layers. See [archive manifest](475/ARCHIVE.md).
+- No #585 results have been released.
+
+No new mathematical claims are published by this migration.

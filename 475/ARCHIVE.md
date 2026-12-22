@@ -1,0 +1,3 @@
+# Historical archive
+
+Copied from [source commit 35c92d46f03676a0cf794d3f8abd451bd35170e4](https://github.com/jotorcos/erdos-475-results/tree/35c92d46f03676a0cf794d3f8abd451bd35170e4). 24 files are byte-identical to their source blobs. The large p47 certificate remains available at [the original archive](https://github.com/jotorcos/erdos-475-results/blob/35c92d46f03676a0cf794d3f8abd451bd35170e4/results/p47-dense.tsv.gz) (Git blob a5ec4262797d5246168eb3629723a3d1df2233b2, 9,354,055 bytes). Download that file to results/p47-dense.tsv.gz to reproduce the old checks, or use the unchanged original repo. External verdict links and original history remain unchanged.

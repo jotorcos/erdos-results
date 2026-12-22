@@ -1,0 +1,11 @@
+{
+  "prime": 47,
+  "min_size": 38,
+  "max_size": 39,
+  "verified_witnesses": 6836225,
+  "covered_sets": 314457495,
+  "by_size": {
+    "38": {"sets": 260932815, "orbits": 5672645},
+    "39": {"sets": 53524680, "orbits": 1163580}
+  }
+}

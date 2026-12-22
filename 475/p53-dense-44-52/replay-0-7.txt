@@ -1,0 +1,38 @@
+{
+  "prime": 53,
+  "min_size": 46,
+  "max_size": 52,
+  "verified_witnesses": 447206,
+  "covered_sets": 23251684,
+  "by_size": {
+    "46": {"sets": 20358520, "orbits": 391560},
+    "47": {"sets": 2598960, "orbits": 49980},
+    "48": {"sets": 270725, "orbits": 5213},
+    "49": {"sets": 22100, "orbits": 425},
+    "50": {"sets": 1326, "orbits": 26},
+    "51": {"sets": 52, "orbits": 1},
+    "52": {"sets": 1, "orbits": 1}
+  }
+}
+{
+  "prime": 53,
+  "min_size": 45,
+  "max_size": 45,
+  "verified_witnesses": 2572780,
+  "covered_sets": 133784560,
+  "by_size": {
+    "45": {"sets": 133784560, "orbits": 2572780}
+  }
+}
+missing=0 size=52 witnessed=1 skipped_noncanonical=0 unresolved=0 max_final_attempt_nodes=5116 seconds=0.000374175
+missing=1 size=51 witnessed=1 skipped_noncanonical=51 unresolved=0 max_final_attempt_nodes=659 seconds=3.2468e-05
+missing=2 size=50 witnessed=26 skipped_noncanonical=1300 unresolved=0 max_final_attempt_nodes=25674 seconds=0.00248444
+missing=3 size=49 witnessed=425 skipped_noncanonical=21675 unresolved=0 max_final_attempt_nodes=9962 seconds=0.0118552
+missing=4 size=48 witnessed=5213 skipped_noncanonical=265512 unresolved=0 max_final_attempt_nodes=9842 seconds=0.0760265
+missing=5 size=47 witnessed=49980 skipped_noncanonical=2548980 unresolved=0 max_final_attempt_nodes=9541 seconds=0.554277
+missing=6 size=46 witnessed=391560 skipped_noncanonical=19966960 unresolved=0 max_final_attempt_nodes=20071 seconds=3.3073
+missing=7 size=45 witnessed=2572780 skipped_noncanonical=131211780 unresolved=0 max_final_attempt_nodes=46132 seconds=22.9358
+e8588d929a6d6280cd0c46a69891d15a97f3e67e2d753e1f853377ec0d98aeb3  -
+
+SHA256 weights 0–6: 61523ab1f163755d0bf82dc64e0a15fd61d437d72a6a2d5cd9907d210b9cd6ed
+Zero-weight negative controls: valid accepted; missing row rejected; repeated residue rejected; duplicate record rejected.

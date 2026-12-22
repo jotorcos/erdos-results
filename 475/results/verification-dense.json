@@ -1,0 +1,37 @@
+{
+  "prime": 47,
+  "min_size": 40,
+  "max_size": 46,
+  "verified_witnesses": 237372,
+  "covered_sets": 10917020,
+  "by_size": {
+    "40": {
+      "sets": 9366819,
+      "orbits": 203665
+    },
+    "41": {
+      "sets": 1370754,
+      "orbits": 29799
+    },
+    "42": {
+      "sets": 163185,
+      "orbits": 3553
+    },
+    "43": {
+      "sets": 15180,
+      "orbits": 330
+    },
+    "44": {
+      "sets": 1035,
+      "orbits": 23
+    },
+    "45": {
+      "sets": 46,
+      "orbits": 1
+    },
+    "46": {
+      "sets": 1,
+      "orbits": 1
+    }
+  }
+}

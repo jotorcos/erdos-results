@@ -1,0 +1,7 @@
+missing=0 size=46 witnessed=1 skipped_noncanonical=0 unresolved=0 max_final_attempt_nodes=1387 seconds=3.2057e-05
+missing=1 size=45 witnessed=1 skipped_noncanonical=45 unresolved=0 max_final_attempt_nodes=843 seconds=6.7209e-05
+missing=2 size=44 witnessed=23 skipped_noncanonical=1012 unresolved=0 max_final_attempt_nodes=8615 seconds=0.00195735
+missing=3 size=43 witnessed=330 skipped_noncanonical=14850 unresolved=0 max_final_attempt_nodes=4325 seconds=0.00346932
+missing=4 size=42 witnessed=3553 skipped_noncanonical=159632 unresolved=0 max_final_attempt_nodes=8166 seconds=0.0284414
+missing=5 size=41 witnessed=29799 skipped_noncanonical=1340955 unresolved=0 max_final_attempt_nodes=9297 seconds=0.200492
+missing=6 size=40 witnessed=203665 skipped_noncanonical=9163154 unresolved=0 max_final_attempt_nodes=9922 seconds=1.11304
