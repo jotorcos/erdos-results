@@ -1,0 +1,13 @@
+{"mod":23,"A":[1,2,3,4,11,12,16,21,22],"q":[1,11,21,16,22,12,4,2,3],"atoms":[48,75,76,130,257,388],"targets":[],"order":[48,130,257,388,76,75],"half":false}
+{"mod":251,"A":[68,227,72,239,122,197,108,203,212,161,164,235],"q":[68,239,122,72,197,227,235,212,164,108,203,161],"atoms":[134,348,622,1380,2715,3473,3747,3961],"targets":[],"order":[1380,134,622,348,3473],"half":true}
+{"mod":10007,"A":[1,2,4,8,9992,100,200,400,800,8507],"q":[1,2,4,8507,800,9992,8,100,200,400],"atoms":[31,992],"targets":[],"order":[992,31],"half":true}
+{"mod":101,"A":[4,59,62,49,76,79,58,53,20,35],"q":[62,49,59,4,79,58,53,35,20,76],"atoms":[159,409,517,876],"targets":[147,506,614,864],"order":[614,517,864,409,147],"half":false}
+{"mod":101,"n":10,"xor":false,"nz":false,"candidates":911,"eligible":290,"half":64}
+{"mod":251,"n":12,"xor":false,"nz":false,"candidates":952,"eligible":94,"half":23}
+{"mod":1009,"n":14,"xor":false,"nz":false,"candidates":986,"eligible":171,"half":51}
+{"mod":64,"n":10,"xor":false,"nz":false,"candidates":858,"eligible":43,"half":6}
+{"mod":64,"n":10,"xor":true,"nz":false,"candidates":860,"eligible":0,"half":0}
+{"mod":101,"n":10,"xor":false,"nz":true,"candidates":1000,"eligible":13,"half":0}
+{"mod":251,"n":10,"xor":false,"nz":true,"candidates":1000,"eligible":411,"half":0}
+{"mod":1009,"n":12,"xor":false,"nz":true,"candidates":1000,"eligible":576,"half":0}
+{"mod":10007,"n":14,"xor":false,"nz":true,"candidates":1000,"eligible":972,"half":0}

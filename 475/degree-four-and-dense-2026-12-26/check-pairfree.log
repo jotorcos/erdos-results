@@ -1,0 +1,10 @@
+{"d":4,"threshold":20,"lastFail":19,"worst_ppb":933436534,"at":20,"rows":2028}
+{"d":5,"threshold":26,"lastFail":25,"worst_ppb":966906718,"at":26,"rows":2022}
+{"d":6,"threshold":37,"lastFail":36,"worst_ppb":889126519,"at":37,"rows":2011}
+{"d":7,"threshold":49,"lastFail":48,"worst_ppb":829198286,"at":49,"rows":1999}
+{"d":8,"threshold":67,"lastFail":66,"worst_ppb":901125592,"at":72,"rows":1981}
+{"d":9,"threshold":103,"lastFail":102,"worst_ppb":873565260,"at":108,"rows":1945}
+{"d":10,"threshold":175,"lastFail":174,"worst_ppb":951593986,"at":180,"rows":1873}
+{"d":11,"threshold":421,"lastFail":420,"worst_ppb":935109426,"at":426,"rows":1627}
+{"d":11,"tailStart":2048,"tailUpperPPB":34835815}
+{"d":12,"tailStart":131072,"tailUpperPPB":56016967}
