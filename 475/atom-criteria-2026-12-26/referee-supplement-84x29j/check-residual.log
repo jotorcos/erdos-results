@@ -1,0 +1,10 @@
+{"edges":18,"byQ":[{"matchings":1,"max2":36,"min2":36},{"matchings":9,"max2":40,"min2":40},{"matchings":18,"max2":40,"min2":40},{"matchings":6,"max2":36,"min2":36}]}
+d1 bound 161/162
+{"k":2,"permutations":2,"last_two":1,"regular_two_directed_edges":0,"residual_last_and_edge":0}
+{"k":3,"permutations":6,"last_two":1,"regular_two_directed_edges":0,"residual_last_and_edge":1}
+{"k":4,"permutations":24,"last_two":2,"regular_two_directed_edges":2,"residual_last_and_edge":2}
+{"k":5,"permutations":120,"last_two":6,"regular_two_directed_edges":6,"residual_last_and_edge":6}
+{"k":6,"permutations":720,"last_two":24,"regular_two_directed_edges":24,"residual_last_and_edge":24}
+{"k":7,"permutations":5040,"last_two":120,"regular_two_directed_edges":120,"residual_last_and_edge":120}
+{"k":8,"permutations":40320,"last_two":720,"regular_two_directed_edges":720,"residual_last_and_edge":720}
+d>=2 bounds equivalent to positive 4d^2-4d+5 and 4d^2-6d+6; numeric controls 2..1000 pass
