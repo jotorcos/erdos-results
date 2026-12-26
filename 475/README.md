@@ -115,3 +115,7 @@ PARTIAL: Exhaustive constructive computational verification for p=47,
 ## Structural criteria (26 December 2026)
 
 [Analytic proof and checks: minimal zero-sum atom criteria](atom-criteria-2026-12-26/README.md). Arbitrary cardinality under stated structural hypotheses; independent internal AI-assisted review, external review pending. Not the unrestricted conjecture.
+
+
+## Linear-atom residual attachment (26 December 2026)
+[Strong residual theorem, arbitrary native atom sizes and exact symbolic certificate](atom-residual-2026-12-26/README.md). Extension of the structural criteria above, with relaxed residual occupancy; independent internal review, external verdict pending.

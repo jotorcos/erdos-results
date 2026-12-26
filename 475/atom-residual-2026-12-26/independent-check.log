@@ -1,0 +1,5 @@
+{"k":2,"m":4,"paths":8,"steps":3,"max":1,"aborted":false,"exceptions":0}
+{"k":3,"m":24,"paths":48,"steps":32,"max":4,"aborted":false,"exceptions":8}
+{"k":4,"m":80,"paths":384,"steps":61,"max":4,"aborted":false,"exceptions":8}
+{"k":5,"m":200,"paths":3840,"steps":135,"max":4,"aborted":false,"exceptions":0}
+{"k":6,"m":420,"paths":46080,"steps":305,"max":5,"aborted":false,"exceptions":0}
