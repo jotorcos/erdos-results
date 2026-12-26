@@ -1,0 +1,5 @@
+{"k":2,"events":20,"paths":8,"steps":22,"max":3,"exceptions":0,"doublePrunes":0,"status":"CLOSED"}
+{"k":3,"events":58,"paths":48,"steps":418,"max":6,"exceptions":0,"doublePrunes":0,"status":"CLOSED"}
+{"k":4,"events":128,"paths":384,"steps":1434,"max":7,"exceptions":12,"doublePrunes":0,"status":"CLOSED"}
+{"k":5,"events":250,"paths":3840,"steps":4587,"max":7,"exceptions":0,"doublePrunes":22,"status":"CLOSED"}
+{"k":6,"events":452,"paths":46080,"steps":17227,"max":7,"exceptions":0,"doublePrunes":71,"status":"CLOSED"}
