@@ -1,0 +1,8 @@
+3 global_atoms 1 {'deg2': 3, 'linear_zero': 1, 'mixed_linear': 0, 'bounded_zero': 0, 'residual_d1': 2, 'residual_d2': 0}
+5 global_atoms 2 {'deg2': 15, 'linear_zero': 3, 'mixed_linear': 0, 'bounded_zero': 0, 'residual_d1': 4, 'residual_d2': 4}
+7 global_atoms 5 {'deg2': 63, 'linear_zero': 9, 'mixed_linear': 1, 'bounded_zero': 2, 'residual_d1': 6, 'residual_d2': 6}
+9 global_atoms 12 {'deg2': 228, 'linear_zero': 28, 'mixed_linear': 9, 'bounded_zero': 8, 'residual_d1': 20, 'residual_d2': 8}
+11 global_atoms 27 {'deg2': 737, 'linear_zero': 67, 'mixed_linear': 25, 'bounded_zero': 22, 'residual_d1': 50, 'residual_d2': 10}
+13 global_atoms 58 {'deg2': 2173, 'linear_zero': 160, 'mixed_linear': 71, 'bounded_zero': 56, 'residual_d1': 132, 'residual_d2': 12}
+15 global_atoms 115 {'deg2': 5766, 'linear_zero': 376, 'mixed_linear': 189, 'bounded_zero': 136, 'residual_d1': 310, 'residual_d2': 14}
+17 global_atoms 232 {'deg2': 14406, 'linear_zero': 818, 'mixed_linear': 436, 'bounded_zero': 304, 'residual_d1': 656, 'residual_d2': 16}

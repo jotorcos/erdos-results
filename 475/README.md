@@ -110,3 +110,8 @@ included in this public material.
 
 PARTIAL: Exhaustive constructive computational verification for p=47,
 38 <= |A| <= 46, with independently checkable full coverage.
+
+
+## Structural criteria (26 December 2026)
+
+[Analytic proof and checks: minimal zero-sum atom criteria](atom-criteria-2026-12-26/README.md). Arbitrary cardinality under stated structural hypotheses; independent internal AI-assisted review, external review pending. Not the unrestricted conjecture.
