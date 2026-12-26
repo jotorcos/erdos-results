@@ -1,6 +1,6 @@
 # Structural criteria for Graham orderings via minimal zero-sum atoms
 
-Josep Tormo Costa, MathMining, 26 December 2026, version 1.0. AI-assisted research (ChatGPT and Claude; independently reviewed internally). Submitted as **partial research towards Erdős #475**; not an unrestricted solution. [External review 84X29J: PARTIAL](https://erdosproblemaday.com/submission/84x29j), 26 December 2026. The review found no error in the checked portions and reran the regression script; the case analysis of §4 and probability counts in §6 await full referee verification.
+Josep Tormo Costa, MathMining, 26 December 2026, version 1.0. AI-assisted research (ChatGPT and Claude; independently reviewed internally). Submitted as **partial research towards Erdős #475**; not an unrestricted solution. [External review 84X29J](https://erdosproblemaday.com/submission/84x29j): **VERIFIED** per the reviewer's dated update of 26 December 2026, following the initial PARTIAL verdict. The verification concerns the three sufficient structural criteria as stated, not unrestricted #475. Public page synchronization has not been independently confirmed.
 
 [Read the complete analytic proof](proof.md).
 
@@ -15,4 +15,4 @@ SHA-256 of exact files is recorded in [SHA256SUMS](SHA256SUMS). Cite this versio
 
 [Typesetting erratum](ERRATA.md): one missing LaTeX backslash, no change to mathematical claims or submitted source.
 
-[Referee supplement, 26 December](referee-supplement-84x29j/README.md): worked collision and sign examples, proof that the potential disjoint nonpair event is impossible under injective doubling, and independent re-derivation and exact checks of the §6 counts, notably 161/162. The original submitted files and hashes are unchanged; no upgraded external verdict is claimed.
+[Referee supplement, 26 December](referee-supplement-84x29j/README.md): worked collision and sign examples, proof that the potential disjoint nonpair event is impossible under injective doubling, and independent re-derivation and exact checks of the §6 counts, notably 161/162. The original submitted files and hashes remain unchanged. The dated supplement preserves the initial PARTIAL context; the subsequent VERIFIED verdict supersedes that status.
