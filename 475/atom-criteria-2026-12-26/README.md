@@ -12,3 +12,5 @@ Main results, for distinct nonzero finite sets:
 All hypotheses are explicit, with no cardinality limit; none is asserted for all sets. The proof does not depend on computation. For finite regression tests: `python3 check.py` (see [recorded output](check.log)); tests are not a proof of the general statements. See §7 of the manuscript for prior art, scope and AI disclosure. No claim of absolute priority.
 
 SHA-256 of exact files is recorded in [SHA256SUMS](SHA256SUMS). Cite this version via the repository commit.
+
+[Typesetting erratum](ERRATA.md): one missing LaTeX backslash, no change to mathematical claims or submitted source.
