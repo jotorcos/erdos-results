@@ -1,0 +1,12 @@
+// Finite diagnostics for endpoint sampling. No dependencies; deterministic xorshift32.
+let seed=20261226;
+function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return (seed>>>0)%n}
+function perm(a){let A=a.slice(),res=[];while(A.length)res.push(...A.splice(rnd(A.length),1));return res}
+function avoid(a,r){let J=2*r,A=a.slice(),s=A.reduce((x,y)=>x+y,0n),P=[0n],L=[],R=[],p=0n,q=0n;for(let i=0;i<J;i++){let choices=[];A.forEach((v,j)=>{if(p+v!==s)choices.push(j)});if(!choices.length)throw Error('empty left');let j=choices[rnd(choices.length)],[v]=A.splice(j,1);p+=v;P.push(p);L.push(v)}for(let i=0;i<J;i++){let choices=[];A.forEach((v,j)=>{if(!P.includes(s-q-v))choices.push(j)});if(!choices.length)throw Error('empty right');let j=choices[rnd(choices.length)],[v]=A.splice(j,1);q+=v;R.push(v)}return L.concat(perm(A),R.reverse())}
+function ok(A){let t=A.reduce((x,y)=>x+y,0n),s=0n,V=new Set([s]);for(let i=0;i<A.length;i++){s+=A[i];if(V.has(s)&&!(i===A.length-1&&t===0n&&s===0n))return false;V.add(s)}return true}
+function validNear(A,r){let n=A.length, J=2*r,s=A.reduce((x,y)=>x+y,0n),P=[0n],Q=[0n];for(let i=0;i<J;i++){P.push(P[i]+A[i]);Q.push(Q[i]+A[n-i-1])}for(let i=0;i<=J;i++)for(let j=0;j<=J-i;j++)if(i+j&&P[i]+Q[j]===s)return false;return true}
+function test(label,A,r,delta,trials){if(new Set(A).size!==A.length||A.includes(0n)||A.length<10*delta*r)throw Error('bad instance');let pass=0,base=0,near=0,unear=0;for(let i=0;i<trials;i++){let B=avoid(A,r),C=perm(A);near+=validNear(B,r);unear+=validNear(C,r);pass+=ok(B);base+=ok(C)}if(near!==trials||pass===0)throw Error('diagnostic failure');console.log(JSON.stringify({label,n:A.length,r,delta,trials,endpointSuccess:pass,uniformSuccess:base,endpointNear:near,uniformNear:unear}))}
+function giant(n,r,totalZero){let A=[],a=0n,z=1n;for(let i=0;i<n-2*(r-1)-1-(totalZero?0:1);i++){A.push(z);a+=z;z*=7n}A.push(-a);for(let i=1;i<r;i++){A.push(z,-z);z*=7n}if(!totalZero)A.push(z);return A}
+function grid(m){let n=m*m*m,B=BigInt(4*n*n+1),w=[],z=1n,S=0n,X=Array(m).fill(0n),Y=X.slice(),Z=X.slice();for(let i=0;i<m;i++)for(let j=0;j<m;j++)for(let k=0;k<m;k++){w.push(z);S+=z;X[i]+=z;Y[j]+=z;Z[k]+=z;z*=B}let A=[],t=0;for(let i=0;i<m;i++)for(let j=0;j<m;j++)for(let k=0;k<m;k++)A.push(BigInt(n)*w[t++]-BigInt(m)*(X[i]+Y[j]+Z[k])+2n*S);return A}
+for(let r of [1,2,5,10])for(let z of [false,true])test('giant+pair'+(z?'-zero':'-mixed'),giant(20*r,r,z),r,2,200);
+for(let m of [6,7,8])test('three-dimensional-plane-atoms',grid(m),m,3,200);

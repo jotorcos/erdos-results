@@ -1,0 +1,19 @@
+{"label":"A sum","upper":0.3333333333333333,"claimed":0.334,"exact":true}
+{"label":"B ratio general","upper":0.66048,"claimed":0.661,"exact":true}
+{"label":"B1 r3","upper":0.352256,"claimed":0.353,"exact":true}
+{"label":"B ratio first r3","upper":0.36693333333333333,"claimed":0.367,"exact":true}
+{"label":"B ratio second r3","upper":0.5137066666666666,"claimed":0.514,"exact":true}
+{"label":"B1 r>=4","upper":0.264192,"claimed":0.265,"exact":true}
+{"label":"B ratio first r>=4","upper":0.2752,"claimed":0.276,"exact":true}
+{"label":"middle base r2","upper":0.30700842481682056,"claimed":0.308,"exact":true}
+{"label":"middle base r3","upper":0.25529646744861106,"claimed":0.256,"exact":true}
+{"label":"middle base r>=4","upper":0.23149392535544683,"claimed":0.232,"exact":true}
+{"label":"middle r2","upper":0.08228,"claimed":0.083,"exact":true}
+{"label":"middle r3","upper":0.09313066840816327,"claimed":0.094,"exact":true}
+{"label":"middle r>=4","upper":0.025127240097959185,"claimed":0.026,"exact":true}
+{"label":"r>=4 decreasing","upper":0.3625,"claimed":1,"exact":true}
+{"label":"small r3","upper":0.883140214,"claimed":0.884,"exact":true}
+{"label":"small r>=4","upper":0.8147522123893806,"claimed":0.815,"exact":true}
+{"label":"total r2","upper":0.97028,"claimed":1,"exact":true}
+{"label":"total r3","upper":0.9762708824081633,"claimed":1,"exact":true}
+{"label":"total r>=4","upper":0.8398794524873398,"claimed":1,"exact":true}

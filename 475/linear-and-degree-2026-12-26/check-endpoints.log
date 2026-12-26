@@ -1,0 +1,11 @@
+{"label":"giant+pair-mixed","n":20,"r":1,"delta":2,"trials":200,"endpointSuccess":200,"uniformSuccess":183,"endpointNear":200,"uniformNear":183}
+{"label":"giant+pair-zero","n":20,"r":1,"delta":2,"trials":200,"endpointSuccess":200,"uniformSuccess":200,"endpointNear":200,"uniformNear":200}
+{"label":"giant+pair-mixed","n":40,"r":2,"delta":2,"trials":200,"endpointSuccess":196,"uniformSuccess":183,"endpointNear":200,"uniformNear":193}
+{"label":"giant+pair-zero","n":40,"r":2,"delta":2,"trials":200,"endpointSuccess":189,"uniformSuccess":187,"endpointNear":200,"uniformNear":200}
+{"label":"giant+pair-mixed","n":100,"r":5,"delta":2,"trials":200,"endpointSuccess":186,"uniformSuccess":174,"endpointNear":200,"uniformNear":196}
+{"label":"giant+pair-zero","n":100,"r":5,"delta":2,"trials":200,"endpointSuccess":183,"uniformSuccess":186,"endpointNear":200,"uniformNear":198}
+{"label":"giant+pair-mixed","n":200,"r":10,"delta":2,"trials":200,"endpointSuccess":190,"uniformSuccess":179,"endpointNear":200,"uniformNear":194}
+{"label":"giant+pair-zero","n":200,"r":10,"delta":2,"trials":200,"endpointSuccess":183,"uniformSuccess":190,"endpointNear":200,"uniformNear":200}
+{"label":"three-dimensional-plane-atoms","n":216,"r":6,"delta":3,"trials":200,"endpointSuccess":200,"uniformSuccess":200,"endpointNear":200,"uniformNear":200}
+{"label":"three-dimensional-plane-atoms","n":343,"r":7,"delta":3,"trials":200,"endpointSuccess":200,"uniformSuccess":200,"endpointNear":200,"uniformNear":200}
+{"label":"three-dimensional-plane-atoms","n":512,"r":8,"delta":3,"trials":200,"endpointSuccess":200,"uniformSuccess":200,"endpointNear":200,"uniformNear":200}

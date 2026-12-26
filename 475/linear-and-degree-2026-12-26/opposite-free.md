@@ -1,0 +1,157 @@
+# Opposite-free linear atom hypergraphs are sequenceable over prime fields
+**Josep Tormo Costa (MathMining; AI-assisted research), 26 December 2026, version 1.0**
+
+Let $A$ be a finite set of distinct nonzero group elements. An atom is a minimal nonempty zero-sum subset. Say that the atom hypergraph is linear if any two distinct atoms intersect in at most one label. Say that $A$ is opposite-free if it contains no atom of size two.
+
+**Theorem.** Every opposite-free linear set in a prime field $\mathbb F_p$ has an ordering with distinct nonempty partial sums. If its total sum is nonzero, all partial sums including the empty sum can be made distinct. This is a structural result for arbitrary cardinality with **no assumption on residual occupancy, atom sizes, degree or number of atoms**. The unrestricted Erdős #475 remains open. The proof also gives the stated result over vector spaces over any $\mathbb F_p$, $p\ge5$, and abelian groups in which multiplication by every prime at most 47 is injective.
+
+This extends the [maximum-matching criterion](https://github.com/jotorcos/erdos-results/tree/cfc26023194f6072bc6eb1335a8a8865fc81bbd9/475/linear-maximum-matching-2026-12-26) (up to four native triples) to all numbers of triples. The zero-total case is the previously published [linear opposite-free criterion](https://github.com/jotorcos/erdos-results/tree/dae53399fa1594d7ba5f40cd7915104ff4c0a6e8/475/atom-criteria-2026-12-26), so assume nonzero total. The tiny prime fields $p=2,3$ are immediate. For the other cases use injective doubling and tripling unless explicitly stated.
+
+## 1. Reduction to a triple bridge path
+
+Choose disjoint native atoms maximizing first their count and then the number of covered labels. Let $R$ be the remaining labels (nonempty, zero-sum-free), and $q$ the number of native triples. Put all triples first, then all native atoms of size at least four, then $R$. Within each native block $B$, denote its first and last labels by $f_B,e_B$, and swap every last-native/first-following boundary. The changed prefix at that boundary is $\beta_{XY}=f_Y-e_X$; all proper native prefixes and residual prefixes are retained.
+
+We recall the collision reductions proved in the [maximum-matching manuscript, §§1–3](https://github.com/jotorcos/erdos-results/blob/cfc26023194f6072bc6eb1335a8a8865fc81bbd9/475/linear-maximum-matching-2026-12-26/proof.md). A zero subset supported on $h$ proper native pieces and $R$ has at most $h$ constituent disjoint atoms, each meeting each native piece in at most one label. If there are exactly $h$ constituents, their union cannot be larger than the native blocks replaced. In particular:
+
+- Retained native prefix versus a residual prefix $U$ requires a true atom $\{e_B\}\cup U$; the final bridge versus residual prefix requires $\{e_B\}\cup(U\setminus\{t_R\})$, where $t_R$ is the first residual label. Each of these types globally forbids at most one last label, because candidate residual segments begin at position one or two and contain at least two labels; two different segments of the same type share at least two labels, violating linearity.
+- Any internal native bridge versus a residual prefix requires the zero union $\{e_X\}\cup (Y\setminus\{f_Y\})\cup U$. If its following block $Y$ has size at least four, at least three disjoint atoms result, contradicting maximal count. Otherwise both $X,Y$ are triples. Exactly two atoms are forced; maximum coverage gives $|U|=3$. Thus they are crossing triangles $E=\{y,r_i,r_j\}$, $F=\{x,y',r_k\}$, where $Y=\{y,y',f_Y\}$, $x=e_X$, and the residual labels are the first three of $R$, in any division as indicated. Write $Q=r_1+r_2+r_3$ when present. Only the internal triple bridges need avoid $Q$.
+- Every other collision not involving a residual prefix uses at most the single first residual label. Cross atoms need at least three distinct pieces, each with at most one label per native. Hence foreign-prefix hits are impossible, adjacent bridge equality needs a middle triple, and disjoint bridge equality needs two heavy native triples (each contributes two labels distributed into two crossing triangles). All these bridge equalities involve only the $q$ bridges running along and out of the triple path. Its final successor has a fixed first label $t$, either the first larger block or the first residual label.
+
+Thus choose the local last labels avoiding their at most two forbidden values and avoid the described bridge collisions. The $q\le4$ cases are already established by the preceding manuscript: $q=0,1$ direct, $q=2$ by choosing between two permitted predecessor last labels, and $q=3,4$ by prepending unrestricted triples to an established tail. We detail the arguments used to extend this to $q=5,6,7$.
+
+## 2. Small triple counts
+
+**Two-triple base.** There are at most two forbidden last labels globally. Order the two triples so the first has at least two allowed last labels. Fix an allowed last label $e_Y$ in the second triple. Of the other two labels choose first $f_Y$ and middle $b_Y$. The bridge $f_Y-e_X$ must differ from $Q$, if defined, and from $t-e_Y$; the second prohibition is $b_Y\ne-e_X-t$. Both orientations fail only if $2e_X=-Q-t$ and the two forbidden values are the same remaining label. Choose a different allowed $e_X$ by injective doubling. If $Q$ is absent only one collision needs avoiding.
+
+**One-triple prepend.** A triple with no forbidden last label is called free. If it is prepended to an existing valid triple tail beginning with block $Y$, its three possible last labels $X$ and the two possible first labels $u,v$ of $Y$ give the set $\{u,v\}-X$ of new bridge values, leaving all existing bridges unchanged. This set has at least five values: the two translates of a zero-total triple intersect in at most one. Two intersection edges in the translation graph give either a cycle of length 2 or 3 (excluded by doubling/tripling), or a three-vertex path, an arithmetic progression in $X$; the middle label has triple zero, a contradiction. Thus a single prepend avoids any four forbidden bridge values.
+
+A native triple is *marked* if it contains a label of a crossing atom with two of $r_1,r_2,r_3$. There are at most three marks, because any given residual pair is in at most one atom. The union of marked and nonfree native **triple blocks** has size at most three: if there are three marks, all three residual-pair atoms occur and both forbidden last labels are in marked blocks. If there are two marks and both bans occur, the first residual prefix has length two (a longer one would overlap a second-position segment in $r_2,r_3$), so at least one of the bans is marked. If there are at most one mark, the two bans give the bound directly. Bans in larger native blocks only help. If $R$ has fewer than three labels there are no marks. Whenever a newly inserted bridge has an unmarked following triple, the $Q$-collision is impossible by Section 1.
+
+For $q=5$, reserve two distinct free unmarked triples $X,Y$ and another free triple $W$. Solve the remaining tail of two triples, prepend $W$, then $Y$ (using the one-triple prepend to avoid existing bridges and $Q$). Finally prepend $X$, whose successor $Y$ is unmarked: only the four existing bridges need be avoided.
+
+### 2.1 Two-prepend lemma for four forbidden values
+
+Let $A,B$ be disjoint triples of distinct nonzero labels with sums zero, and let $U=\{u,v\}$ be two distinct other labels. Assume the doubling/tripling conditions. For any set $D$ of at most four forbidden values, the two triples can be put in either order $X,Y$, so that there are last labels $e_X,e_Y$, a first label $f_Y\ne e_Y$ in $Y$, and $f\in U$, for which the new bridges $g=f-e_Y,h=f_Y-e_X$ are distinct and outside $D$.
+
+Proof: suppose not. Call a label $e\in A\cup B$ good if at least one of $u-e,v-e$ is outside $D$. The possible other bridge values $H_e=(Y\setminus\{e\})-X$, with $Y$ the triple containing $e$, have size at least five by the translation lemma above. For a good $e$, two escaping values for $g$ would force $H_e\subseteq D$, impossible. So every good $e$ has exactly one escape $g$ and $H_e=D\cup\{g\}$, $|D|=4$. Among the twelve occurrences of possible $g$ values, at most eight can be covered by $D$ (each value can occur at most twice), hence there are at least four good labels. If all three labels in one triple were good, the common intersection of their three $H_e$'s is contained in the union of the three pairwise intersections of translates, size at most three, whereas it must contain $D$. Thus exactly two labels per triple are good.
+
+Write $a_0,b_0$ for the nongood labels of $A,B$, respectively. The intersection of the two $H_e$'s for good labels in $B$ consists of $b_0-A$ plus at most one common value of the other translates. It must contain $D$, so $D$ contains $b_0-A$. Likewise it contains $a_0-B$. These distinct three-sets intersect in at most two: equality $b_0-a=a_0-b$ forces $a+a_0=b+b_0$; if both terms within each triple are distinct then the respective missing labels are equal, impossible. Each exceptional choice $a=a_0$ or $b=b_0$ gives at most one common value. Their union has size at most four, so both exceptional equalities occur. Relabel $a_1=2b_0-a_0,\ b_1=2a_0-b_0$; then $a_2=-2b_0,\ b_2=-2a_0$ and $D=\{b_0-a_0,a_0-b_0,3b_0,3a_0\}$, four distinct values. The last value $3a_0\notin b_0-A$ must be in $b_1-A\cap b_2-A$. But $b_1-a=3a_0$ gives $a=-a_0-b_0$. Equality with $a_0,a_1,a_2$ forces respectively $b_0=b_2,\ 3b_0=0,\ b_0=a_0$, all impossible. The lemma follows.
+
+For $q=6$, reserve three free unmarked triples $A,B,Y$ and one further free triple $W$. The other two give the base; prepend $W,Y$ so the tail has four bridges and starts with $Y$. Apply the two-prepend lemma with $D$ the four existing bridge values and $U$ the first-label options of $Y$. Since both reserved triples and $Y$ are unmarked, the new bridges do not need a $Q$-prohibition. They avoid the four existing bridges and one another.
+
+### 2.2 Two-prepend lemma for five forbidden values: exact certificate
+
+We prove the same lemma for $|D|\le5$ if the triples and the whole next tail triple $\{u,v,-u-v\}$ are nine distinct nonzero opposite-free labels in a prime field of odd characteristic other than three (or the groups specified in the theorem). This is sufficient for our application. The finite symbolic certificate checks all possible field realizations, not a prime-size cutoff.
+
+First reduce possible obstructions to three parametric forms. Using the notation above, if no $e\in A$ is good, $D=U-A$ has size five (the translation lemma). Put $d=u-v\ne0$; there is one adjacent pair $x,x+d$ in $A$, third $y=-2x-d$. If every $b\in B$ has at least one $g$-option in $D$, the label $b$ lies among $x+2d,x-d,y+d,y-d$, since $b\notin A$. These four indexed candidates sum to $y$. Any three distinct candidates summing to zero would require the omitted candidate to equal $y$, impossible: $x+2d=y$ or $x-d=y$ would make $A$ a three-term progression of zero total with zero center by tripling, and $y\pm d=y$ would imply $d=0$. This argument also permits repeated candidate values by selecting an index for each distinct label. Thus a label $e\in B$ has both $g$-options outside $D$. An obstruction then forces $H_e\subseteq D$. Each of the two constituent translates $b-A$ (with $b\in B$) meets $U-A$ in at most two values, since $b\ne u,v$ and any two translates intersect at most once. Their union cannot be a subset of $D$ as $|H_e|\ge5$. The symmetric case of no good label in $B$ is the same.
+
+Otherwise choose one good label from each triple. Their two $H$'s have size at least five and each lies in $D$ plus one escaping value, so their intersection has at least three values. A common color has form $a-b=b'-a'$, hence $a+a'=b+b'$. If both pairs are distinct the missing labels coincide, impossible. If both repeated, injective doubling makes $a=b$, also impossible. Thus such an equality implies a map $a\mapsto -2a\in B$ or $b\mapsto -2b\in A$; each such map accounts for at most two common colors. At least two distinct maps exist. Two in the same direction imply the full relation $B=-2A$ up to swapping triples (use zero total). Opposite directions either form a chain (a 2-cycle would force $3a=0$) or are disjoint. Up to relabeling and interchange the only cases are
+$$
+\begin{array}{c|l|l}
+ &A&B\\
+0&(a,b,-a-b)&(-2a,-2b,2a+2b)\\
+1&(a,4a,-5a)&(-2a,b,2a-b)\\
+2&(a,-2b,2b-a)&(-2a,b,2a-b).
+\end{array}
+$$
+This classification is only a necessary condition, which is enough.
+
+For each case regard $a,b,u,v$ as four formal coordinates. Generate all pairs of candidate bridge values $(g,h)$ in both triple orientations, with $e_Y\ne f_Y$. Values are linear forms (integer coefficient rows). Prohibit every zero label and equal or opposite pair among the nine labels. Maintain a row space of imposed linear equalities. Project every form modulo these rows; remove edges if their two forms are forced equal. Other forms give the vertices of a graph, candidate bridge pairs its edges. A genuine obstruction with $|D|\le5$ gives a vertex cover of size at most five after all actual identifications of the values. If the current graph has a matching of six edges, an actual obstruction must identify two distinct projected forms among its twelve endpoint vertices (including a possible edge loop). If no six-edge matching exists but the graph has vertex-cover number greater than five, an obstruction must identify some two distinct vertices of the full graph. Branch exhaustively on such identifications, each of which imposes a new independent equality. Reject a branch if a prohibited label equality is forced. If any branch reaches a vertex cover of size at most five without a contradiction, the checker emits OPEN. A capped run cannot count as success. The search is finite by strict rank increase and memoizes exact reduced row spaces.
+
+The supplied `q7-local-cover.js` implements this search with primitive integer row elimination and guards against arithmetic overflow. For its rational run, all positive integer gcd normalization divisors and pivots used in every equality, reduction and pruning step are factored, because modulo a prime dividing one of them the corresponding transformation might not be invertible. For all other primes these reduction steps give the same forced equalities, contradictions and equivalent memo states. Additional equalities of actual values are exactly what the branch scheme enumerates; it does not assume actual values are generic. Thus the rational branch tree certifies all such primes and also works over any abelian group in which the recorded multipliers are injective. All exceptional primes from the union are at most 47; 2 and 3 are excluded by hypotheses. Run the same branch scheme with exact modular row arithmetic for each exceptional prime $5,7,11,13,17,19,23,29,31,37,41,43,47$. The modulus runs also prove the lemma for vector spaces over the corresponding prime fields, since only forced linear equalities and actual identifications are used. All three rational cases and all modular cases complete with zero unresolved leaves. The independent `independent-q7.js` uses BigInt primitive row elimination, reverse matching search, and a different vertex-cover recursion; all 42 runs close as well. See the two exact logs for counts and prime factors.
+
+For $q=7$, reserve four free unmarked triples $A,B,X,Y$ and a fifth free $W$. The remaining two make the base; prepend $W,Y,X$ as for $q=5$, obtaining a five-bridge tail beginning with unmarked $X$. Apply the five-target two-prepend lemma to reserved $A,B$ and the two allowable first labels of $X$, using its five existing bridge values as $D$. All newly created followers are unmarked. This proves $q=7$.
+
+## 3. Large triple counts: probabilistic proof
+
+We give details of the expectation argument for all $q\ge8$. The same collision reductions of §1 hold. Fix $R$ and all larger native local orders, with permissible last labels in those blocks; write $t$ for the successor of the last triple (first larger label or first $R$ label). Choose a uniform permutation of the $q$ triples and independently uniform local permutations, with conditioning specified below. All relevant expected counts are of actual bad bridge equalities; upper estimates may count a collision more than once, which is harmless.
+
+### 3.1 Base collision masses before conditioning
+
+Let $H$ be the number of crossing triangles containing $t$ and two labels in two distinct native triples. Linearity makes their native labels mutually disjoint, so $H\le\lfloor3q/2\rfloor$.
+
+An internal adjacent collision (three native triples) requires one crossing triangle. For each of the $3q$ possible middle labels, the crossing triangles pair distinct outside labels by linearity, giving at most $\lfloor3(q-1)/2\rfloor$ possibilities. Each has two orientations with probability $1/[q(q-1)]$ for the triple pattern and local probability $1/27$. Hence their total mass is at most $1/3-1_{\{q\ {\rm even}\}}/[9(q-1)]$. Final adjacency through $t$ has expectation at most $2H/[9q(q-1)]$ (two role choices and local probability $1/9$).
+
+For disjoint bridges recall the two-heavy-triple representation of §1. Fix an unordered heavy pair $B,C$. At most nine crossing triangles use one label of each, because a pair of labels determines at most one such atom. A particular triangle has at most four partners disjoint on the heavy labels, hence at most eighteen unordered pairs. Two ordinary singleton blocks give at most four directed patterns, each of probability $1/[81q(q-1)]$, including local endpoints. A pair with one $t$-triangle gives at most two directed patterns and local probability $1/27$, so its relative weight is $3/2$. If $j\le3$ of the triangles on $B,C$ contain $t$, at least $\binom j2$ candidate pairs cannot be used (both contain $t$); each such triangle has at most $4-(j-1)=5-j$ non-$t$ partners. Thus the weighted count is bounded by $18-\binom j2+j(5-j)/2\le20$ (18 when $j=0$). There are at most $H$ heavy pairs with $j>0$. Combining internal adjacency and all disjoint collisions, their total unconditioned mass is at most
+$$
+ L(q,H)=\frac13-\frac{1_{\{q\ {\rm even}\}}}{9(q-1)}
+        +\frac49+\frac{8H}{81q(q-1)}\le \frac{67}{81}.
+$$
+The last inequality follows using $H\le3q/2$ and $q\ge4$. Final adjacency and residual-prefix extra collisions are counted separately.
+
+For the possible internal bridge equal to $Q$, §1 gives at most three choices of $E$ (one per residual pair) and two choices of $F$ per $E$ (choose the other label of its native triple, then the predecessor label is determined). Each event has order probability $1/q$ and local probability $1/9$.
+
+### 3.2 Conditioning on the first banned last label
+
+If the first-prefix ban affects a native triple $B_1$ at label $b_1$, condition on $e_{B_1}\ne b_1$. If no triple is affected all the following inflation bounds remain valid upper bounds. The probability of any event increases by at most $3/2$. For a required endpoint label $x$, the multipliers are $0,3/2$ for the last endpoint as $x=b_1,x\ne b_1$, and respectively $3/2,3/4$ for the first endpoint. For equal-weight event patterns paired by reversal of endpoint roles, the average multiplier is at most $9/8$ if $x\ne b_1$, and at most $3/4$ if $x=b_1$.
+
+We bound positive inflation of $L$ alone, using the following exact incidence bounds.
+
+- **Internal adjacent:** the middle role increases only when its remaining label is $b_1$, with mass at most $1/(9q)$ and multiplier excess $1/2$. For the two outer labels $x\ne b_1$, there are at most $3(q-1)/2$ triangles per $x$, two outer role assignments and two orientations with mass $1/[27q(q-1)]$. Their combined mass is at most $4/(9q)$, reversal excess $1/8$. Total inflation at most $1/(9q)$.
+- **Disjoint heavy role:** only the two omitted labels $x\ne b_1$ can give positive reversal-paired inflation. For each given omitted $x$ and other heavy block $C$, at most six pairs of crossing triangles occur (choose distinct labels in $C$ for the two remaining labels of $B_1$). If one such triangle uses $t$, it has at most two partners, adding at most one to the weighted count. If two use $t$, remove their mutual pair and the total extra weighting is at most one. The weighted count is at most seven for each omission and $C$. Hence inflation at most $(1/8)\cdot14(q-1)\cdot4/[81q(q-1)]=7/(81q)$. Reversal also pairs the two heavy choices for sentinel patterns.
+- **Disjoint singleton role:** for the two $x\ne b_1$, triangles through this label and two other triples have at most $3(q-1)$ possibilities in total, by double-counting the pairs with the two heavy labels. Each triangle has at most four partners, of which at most two use $t$, giving weighted count at most five. Total mass at most $60/(81q)$; the sentinel part alone has mass at most $4/(9q)$ (two $t$ partners with two orientations and mass $1/[27q(q-1)]$). Ordinary reversal inflation at most $1/8$; sentinel singleton always last endpoint, inflation $1/2$. Combined inflation at most $(1/8)60/(81q)+(3/8)4/(9q)=7/(27q)$.
+
+Summing gives inflation of $L$ at most $37/(81q)$. Final adjacency after conditioning is bounded by $(q+1)/[3q(q-1)]$: before conditioning at most $1/[3(q-1)]$, with extra at most $1/[3q(q-1)]$ because at most three $t$-triangles use a label from $B_1$ (two roles, excess $1/2$). If $H$ is bounded more tightly and $b_1$ is used in a crossing triangle with $t$ and another residual label, then $b_1$ cannot be used in a $t$-triangle through two natives, so the final adjacency bound improves to $(2H+2)/[9q(q-1)]$.
+
+### 3.3 Residual order and cases requiring at most one conditioning
+
+Construct the graph on $R$ with edge $\{u,v\}$ if a crossing triangle consists of those two labels and a native label $b$. Such $b$ is unique by linearity.
+
+If the graph is incomplete and $R$ has at least two labels, choose the first pair to be a nonedge. The first-prefix ban if present then has length at least three, and cannot coexist with the second-position segment ban (overlap in positions two and three). At most two $E$'s for the first three residual labels are possible. With only a first ban, residual-target mass is at most $(3/2)\cdot4/(9q)=2/(3q)$, and no second ban exists. Thus the total bound is
+$
+ L(q,\lfloor3q/2\rfloor)+(37/81+2/3)/q+(q+1)/[3q(q-1)] .
+$
+With only the second ban, use no conditioning and pay at most $1/(3q)$ for it if all natives are triples (specific triple last and last label specified), and zero if the last native is a larger block with safe fixed local order. Target mass $\le4/(9q)$. Hence bound $L+7/(9q)+1/[3(q-1)]$; no bans is easier. With fewer than three residual labels there is no $Q$ and no second-position ban, so the first bound suffices.
+
+If the graph is complete with $|R|\ge3$, any candidate first/second ban must have residual length two, since a longer segment would overlap its pair-edge atom in at least two labels. Arrange the first three residual labels so the native labels of the first and second pair edges come from different native blocks if possible. If impossible (for all ordered paths of length two), all edges belong to the same block by connectivity of the line graph. If that block is a larger native, no triple conditioning is required; choose fixed larger local last labels safely. If it is a triple, the pair-edge labels form a proper edge-coloring by its three labels, so $|R|\le4$. For three residual labels the three edges use all three native labels, whose sum is $-2s(R)=0$, contradicting zero-sum-freeness and injective doubling. For four residual labels, proper 3-coloring of the complete graph forces each color a perfect matching; e.g., equality of opposite edge sums gives $r_1+r_2=r_3+r_4,\ r_1+r_3=r_2+r_4$, implying $2(r_2-r_3)=0$, impossible.
+
+When the complete graph first ban $b_1$ is in a triple, the $E_1$ through $r_1,r_2$ contains it. For its at most two residual-target events the following triple must be $B_1$ with $f_{B_1}\ne b_1$, conditioning multiplier $3/4$. The other two $E$ candidates give at most four events with multiplier $3/2$. Thus target mass at most $5/(6q)$; if there is no triple first ban, unconditioned mass at most $2/(3q)$. With any larger native present after the triples the last native is fixed large, so no second-prefix event remains. The total is bounded by
+$
+ L(q,\lfloor3q/2\rfloor)+(37/81+5/6)/q+(q+1)/[3q(q-1)] .
+$
+
+### 3.4 Complete residual graph and all native blocks triples
+
+Now both bans occur in different triple blocks $B_1,B_2$. First condition the $B_1$ last label as above. Independently condition $e_{B_2}\ne b_2$ only when $B_2$ is the last native triple. The distribution of triple orders remains uniform. The second-prefix event is thereby excluded. To bound the additional positive mass, calculate first before conditioning $B_1$, then multiply by at most $3/2$. Only patterns with $B_2$ last and a required endpoint or middle label whose probability increases matter. Bounds below include the extra multiplier $1/2$.
+
+- Internal adjacency with $B_2$ last outer and $f_{B_2}=b_2$: at most $3(q-1)/2$ triangles through this label, two assignments at the three terminal positions, each mass $1/[27q(q-1)(q-2)]$; inflation at most $1/[18q(q-2)]$.
+- Internal disjoint with $B_2$ last heavy and omitted $f=b_2$: at most six pairs per other heavy. With $B_2$ last singleton of label $b_2$: at most $3(q-1)/2$ triangles, each with four partners. Each allows at most two orientations with the terminal contracted position prescribed, probability $1/[q(q-1)(q-2)]$, local $1/81$; combined inflation at most $4/[27q(q-2)]$.
+- Final disjoint with $B_2$ last heavy: omitted $e\ne b_2$ (two possibilities) and other heavy $C$, each with at most two $t$-pairs, gives at most $4(q-1)$ events and inflation $2/(27q)$ (probability $1/[27q(q-1)]$). More sharply there are at most three $t$-triangles through $B_2$ across all other heavy blocks, each determines the other heavy $C$. A $t$-triangle using $b_2$ admits two omissions $e\ne b_2$, the other two at most one each, each omission at most two non-$t$ partners, giving eight events total. Thus the tightened inflation is at most $4/[27q(q-1)]$.
+- Residual-target hit with $B_2$ last and $f=b_2$: only $E_3$ (through residual positions 1 and 3) can appear, since $E_1$ is in $B_1$, and $E_2$ contains $b_2$ so forces $f\ne b_2$. At most two events of probability $1/[9q(q-1)]$, inflation at most $1/[9q(q-1)]$.
+- Final adjacency with $B_2$ last and middle $b_2$: unique crossing triangle through $t,b_2$, inflation at most $1/[18q(q-1)]$.
+
+Multiply their sum by $3/2$ for the first conditioning (independent conditional choices of the two local permutations for fixed order). This gives extra at most
+$
+ \frac{11}{36q(q-2)}+\frac{1}{4q(q-1)}+\frac{1}{9q}
+$
+or the tightened version replacing the last term by $2/[9q(q-1)]$.
+
+### 3.5 Numerical closure
+
+For $q\ge11$ use the coarse $L\le67/81$ in the last case, obtaining
+$$
+ \frac{67}{81}+\frac{37/81+5/6+1/9}{q}
+ +\frac{q+1}{3q(q-1)}+\frac{11}{36q(q-2)}+\frac1{4q(q-1)}
+$$
+which strictly decreases for $q\ge11$ and is less than 1 at 11 (0.996268 to six decimals). All other cases are bounded more tightly (the same coarse bound suffices).
+
+The incomplete-graph and larger-native cases of §3.3 at $q=8$ have numerical upper bounds less than 0.977073 and 0.997906 respectively, and for $q=9,10$ the inequalities also hold. These checks use the exact $L$. The second-only incomplete case has a smaller bound.
+
+In the complete graph all-triple case for $q=9,10$, the $r-1$ native labels in $t$-plus-one-residual pair triangles are distinct and unavailable to $t$-triangles through two natives (linearity). Since $|R|\ge3$, $H\le\lfloor(3q-2)/2\rfloor$. Also $b_1$ is consumed in one such triangle through $t,r_2$, so final adjacency after first conditioning is at most $(2H+2)/[9q(q-1)]$. Use $L(q,H)$ and the coarse second-conditioning term $1/(9q)$. The resulting bounds are less than 0.998378 and 0.964554, respectively.
+
+For $q=8$ with complete residual graph and all natives triples, if $|R|\ge4$ then $H\le10$. For $|R|=3$, suppose $H=11$ for a certain first residual label $t$. Exactly two native labels are not used in the eleven $t$-triangles through two natives, namely the labels $b,b'$ of the crossing pair triangles with the two other residual labels. Summing all native labels gives zero; the eleven triangles use labels summing to $-11t$, so $b+b'=11t$. But the pair triangles give $b+b'=-Q-t$, hence $Q=-12t$. By injective doubling and tripling at most one of the three distinct residual labels can give $H=11$. Choose another first residual label $t$. For this first label one ordering of the other two makes the first and second bans lie in distinct triple blocks (otherwise all three pair-edge labels lie in one block, already excluded). Thus $H\le10$. Use the tightened second-conditioning term to obtain
+$
+ L(8,10)+\frac{37/81+5/6}{8}+\frac{22}{9\cdot8\cdot7}
+ +\frac{11}{36\cdot8\cdot6}+\frac1{4\cdot8\cdot7}
+ +\frac2{9\cdot8\cdot7}
+ =0.999255952380952\ldots<1.
+$
+Every displayed bound has an exact rational verification in `check-probability.js`. For all $q\ge8$, the expected number of forbidden bridge equalities is below one under the described distribution, so some order avoids them all. This gives a strong ordering by §1.
+
+## 4. Conclusion and reproducibility
+
+The earlier maximum-matching cases, §§2–3, and the zero-total linear theorem cover every opposite-free linear set in the stated groups. The $q=7$ certificate is symbolic; all other parts are mathematical existence proofs, not empirical extrapolation from small fields. The companion scripts check exact covering obstructions and numerical inequalities. `check-prepends.js` verifies all 6 residual permutations for 18 planted configurations at each of q=5,6,7 (324 direct strong orders), using independent radix triples and the actual two multi-residual crossing triangles. These controls are illustrative only. A failed trial in a probabilistic construction is not a counterexample.
+
+This theorem does not settle linear sets with opposite pairs without additional hypotheses; nor does it settle general atom hypergraphs. It is an extension of the two cited earlier structural manuscripts. See [Erdős #475](https://www.erdosproblems.com/475) for the unrestricted question. Relevant previous work includes [Costa et al. (2022)](https://arxiv.org/abs/2203.16658), [Costa et al. (2026)](https://arxiv.org/abs/2603.20961), [Bedert–Kravitz](https://arxiv.org/abs/2409.07403), [Pham–Sauermann](https://arxiv.org/abs/2602.15797), [Kuang–Wang](https://arxiv.org/abs/2610.34424), [Nguyen–Tran–Vu](https://arxiv.org/abs/2610.40712) and [Kuang–Wang](https://arxiv.org/abs/2612.02209). Existence at sufficiently large cardinalities/primes and small fixed sets is not claimed new. The precise linear-atom condition is the contribution; targeted search did not identify an exact prior statement, and no absolute novelty claim is made.
+
+**Disclosure.** Josep Tormo Costa directed and authorized this research. Separate ChatGPT mathematical agents developed and independently checked the path lemmas, symbolic certificate and probability estimates. The earlier theorem was also independently audited with Claude; external review of the new result is pending. No human peer-review verdict is asserted.
