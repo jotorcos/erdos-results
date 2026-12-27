@@ -1,0 +1,10 @@
+{"k":2,"small":false,"mod":1,"offset":0,"events":24,"paths":8,"nodes":42,"exception":0,"cap":false,"open":null}
+{"k":2,"small":true,"mod":1,"offset":0,"events":16,"paths":8,"nodes":18,"exception":0,"cap":false,"open":null}
+{"k":3,"small":false,"mod":1,"offset":0,"events":72,"paths":48,"nodes":679,"exception":8,"cap":false,"open":null}
+{"k":3,"small":true,"mod":1,"offset":0,"events":48,"paths":48,"nodes":84,"exception":8,"cap":false,"open":null}
+{"k":4,"small":false,"mod":1,"offset":0,"events":168,"paths":384,"nodes":2109,"exception":8,"cap":false,"open":null}
+{"k":5,"small":false,"mod":1,"offset":0,"events":340,"paths":3840,"nodes":3488,"exception":0,"cap":false,"open":null}
+{"k":6,"small":false,"mod":1,"offset":0,"events":624,"paths":46080,"nodes":7540,"exception":0,"cap":false,"open":null}
+{"k":7,"small":false,"mod":401,"offset":13,"events":1064,"paths":1609,"nodes":51245,"exception":0,"cap":false,"open":null}
+{"k":4,"small":false,"mod":1,"offset":0,"events":168,"paths":384,"nodes":1182,"exception":0,"cap":false,"open":[{"type":"P","a":[-1,-2,3],"cls":[1,2,3]},{"type":"P","a":[-3,4,-1],"cls":[3,4,1]},{"type":"P","a":[-2,-3,-4],"cls":[2,3,4]},{"type":"P","a":[-2,4,1],"cls":[2,4,1]}]}
+{"k":3,"small":false,"mod":1,"offset":0,"events":72,"paths":48,"nodes":134,"exception":0,"cap":false,"open":[{"type":"P","a":[-1,-2,3],"cls":[1,2,3]},{"type":"T","a":[-3,-1],"cls":[3,1]},{"type":"T","a":[3,2],"cls":[3,2]},{"type":"T","a":[1,-2],"cls":[1,2]}]}

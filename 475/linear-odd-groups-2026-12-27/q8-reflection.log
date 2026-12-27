@@ -1,0 +1,10 @@
+(3, 3) {}
+(3, 3, 3) {}
+(3, 3, 5) {'identity': 288, 'closed': 288}
+(3, 3, 9) {'identity': 1296, 'closed': 1296}
+(3, 3, 15) {'identity': 2808, 'closed': 2808}
+(3, 3, 3, 5) {'identity': 2808, 'closed': 2808}
+(3, 9, 5) {'identity': 828, 'closed': 828}
+(9, 9, 5) {'identity': 2448, 'closed': 2448}
+(3, 3, 7) {}
+(3, 3, 25) {'identity': 288, 'closed': 288}

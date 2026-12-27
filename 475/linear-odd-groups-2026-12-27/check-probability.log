@@ -1,0 +1,13 @@
+{"label":"incomplete-first-8","exact":"554/567","upper":0.9770723104056437}
+{"label":"incomplete-second-8","exact":"1403/1512","upper":0.9279100529100529}
+{"label":"larger-native-8","exact":"9053/9072","upper":0.997905643738977}
+{"label":"incomplete-first-9","exact":"2819/2916","upper":0.9667352537722909}
+{"label":"incomplete-second-9","exact":"5387/5832","upper":0.9236968449931413}
+{"label":"larger-native-9","exact":"2873/2916","upper":0.9852537722908093}
+{"label":"incomplete-first-10","exact":"1136/1215","upper":0.9349794238683128}
+{"label":"incomplete-second-10","exact":"2179/2430","upper":0.8967078189300411}
+{"label":"larger-native-10","exact":"925/972","upper":0.9516460905349794}
+{"label":"complete-all-triple-8","exact":"1343/1344","upper":0.9992559523809523}
+{"label":"complete-all-triple-9","exact":"163031/163296","upper":0.9983771800901431}
+{"label":"complete-all-triple-10","exact":"225011/233280","upper":0.9645533264746228}
+{"label":"all-q>=11-decreasing","exact":"35507/35640","upper":0.9962682379349046}
