@@ -1,0 +1,1 @@
+[{"zero":true,"atoms":[63,4032,12483,49932,66576,133152,258048],"traces":true,"tested":162000,"bad":0,"mutbad":162000,"total":0},{"zero":false,"atoms":[63,4032,12483,49932,66576],"traces":true,"tested":54000,"bad":0,"mutbad":54000,"total":412869249}]
