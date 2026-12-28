@@ -1,0 +1,7 @@
+{"n":2,"graphs":3,"eligible":1,"s0":1,"s1":0,"full":0,"zero":1,"one":0,"two":0,"mutation":1}
+{"n":3,"graphs":9,"eligible":4,"s0":1,"s1":3,"full":0,"zero":4,"one":0,"two":0,"mutation":4}
+{"n":4,"graphs":33,"eligible":9,"s0":5,"s1":4,"full":0,"zero":7,"one":2,"two":0,"mutation":9}
+{"n":5,"graphs":141,"eligible":46,"s0":21,"s1":25,"full":0,"zero":20,"one":25,"two":1,"mutation":46}
+{"n":6,"graphs":651,"eligible":207,"s0":117,"s1":90,"full":2,"zero":79,"one":114,"two":14,"mutation":207}
+{"n":7,"graphs":3333,"eligible":1009,"s0":533,"s1":476,"full":0,"zero":344,"one":560,"two":105,"mutation":1009}
+{"n":8,"graphs":18369,"eligible":5361,"s0":2873,"s1":2488,"full":0,"zero":1633,"one":2977,"two":751,"mutation":5361}

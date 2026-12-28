@@ -1,0 +1,5 @@
+
+function strong(B,p){let s=0,S=new Set([0]);for(let x of B){s=(s+x)%p;if(S.has(s))return false;S.add(s)}return true}
+function cyclic(B,p){let s=0,S=new Set([0]);for(let x of B.slice(0,-1)){s=(s+x)%p;if(S.has(s))return false;S.add(s)}return (s+B.at(-1))%p===0}
+function scan(B,t,p){let n=B.length,stats={B,t,p,masks:0,cyclicMasks:0,tests:0,success:0,cyclicSuccess:0,byCount:{},witness:null};for(let z=0;z<(1<<n);z++){if((z&(z<<1))||((z&1)&&(z>>(n-1)&1)))continue;let X=B.slice(),cnt=0;for(let i=0;i<n;i++)if(z>>i&1){let j=(i+n-1)%n;[X[i],X[j]]=[X[j],X[i]];cnt++}let cyc=cyclic(X,p);stats.masks++;stats.cyclicMasks+=cyc;for(let a=0;a<n;a++)for(let k=1;k<n;k++){let A=X.slice(a).concat(X.slice(0,a));A.splice(k,0,t);stats.tests++;if(!strong(A,p))continue;stats.success++;stats.cyclicSuccess+=cyc;stats.byCount[cnt]=(stats.byCount[cnt]||0)+1;stats.witness??={z,a,k,A,cyc}}}return stats}
+for(let [B,t] of [[[1,2,12,3,5,10,4,8,7],9],[[1,2,12,8,10,4,11,9,3,5],6],[[1,2,12,6,9,7,11,10,4,3],5],[[1,9,7,2,10,8,11,12,5],3]])console.log(JSON.stringify(scan(B,t,13)));let direct=[1,2,12,6,9,5,3,7,4,10,11];if(!strong(direct,13))throw Error('direct negative control witness');
