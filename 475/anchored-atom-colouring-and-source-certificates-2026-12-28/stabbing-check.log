@@ -1,0 +1,1 @@
+{"stats":{"sets":635,"cycles":9038,"arcs":12667,"stabbingPass":9038,"construct":60242,"mutFail":60242,"strictVsShort":383,"strictQ3":317,"blockPacking":0},"ex":{"p":11,"C":[8,6,4,3,5,7],"t":10,"atoms":[6,24,33,74,100,114],"U":[10,36,50],"ci":[1,1,1],"exposed":2,"X":[6,4],"arcs":[[0,4],[1,2],[5,3]]}}

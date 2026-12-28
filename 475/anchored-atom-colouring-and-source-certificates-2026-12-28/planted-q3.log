@@ -1,0 +1,1 @@
+{"fixtures":2319,"eligible":538,"eligibleByPairs":{"5":128,"6":179,"7":231},"cycles":3977,"qual":436,"qualRestrictedOnly":302,"hitSuccess":436,"fail":0,"stabCases":3977,"stabTotal":478,"maxStab":2,"actualSources":114841,"localSources":107859,"coverSources":107891,"localCycles":3977,"coverCycles":3977,"satChecks":345999}
