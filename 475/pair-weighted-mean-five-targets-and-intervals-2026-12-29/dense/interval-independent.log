@@ -1,0 +1,2 @@
+{"p":17,"C":[6,9,10,15,16],"strict":{"bases":75,"partitions":23920,"legal":9155,"hits":0},"cert":true,"mutationRejected":true,"B":[6,-7,5,-3,4,-2,-1,8,1,2,-4,3,-5,7,-6,-8]}
+{"p":19,"C":[6,8,14,15],"strict":{"bases":65,"partitions":14255,"legal":3818,"hits":0},"cert":true,"mutationRejected":true,"B":[5,-6,7,-8,4,1,-2,3,9,-3,2,-1,-4,8,-7,6,-5,-9]}

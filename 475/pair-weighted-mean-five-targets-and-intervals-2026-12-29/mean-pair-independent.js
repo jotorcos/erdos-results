@@ -1,0 +1,20 @@
+// Independent logarithmic certificate: reciprocal power-series at y=1-1/x, x in [1,2].
+const U=10n**18n,G=BigInt;const Q=(a,b=1)=>[G(a),G(b)],plus=(a,b)=>[a[0]*b[1]+b[0]*a[1],a[1]*b[1]],times=(a,b)=>[a[0]*b[0],a[1]*b[1]],minus=(a,b)=>plus(a,[-b[0],b[1]]),inv=a=>[a[1],a[0]],pow=(a,b)=>[a[0]**G(b),a[1]**G(b)],lt=(a,b)=>a[0]*b[1]<b[0]*a[1],div=(a,b)=>times(a,inv(b));const floor=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ceil=(a,b)=>-floor(-a,b);const fixed=a=>[floor(U*a[0],a[1]),ceil(U*a[0],a[1])];const summ=(...a)=>[a.reduce((s,v)=>s+v[0],0n),a.reduce((s,v)=>s+v[1],0n)],mult=(a,c)=>c[0]>=0n?[floor(a[0]*c[0],c[1]),ceil(a[1]*c[0],c[1])]:[floor(a[1]*c[0],c[1]),ceil(a[0]*c[0],c[1])];
+function lnBase(a,b){let y=a-b,l=0n,h=0n;if(y<0n||y*2n>a)throw Error('norm');for(let i=1n;i<=80n;i++){let p=U*y**i,q=i*a**i;l+=floor(p,q);h+=ceil(p,q)}return [l,h+ceil(U*y**81n,81n*a**80n*b)]}
+const LOG2=lnBase(2n,1n);function ln(x){let [a,b]=x;if(a<b)return mult(ln(inv(x)),Q(-1));let k=0;while(a>2n*b){b*=2n;k++}return summ(lnBase(a,b),mult(LOG2,Q(k)))}
+const logMul=(x,a)=>mult(ln(x),a),neg=a=>[-a[0],a[1]],one=Q(1),zero=Q(0);
+// [D numerator /1000, n, T /1000, z /1000, s /1e6, theta boundaries /1000, d /1000, cut /1000, R /1e6, floor stationary]
+const rows=[[6900,50000,322,1000,80000,900,1000,330,20,998000,11],[5800,50000,322,1000,80000,750,1000,330,20,998000,11],[4500,50000,328,945,115000,500,1000,323,20,998500,7],[4400,100000,348,755,147000,0,10,283,20,999300,4],[4294,3000000,342,814,136222,0,1000,290,25,999977,5]];
+for(const [Dn,n,Tn,zn,sn,ql,qh,dn,cn,rn,j] of rows){const t=Q(Tn,1000),Z=Q(zn,1000),s=Q(sn,1000000),D=Q(Dn,1000),r=Q(rn,1000000),LR=ln(r),m=minus(one,times(Q(2),t)),w=minus(one,times(Q(3,2),t)),I=summ(logMul(m,m),logMul(w,times(Q(-4,3),w)));
+const u=pow(Z,3),b=pow(plus(one,pow(Z,2)),3);let du=minus(inv(s),inv(u));if(lt(du,Q(j))||!lt(du,Q(j+1)))throw Error('wrong discrete max');
+let dp=minus(plus(one,inv(times(Q(2),s))),div(b,times(Q(2),u)));if(lt(dp,one))dp=one;
+let fp=summ(mult(ln(plus(b,times(times(Q(2),minus(dp,one)),u))),Q(1,2)),fixed(neg(times(s,dp))));
+let midmax=-U,medmax=-U,medcount=0,midcount=0;const H=(alpha,L)=>summ(logMul(div(alpha,L),alpha),logMul(div(minus(L,alpha),L),minus(L,alpha)));function test(e,mid){if(e[1]>=LR[0])throw Error('FAIL '+Dn);if(mid){midcount++;if(e[1]>midmax)midmax=e[1]}else{medcount++;if(e[1]>medmax)medmax=e[1]}}
+for(let i of [j,j+1]){let fu=summ(ln(plus(one,times(Q(i),u))),fixed(neg(times(s,Q(i)))));for(let qn of [ql,qh]){let q=Q(qn,1000),g=mult(summ(mult(fu,minus(one,q)),mult(fp,q),fixed(times(s,D))),Q(1,3));for(let a of [t,minus(one,t)])test(summ(g,I,logMul(Z,neg(a)),H(a,one)),true)}}
+const slabs=cn===25?[[25,65,150,315],[65,100,200,1000],[100,160,260,1000],[160,220,310,1000],[220,Tn+1,380,1000]]:[[20,75,160,999-2*Tn],[75,100,220,1000],[100,160,280,1000],[160,220,330,1000],[220,Tn+1,390,1000]];
+for(const [a0,a1,xn,Ln] of slabs){const x=Q(xn,1000),L=Q(Ln,1000);for(const qn of [ql,qh]){const q=Q(qn,1000),f=summ(logMul(plus(one,pow(x,2)),times(q,Q(1,2))),logMul(plus(one,pow(x,3)),times(minus(D,q),Q(1,3))));for(const an of [a0,a1]){const a=Q(an,1000);test(summ(f,logMul(x,neg(a)),H(a,L),Ln===1000?I:[0n,0n]),false)}}}
+let dens=summ(ln(Q(4)),fixed(div(times(Q(8),t),minus(m,Q(4,n)))),logMul(div(minus(one,t),w),Q(4))),tail=summ(ln(Q(400000)),ln(Q(n)),logMul(Q(n+1),Q(2)),mult(LR,Q(n)));
+if(dens[1]>=ln(Q(200000))[0]||tail[1]>=ln(Q(1,100))[0]||!lt(times(r,pow(Q(n+1,n),3)),one))throw Error('tail');
+let d=Q(dn,1000),c=Q(cn,1000),B=plus(div(D,Q(3)),Q(1,6)),a=minus(one,div(plus(c,Q(1,n)),pow(d,2))),b0=minus(one,div(times(times(Q(2),B),plus(c,Q(2,n))),pow(d,2)));if(!lt(zero,a)||!lt(zero,b0)||lt(minus(minus(m,Q(1,n)),c),d))throw Error('short');
+let term1=div(times(Q(8),D),times(pow(d,3),Q(n))),term2=div(Q(12),times(times(a,pow(d,4)),Q(n))),term3=div(times(Q(240),pow(B,2)),times(times(b0,pow(d,5)),Q(G(n)**2n)));if(!lt(plus(plus(term1,term2),term3),Q(9,10)))throw Error('small');
+console.log(JSON.stringify({Dn,n,midcount,medcount,midmax:String(midmax),medmax:String(medmax),density:String(dens[1]),tail:String(tail[1]),units:'1e-18'}));}

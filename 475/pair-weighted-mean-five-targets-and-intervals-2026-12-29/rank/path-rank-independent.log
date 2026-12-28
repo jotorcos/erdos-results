@@ -1,0 +1,3 @@
+{"literalAtoms":16,"rankQ":9,"rank59":9,"det":"5","matchings":73,"hadSquared":43200,"core":[["2","2","1"],["-1","0","0"],["2","1","3"]]}
+{"total":2000,"comparisons":12000,"nonunitFull":158,"mutants":250,"mutReject":250}
+{"balanced":12,"unbalanced":12}
