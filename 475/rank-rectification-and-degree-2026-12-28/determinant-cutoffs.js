@@ -1,0 +1,3 @@
+console.log(JSON.stringify((()=>{
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}const fac=n=>{let z=1n;for(let i=2;i<=n;i++)z*=BigInt(i);return z};function isqrt(x){if(x<2n)return x;let h=1n<<BigInt(Math.ceil(x.toString(2).length/2));while(true){let d=(h+x/h)/2n;if(d>=h)return h;h=d}}let rows=[];for(let n=2;n<=30;n++){let H=isqrt(BigInt(n+1)**BigInt(n+1))/(2n**BigInt(n));let C=fac(2*n)/(fac(n)**2n),num=2n**BigInt(n)*fac(n),T=num/C;let H0=isqrt(BigInt(n)**BigInt(n))/(2n**BigInt(n-1));rows.push({n,Hadamard:String(H),zeroTotalHadamard:String(H0),twoSidedFloor:String(T),ratio:Number(T)/Number(H)})}return rows
+})(),null,2));

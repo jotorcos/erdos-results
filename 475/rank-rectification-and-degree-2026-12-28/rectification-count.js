@@ -1,0 +1,6 @@
+console.log(JSON.stringify((()=>{
+function exact(p,n){let D=Array.from({length:n+1},()=>Array(p).fill(0n));D[0][0]=1n;let L=[],H=[];function save(m){L[m]=[];H[m]=[];for(let k=0;k<=n;k++){let low=0n,high=0n;for(let s=0;s<p;s++){if(s<p-m-1)low+=D[k][s];else high+=D[k][s]}L[m][k]=low;H[m][k]=high}}save(0);for(let m=1;m<p;m++){for(let k=n;k>=1;k--)for(let s=p-1;s>=m;s--)D[k][s]+=D[k-1][s-m];save(m)}let c=D[n].reduce((a,b)=>a+b,0n);for(let r=1;r<p;r++)for(let a=0;a<n;a++)c+=H[r-1][a]*L[p-r-1][n-1-a];return c}
+function fact(n){let a=1n;for(let i=2;i<=n;i++)a*=BigInt(i);return a}
+function test(){let checked=0,finite=[];for(let p of [5,7,11,13,17,19]){let cnt=Array(p).fill(0n);for(let m=1;m<(1<<(p-1));m++){let A=[];for(let i=1;i<p;i++)if(m&1<<(i-1))A.push(i);let P=A.reduce((a,b)=>a+b),top=0;for(let k=0;k<=A.length;k++){if(P-top<p&&k*p-top<p){cnt[A.length]++;break}if(k<A.length)top+=A[A.length-1-k]}checked++}for(let n=1;n<p;n++)if(cnt[n]!==exact(p,n))throw Error('finite');finite.push({p,checked:(1<<(p-1))-1})}let rows=[];for(let [p,n] of [[53,14],[101,15],[151,18],[211,21],[503,22],[503,33],[1009,31]]){let a=exact(p,n),total=fact(p-1)/(fact(n)*fact(p-1-n)),num=a*BigInt((p-1)/2);rows.push({p,n,N:String(a),total:String(total),unionNum:String(num),ratio:Number(num)/Number(total)})}return {checked,finite,rows}}
+return test()
+})(),null,2));

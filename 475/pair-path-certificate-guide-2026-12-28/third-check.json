@@ -1,0 +1,194 @@
+[
+  {
+    "k": 2,
+    "full": false,
+    "seed": 0,
+    "step": 1,
+    "paths": 8,
+    "events": 20,
+    "nodes": 16,
+    "prune": {
+      "D": 0,
+      "T": 0,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 2,
+    "full": true,
+    "seed": 0,
+    "step": 1,
+    "paths": 8,
+    "events": 24,
+    "nodes": 39,
+    "prune": {
+      "D": 0,
+      "T": 0,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 3,
+    "full": false,
+    "seed": 0,
+    "step": 1,
+    "paths": 48,
+    "events": 58,
+    "nodes": 210,
+    "prune": {
+      "D": 0,
+      "T": 0,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 3,
+    "full": true,
+    "seed": 0,
+    "step": 1,
+    "paths": 48,
+    "events": 72,
+    "nodes": 623,
+    "prune": {
+      "D": 0,
+      "T": 56,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 4,
+    "full": false,
+    "seed": 0,
+    "step": 1,
+    "paths": 384,
+    "events": 128,
+    "nodes": 419,
+    "prune": {
+      "D": 0,
+      "T": 0,
+      "P": 8
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 4,
+    "full": true,
+    "seed": 0,
+    "step": 1,
+    "paths": 384,
+    "events": 168,
+    "nodes": 2374,
+    "prune": {
+      "D": 0,
+      "T": 117,
+      "P": 8
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 5,
+    "full": false,
+    "seed": 0,
+    "step": 1,
+    "paths": 3840,
+    "events": 250,
+    "nodes": 929,
+    "prune": {
+      "D": 0,
+      "T": 0,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 5,
+    "full": true,
+    "seed": 0,
+    "step": 1,
+    "paths": 3840,
+    "events": 340,
+    "nodes": 3576,
+    "prune": {
+      "D": 0,
+      "T": 37,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 6,
+    "full": false,
+    "seed": 0,
+    "step": 1,
+    "paths": 46080,
+    "events": 452,
+    "nodes": 2007,
+    "prune": {
+      "D": 0,
+      "T": 0,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 6,
+    "full": true,
+    "seed": 0,
+    "step": 1,
+    "paths": 46080,
+    "events": 624,
+    "nodes": 8336,
+    "prune": {
+      "D": 3,
+      "T": 116,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 7,
+    "full": true,
+    "seed": 1,
+    "step": 503,
+    "paths": 1283,
+    "events": 1064,
+    "nodes": 60259,
+    "prune": {
+      "D": 388,
+      "T": 575,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  },
+  {
+    "k": 7,
+    "full": true,
+    "seed": 19,
+    "step": 317,
+    "paths": 2036,
+    "events": 1064,
+    "nodes": 52432,
+    "prune": {
+      "D": 336,
+      "T": 672,
+      "P": 0
+    },
+    "open": false,
+    "cap": false
+  }
+]

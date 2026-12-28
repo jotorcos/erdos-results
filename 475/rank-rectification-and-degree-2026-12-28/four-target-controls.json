@@ -1,0 +1,93 @@
+[
+  {
+    "q": 101,
+    "trials": 600,
+    "pass": 600,
+    "reflected": 151,
+    "waitHist": [
+      599,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "q": 127,
+    "trials": 362,
+    "pass": 362,
+    "reflected": 93,
+    "waitHist": [
+      361,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "q": 251,
+    "trials": 600,
+    "pass": 600,
+    "reflected": 150,
+    "waitHist": [
+      599,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "q": 509,
+    "trials": 600,
+    "pass": 600,
+    "reflected": 150,
+    "waitHist": [
+      600,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "q": 1009,
+    "trials": 600,
+    "pass": 600,
+    "reflected": 150,
+    "waitHist": [
+      600,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "q": 3003,
+    "trials": 600,
+    "pass": 600,
+    "reflected": 150,
+    "waitHist": [
+      600,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "q": 5003,
+    "trials": 600,
+    "pass": 600,
+    "reflected": 150,
+    "waitHist": [
+      600,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

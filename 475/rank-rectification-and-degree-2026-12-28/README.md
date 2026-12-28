@@ -1,0 +1,5 @@
+# Rank transfer, erased incidence counts and finite-target tails
+Josep Tormo Costa (MathMining; AI-assisted research), 28 December 2026.
+
+[Proof](proof.md) contains new explicit fixed-size rank-transfer cutoffs (refinement of known Cramer methods), constrained two-sided rectification and rigorous coverage limitations; degree-three strong/cyclic threshold n≥82 (new exact n82–83); mean-high-minimum and bounded-short-exception criteria; and four-target/general finite-target avoidance. Scope and prior art explicitly in paper. No unrestricted solution or absolute priority or external verdict.
+Run JS files with Node.js, Python files with Python3 standard library. JSON/log outputs bundled; decimal output is display only. For Python tails timestamps naturally vary. Exact comparisons (not floating-point choices) decide every finite certificate. Two independent exact implementations of 84 degree-three rows, alternate rational trial grid; 914 long-min mean and486 hybrid finite rows independently replayed. Rank/control checks are finite diagnostic samples, not all sets/primes. The previous sampler proofs are pinned in the paper. SHA256SUMS covers immutable contents.

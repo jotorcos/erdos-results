@@ -1,0 +1,205 @@
+[
+  {
+    "n": 2,
+    "Hadamard": "1",
+    "zeroTotalHadamard": "1",
+    "twoSidedFloor": "1",
+    "ratio": 1
+  },
+  {
+    "n": 3,
+    "Hadamard": "2",
+    "zeroTotalHadamard": "1",
+    "twoSidedFloor": "2",
+    "ratio": 1
+  },
+  {
+    "n": 4,
+    "Hadamard": "3",
+    "zeroTotalHadamard": "2",
+    "twoSidedFloor": "5",
+    "ratio": 1.6666666666666667
+  },
+  {
+    "n": 5,
+    "Hadamard": "6",
+    "zeroTotalHadamard": "3",
+    "twoSidedFloor": "15",
+    "ratio": 2.5
+  },
+  {
+    "n": 6,
+    "Hadamard": "14",
+    "zeroTotalHadamard": "6",
+    "twoSidedFloor": "49",
+    "ratio": 3.5
+  },
+  {
+    "n": 7,
+    "Hadamard": "32",
+    "zeroTotalHadamard": "14",
+    "twoSidedFloor": "187",
+    "ratio": 5.84375
+  },
+  {
+    "n": 8,
+    "Hadamard": "76",
+    "zeroTotalHadamard": "32",
+    "twoSidedFloor": "802",
+    "ratio": 10.552631578947368
+  },
+  {
+    "n": 9,
+    "Hadamard": "195",
+    "zeroTotalHadamard": "76",
+    "twoSidedFloor": "3821",
+    "ratio": 19.594871794871796
+  },
+  {
+    "n": 10,
+    "Hadamard": "521",
+    "zeroTotalHadamard": "195",
+    "twoSidedFloor": "20112",
+    "ratio": 38.602687140115165
+  },
+  {
+    "n": 11,
+    "Hadamard": "1458",
+    "zeroTotalHadamard": "521",
+    "twoSidedFloor": "115885",
+    "ratio": 79.48216735253773
+  },
+  {
+    "n": 12,
+    "Hadamard": "4248",
+    "zeroTotalHadamard": "1458",
+    "twoSidedFloor": "725546",
+    "ratio": 170.79708097928437
+  },
+  {
+    "n": 13,
+    "Hadamard": "12867",
+    "zeroTotalHadamard": "4248",
+    "twoSidedFloor": "4904693",
+    "ratio": 381.1838812465998
+  },
+  {
+    "n": 14,
+    "Hadamard": "40389",
+    "zeroTotalHadamard": "12867",
+    "twoSidedFloor": "35604441",
+    "ratio": 881.5380672955507
+  },
+  {
+    "n": 15,
+    "Hadamard": "131072",
+    "zeroTotalHadamard": "40389",
+    "twoSidedFloor": "276241353",
+    "ratio": 2107.554267883301
+  },
+  {
+    "n": 16,
+    "Hadamard": "438870",
+    "zeroTotalHadamard": "131072",
+    "twoSidedFloor": "2281218919",
+    "ratio": 5197.937701369426
+  },
+  {
+    "n": 17,
+    "Hadamard": "1513361",
+    "zeroTotalHadamard": "438870",
+    "twoSidedFloor": "19977947511",
+    "ratio": 13201.045560841068
+  },
+  {
+    "n": 18,
+    "Hadamard": "5365612",
+    "zeroTotalHadamard": "1513361",
+    "twoSidedFloor": "184938714105",
+    "ratio": 34467.40355154267
+  },
+  {
+    "n": 19,
+    "Hadamard": "19531250",
+    "zeroTotalHadamard": "5365612",
+    "twoSidedFloor": "1804402048433",
+    "ratio": 92385.3848797696
+  },
+  {
+    "n": 20,
+    "Hadamard": "72895829",
+    "zeroTotalHadamard": "19531250",
+    "twoSidedFloor": "18506687676241",
+    "ratio": 253878.5542344405
+  },
+  {
+    "n": 21,
+    "Hadamard": "278624678",
+    "zeroTotalHadamard": "72895829",
+    "twoSidedFloor": "199059738176163",
+    "ratio": 714436.8532071054
+  },
+  {
+    "n": 22,
+    "Hadamard": "1089457290",
+    "zeroTotalHadamard": "278624678",
+    "twoSidedFloor": "2240579378541005",
+    "ratio": 2056601.3914515227
+  },
+  {
+    "n": 23,
+    "Hadamard": "4353564672",
+    "zeroTotalHadamard": "1089457290",
+    "twoSidedFloor": "26339255361070929",
+    "ratio": 6050043.43463005
+  },
+  {
+    "n": 24,
+    "Hadamard": "17763568394",
+    "zeroTotalHadamard": "4353564672",
+    "twoSidedFloor": "322795980595252245",
+    "ratio": 18171798.22407096
+  },
+  {
+    "n": 25,
+    "Hadamard": "73944117820",
+    "zeroTotalHadamard": "17763568394",
+    "twoSidedFloor": "4117295670857809258",
+    "ratio": 55681179.14234127
+  },
+  {
+    "n": 26,
+    "Hadamard": "313784096785",
+    "zeroTotalHadamard": "73944117820",
+    "twoSidedFloor": "54574350460781942326",
+    "ratio": 173923251.75158715
+  },
+  {
+    "n": 27,
+    "Hadamard": "1356446145698",
+    "zeroTotalHadamard": "313784096785",
+    "twoSidedFloor": "750654745017170489739",
+    "ratio": 553398118.6041844
+  },
+  {
+    "n": 28,
+    "Hadamard": "5969405631269",
+    "zeroTotalHadamard": "1356446145698",
+    "twoSidedFloor": "10700242183517484799190",
+    "ratio": 1792513835.459157
+  },
+  {
+    "n": 29,
+    "Hadamard": "26726922020316",
+    "zeroTotalHadamard": "5969405631269",
+    "twoSidedFloor": "157875503093652714317873",
+    "ratio": 5906984087.941232
+  },
+  {
+    "n": 30,
+    "Hadamard": "121676409135258",
+    "zeroTotalHadamard": "26726922020316",
+    "twoSidedFloor": "2408270386174363438747227",
+    "ratio": 19792418294.472187
+  }
+]
