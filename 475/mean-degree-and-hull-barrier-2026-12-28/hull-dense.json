@@ -1,0 +1,18 @@
+[
+  {
+    "p": 19,
+    "k": 6,
+    "count": 18564,
+    "zsf": 0,
+    "complement": 12,
+    "minIntersection": 3
+  },
+  {
+    "p": 23,
+    "k": 7,
+    "count": 170544,
+    "zsf": 0,
+    "complement": 15,
+    "minIntersection": 5
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "attempts": 27500,
+  "cyclic": 10368,
+  "withTwin": 9708,
+  "edges": 36182,
+  "strict": 100,
+  "actualGood": 35105,
+  "nontrivialBad": 1077,
+  "assignments": 667210
+}

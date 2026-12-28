@@ -1,0 +1,86 @@
+[
+  {
+    "spec": [
+      9,
+      1
+    ],
+    "attempts": 50000,
+    "eligible": 0,
+    "tests": 0,
+    "pass": 0,
+    "k3neg": 0,
+    "k3eligible": 0
+  },
+  {
+    "spec": [
+      15,
+      1
+    ],
+    "attempts": 50000,
+    "eligible": 333,
+    "tests": 333,
+    "pass": 333,
+    "k3neg": 333,
+    "k3eligible": 333
+  },
+  {
+    "spec": [
+      21,
+      1
+    ],
+    "attempts": 50000,
+    "eligible": 2443,
+    "tests": 2443,
+    "pass": 2443,
+    "k3neg": 2443,
+    "k3eligible": 2443
+  },
+  {
+    "spec": [
+      27,
+      1
+    ],
+    "attempts": 50000,
+    "eligible": 4960,
+    "tests": 4960,
+    "pass": 4960,
+    "k3neg": 4960,
+    "k3eligible": 4960
+  },
+  {
+    "spec": [
+      33,
+      1
+    ],
+    "attempts": 50000,
+    "eligible": 7643,
+    "tests": 7643,
+    "pass": 7643,
+    "k3neg": 7643,
+    "k3eligible": 7643
+  },
+  {
+    "spec": [
+      3,
+      9
+    ],
+    "attempts": 50000,
+    "eligible": 4837,
+    "tests": 4837,
+    "pass": 4837,
+    "k3neg": 4837,
+    "k3eligible": 4837
+  },
+  {
+    "spec": [
+      3,
+      3
+    ],
+    "attempts": 50000,
+    "eligible": 0,
+    "tests": 0,
+    "pass": 0,
+    "k3neg": 0,
+    "k3eligible": 0
+  }
+]
