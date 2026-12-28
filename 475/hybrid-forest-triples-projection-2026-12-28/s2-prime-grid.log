@@ -1,0 +1,1 @@
+[{"D":3,"N":135,"rows":128,"maxTrace":27,"nativeSize":45,"good":50,"bad":50,"degree":3,"primeBits":521,"radixBits":257},{"D":4,"N":405,"rows":396,"maxTrace":81,"nativeSize":135,"good":50,"bad":50,"degree":4,"primeBits":1279,"radixBits":920},{"D":5,"N":1215,"rows":1204,"maxTrace":243,"nativeSize":405,"good":50,"bad":50,"degree":5,"primeBits":4423,"radixBits":3113}]
