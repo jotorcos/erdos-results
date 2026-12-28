@@ -1,0 +1,344 @@
+{
+  "literal": [
+    {
+      "p": 11,
+      "checked": 22,
+      "success": 6,
+      "brute": 22,
+      "edges": 40,
+      "bySize": {
+        "3": {
+          "checked": 10,
+          "success": 4
+        },
+        "4": {
+          "checked": 10,
+          "success": 2
+        },
+        "5": {
+          "checked": 2,
+          "success": 0
+        }
+      }
+    },
+    {
+      "p": 13,
+      "checked": 56,
+      "success": 10,
+      "brute": 56,
+      "edges": 86,
+      "bySize": {
+        "3": {
+          "checked": 16,
+          "success": 6
+        },
+        "4": {
+          "checked": 24,
+          "success": 4
+        },
+        "5": {
+          "checked": 12,
+          "success": 0
+        },
+        "6": {
+          "checked": 4,
+          "success": 0
+        }
+      }
+    },
+    {
+      "p": 17,
+      "checked": 368,
+      "success": 36,
+      "brute": 368,
+      "edges": 416,
+      "bySize": {
+        "3": {
+          "checked": 32,
+          "success": 10
+        },
+        "4": {
+          "checked": 80,
+          "success": 14
+        },
+        "5": {
+          "checked": 96,
+          "success": 4
+        },
+        "6": {
+          "checked": 96,
+          "success": 2
+        },
+        "7": {
+          "checked": 64,
+          "success": 6
+        }
+      }
+    },
+    {
+      "p": 19,
+      "checked": 882,
+      "success": 64,
+      "brute": 0,
+      "edges": 834,
+      "bySize": {
+        "3": {
+          "checked": 42,
+          "success": 12
+        },
+        "4": {
+          "checked": 126,
+          "success": 22
+        },
+        "5": {
+          "checked": 198,
+          "success": 6
+        },
+        "6": {
+          "checked": 264,
+          "success": 4
+        },
+        "7": {
+          "checked": 252,
+          "success": 20
+        }
+      }
+    },
+    {
+      "p": 23,
+      "checked": 4048,
+      "success": 158,
+      "brute": 0,
+      "edges": 2594,
+      "bySize": {
+        "3": {
+          "checked": 66,
+          "success": 16
+        },
+        "4": {
+          "checked": 264,
+          "success": 44
+        },
+        "5": {
+          "checked": 616,
+          "success": 10
+        },
+        "6": {
+          "checked": 1232,
+          "success": 8
+        },
+        "7": {
+          "checked": 1870,
+          "success": 80
+        }
+      }
+    }
+  ],
+  "dilation": [
+    {
+      "p": 17,
+      "by": {
+        "3": {
+          "sets": 32,
+          "orbits": 2,
+          "covered": 2,
+          "dilations": 7
+        },
+        "4": {
+          "sets": 80,
+          "orbits": 5,
+          "covered": 4,
+          "dilations": 35
+        },
+        "5": {
+          "sets": 96,
+          "orbits": 6,
+          "covered": 2,
+          "dilations": 80
+        },
+        "6": {
+          "sets": 96,
+          "orbits": 6,
+          "covered": 1,
+          "dilations": 82
+        },
+        "7": {
+          "sets": 64,
+          "orbits": 4,
+          "covered": 3,
+          "dilations": 40
+        },
+        "8": {
+          "sets": 16,
+          "orbits": 1,
+          "covered": 0,
+          "dilations": 16
+        }
+      }
+    },
+    {
+      "p": 19,
+      "by": {
+        "3": {
+          "sets": 42,
+          "orbits": 3,
+          "covered": 3,
+          "dilations": 10
+        },
+        "4": {
+          "sets": 126,
+          "orbits": 7,
+          "covered": 6,
+          "dilations": 41
+        },
+        "5": {
+          "sets": 198,
+          "orbits": 11,
+          "covered": 3,
+          "dilations": 171
+        },
+        "6": {
+          "sets": 264,
+          "orbits": 16,
+          "covered": 2,
+          "dilations": 239
+        },
+        "7": {
+          "sets": 252,
+          "orbits": 14,
+          "covered": 9,
+          "dilations": 156
+        },
+        "8": {
+          "sets": 126,
+          "orbits": 7,
+          "covered": 4,
+          "dilations": 90
+        }
+      }
+    },
+    {
+      "p": 23,
+      "by": {
+        "3": {
+          "sets": 66,
+          "orbits": 3,
+          "covered": 3,
+          "dilations": 10
+        },
+        "4": {
+          "sets": 264,
+          "orbits": 12,
+          "covered": 12,
+          "dilations": 65
+        },
+        "5": {
+          "sets": 616,
+          "orbits": 28,
+          "covered": 5,
+          "dilations": 553
+        },
+        "6": {
+          "sets": 1232,
+          "orbits": 56,
+          "covered": 4,
+          "dilations": 1161
+        },
+        "7": {
+          "sets": 1870,
+          "orbits": 85,
+          "covered": 36,
+          "dilations": 1328
+        },
+        "8": {
+          "sets": 1870,
+          "orbits": 85,
+          "covered": 32,
+          "dilations": 1414
+        }
+      }
+    },
+    {
+      "p": 29,
+      "by": {
+        "3": {
+          "sets": 112,
+          "orbits": 4,
+          "covered": 4,
+          "dilations": 21
+        },
+        "4": {
+          "sets": 616,
+          "orbits": 22,
+          "covered": 22,
+          "dilations": 112
+        },
+        "5": {
+          "sets": 2156,
+          "orbits": 77,
+          "covered": 8,
+          "dilations": 2010
+        },
+        "6": {
+          "sets": 6468,
+          "orbits": 231,
+          "covered": 7,
+          "dilations": 6317
+        },
+        "7": {
+          "sets": 15264,
+          "orbits": 546,
+          "covered": 110,
+          "dilations": 13030
+        },
+        "8": {
+          "sets": 26712,
+          "orbits": 954,
+          "covered": 224,
+          "dilations": 22465
+        }
+      }
+    },
+    {
+      "p": 31,
+      "by": {
+        "3": {
+          "sets": 130,
+          "orbits": 5,
+          "covered": 5,
+          "dilations": 17
+        },
+        "4": {
+          "sets": 780,
+          "orbits": 26,
+          "covered": 26,
+          "dilations": 133
+        },
+        "5": {
+          "sets": 3036,
+          "orbits": 102,
+          "covered": 9,
+          "dilations": 2843
+        },
+        "6": {
+          "sets": 10120,
+          "orbits": 340,
+          "covered": 8,
+          "dilations": 9927
+        },
+        "7": {
+          "sets": 26730,
+          "orbits": 891,
+          "covered": 143,
+          "dilations": 23616
+        },
+        "8": {
+          "sets": 53460,
+          "orbits": 1782,
+          "covered": 354,
+          "dilations": 46150
+        }
+      }
+    }
+  ]
+}

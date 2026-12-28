@@ -1,0 +1,156 @@
+{
+  "rows": [
+    {
+      "p": 7,
+      "total": 63,
+      "one": 63,
+      "oneHigh": 0,
+      "opposite": 0,
+      "rankDrop": 0,
+      "rankOneStrict": 0
+    },
+    {
+      "p": 11,
+      "total": 1023,
+      "one": 837,
+      "oneHigh": 60,
+      "opposite": 0,
+      "rankDrop": 91,
+      "rankOneStrict": 0
+    },
+    {
+      "p": 13,
+      "total": 4095,
+      "one": 2653,
+      "oneHigh": 240,
+      "opposite": 0,
+      "rankDrop": 851,
+      "rankOneStrict": 0
+    },
+    {
+      "p": 17,
+      "total": 65535,
+      "one": 20886,
+      "oneHigh": 2752,
+      "opposite": 0,
+      "rankDrop": 31821,
+      "rankOneStrict": 336
+    },
+    {
+      "p": 19,
+      "total": 400,
+      "one": 42,
+      "oneHigh": 13,
+      "opposite": 0,
+      "rankDrop": 311,
+      "rankOneStrict": 3
+    },
+    {
+      "p": 23,
+      "total": 400,
+      "one": 68,
+      "oneHigh": 19,
+      "opposite": 1,
+      "rankDrop": 290,
+      "rankOneStrict": 11
+    },
+    {
+      "p": 29,
+      "total": 400,
+      "one": 78,
+      "oneHigh": 25,
+      "opposite": 0,
+      "rankDrop": 271,
+      "rankOneStrict": 7
+    },
+    {
+      "p": 43,
+      "total": 400,
+      "one": 85,
+      "oneHigh": 8,
+      "opposite": 0,
+      "rankDrop": 241,
+      "rankOneStrict": 2
+    },
+    {
+      "p": 59,
+      "total": 400,
+      "one": 100,
+      "oneHigh": 11,
+      "opposite": 0,
+      "rankDrop": 226,
+      "rankOneStrict": 9
+    },
+    {
+      "p": 101,
+      "total": 400,
+      "one": 143,
+      "oneHigh": 8,
+      "opposite": 0,
+      "rankDrop": 183,
+      "rankOneStrict": 14
+    },
+    {
+      "p": 251,
+      "total": 400,
+      "one": 175,
+      "oneHigh": 15,
+      "opposite": 0,
+      "rankDrop": 129,
+      "rankOneStrict": 9
+    },
+    {
+      "p": 1009,
+      "total": 400,
+      "one": 257,
+      "oneHigh": 6,
+      "opposite": 0,
+      "rankDrop": 40,
+      "rankOneStrict": 16
+    }
+  ],
+  "strict": {
+    "p": 1009,
+    "A": [
+      820,
+      811,
+      154,
+      295,
+      615,
+      994,
+      73,
+      837,
+      684,
+      646,
+      100,
+      336,
+      593
+    ],
+    "one": true,
+    "opposite": false,
+    "hi": 7,
+    "R": 1,
+    "P": 1,
+    "degree": 6,
+    "atoms": 6
+  },
+  "big": {
+    "p": 17,
+    "A": [
+      1,
+      3,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "one": true,
+    "opposite": false,
+    "hi": 1,
+    "R": 0,
+    "P": 0,
+    "degree": 4,
+    "atoms": 5
+  }
+}
