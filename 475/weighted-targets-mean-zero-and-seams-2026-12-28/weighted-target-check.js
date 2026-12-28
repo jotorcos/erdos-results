@@ -1,0 +1,19 @@
+let seed=124012345>>>0;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}function shuffle(a){for(let i=a.length-1;i>0;i--){let j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function assert(x){if(!x)throw Error('assert')}
+let scans=0,families=0,shortHits=0,longHits=0,runs=0,good=0,pivots=0,wrapRuns=0,allBad=0,jensen=0; 
+for(let it=0;it<8000;it++){let n=6+rnd(74),mode=it%3,R=Array.from({length:n},(_,i)=> mode===0?[i+1,0]:mode===1?[1,i]:[1+rnd(10),i]);shuffle(R);let add=(x,y)=>[x[0]+y[0],x[1]^y[1]],sub=(x,y)=>[x[0]-y[0],x[1]^y[1]],eq=(x,y)=>x[0]===y[0]&&x[1]===y[1],key=x=>x.join(','),S=R.reduce(add,[0,0]);let P=[[0,0]];for(let j=0;j<2*n;j++)P.push(add(P[j],R[j%n]));let sum=(s,l)=>sub(P[s+l],P[s]);let q0=2+rnd(7),K=new Map();for(let i=0;i<q0;i++){let f=sum(rnd(n),1+rnd(n-1));K.set(key(f),f)}if(it%100===0){for(let s=0;s<n;s++){let f=sum(s,2);K.set(key(f),f)}}
+let q=K.size,k=Math.ceil(Math.log2(16*q)),A=Math.floor(n/10),r=2*q/(2*q+1),L=[...K.values(),...[...K.values()].map(f=>sub(S,f))];let badPos=new Set(),covered=new Set(),M=0,spans=0,W=0,Wbad=0;for(let s=0;s<n;s++){for(let l=1;l<n;l++){let f=sum(s,l);if(K.has(key(f))){badPos.add(s);if(l>n/2){longHits++;assert(eq(sum((s+l)%n,n-l),sub(S,f)))}}}}
+for(let fi=0;fi<L.length;fi++){let f=L[fi],hits=[];families++;for(let s=0;s<n;s++){let count=0;for(let l=1;l<=Math.floor(n/2);l++){if(eq(sum(s,l),f)){hits.push([s,s+l]);count++;shortHits++;covered.add(fi<q?s:(s+l)%n)}}assert(count<=1)}let m=hits.length;if(!m)continue;for(let j=0;j<m;j++){let next=hits[(j+1)%m][1]+(j===m-1?n:0);assert(next>hits[j][1])}
+if(m<=k)continue;M+=m;let sx=0,ex=0;for(let j=0;j<m;j++){let ss=[],es=[];for(let a=0;a<=k;a++){let z=j+a;ss.push(hits[z%m][0]+Math.floor(z/m)*n);es.push(hits[z%m][1]+Math.floor(z/m)*n)}let dx=ss[k]-ss[0],dy=es[k]-es[0];sx+=dx;ex+=dy;spans+=dx+dy;runs++;let w=Math.pow(r,dx+dy);W+=w;if(dx>A||dy>A){Wbad+=w;continue}good++;if(es[k]>=n)wrapRuns++;assert(es[k]-ss[0]<n);for(let a=0;a<=k;a++){let v=es[a]-1;assert(v>=ss[a]&&v<es[a]);for(let b=0;b<a;b++)assert(!(v>=ss[b]&&v<es[b]));pivots++}}assert(sx===k*n&&ex===k*n)}
+for(let s of badPos)assert(covered.has(s));assert(Wbad<=2*q*n*Math.pow(r,A+1)+1e-8);if(M){assert(spans<=4*q*k*n);assert(W+1e-8>=M*Math.pow(r,spans/M));jensen++}if(badPos.size===n){allBad++;assert(M>=n-2*q*k)}scans++}
+let constants=0;assert(87n**2n*31n < 8n*32n**2n*29n);for(let q=2n;q<=50000n;q++){let k=0n,y=1n;while(y<16n*q){y*=2n;k++}assert(2n*k<=5n*q);let n=160n*q*q,A=n/10n;assert(32n*(n-2n*q*k)>=31n*n);assert(31n*(A+1n)>= (64n*k+31n*q)*(2n*q+1n));assert(80n*q<=5n*y);assert(3n*(q+1n)<8n*q);constants++}
+console.log(JSON.stringify({scans,families,shortHits,longHits,runs,good,pivots,wrapRuns,allBad,jensen,constants}));
+
+seed=124012345>>>0;
+let planted=0,plantedRuns=0,plantedPivots=0,plantedWrap=0,mutations=0;
+for(let u=0;u<100;u++){let n=128+2*u, q=2,k=5,A=Math.floor(n/10);let R=Array.from({length:n},(_,i)=>i),offset=rnd(n);R=R.slice(offset).concat(R.slice(0,offset));let hits=[];for(let s=0;s<n;s++)if((R[s]^R[(s+1)%n])===1)hits.push([s,s+2]);assert(hits.length===n/2);
+for(let j=0;j<hits.length;j++){let ss=[],es=[];for(let a=0;a<=k;a++){let z=j+a;ss.push(hits[z%hits.length][0]+Math.floor(z/hits.length)*n);es.push(hits[z%hits.length][1]+Math.floor(z/hits.length)*n)}assert(ss[k]-ss[0]===10&&es[k]-es[0]===10&&A>=10);let z=[];for(let a=0;a<=k;a++){let v=es[a]-1;assert(v>=ss[a]&&v<es[a]);for(let b=0;b<a;b++)assert(!(v>=ss[b]&&v<es[b]));z.push(v%n);plantedPivots++}assert(new Set(z).size===k+1);if(es[k]>=n)plantedWrap++;
+// flip one pivot by swapping its label with first position of a different interval; at least one original targeted interval must fail
+let a=z[0],b=ss[1]%n;[R[a],R[b]]=[R[b],R[a]];assert((R[ss[0]%n]^R[(ss[0]+1)%n])!==1);[R[a],R[b]]=[R[b],R[a]];mutations++;plantedRuns++}planted++}
+console.log(JSON.stringify({planted,plantedRuns,plantedPivots,plantedWrap,mutations}));
+

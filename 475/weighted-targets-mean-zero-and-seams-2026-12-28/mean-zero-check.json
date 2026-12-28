@@ -1,0 +1,117 @@
+{
+  "rows": [
+    {
+      "lo": 1,
+      "hi": 4,
+      "z": 80,
+      "s": 5,
+      "c": 10058,
+      "uOK": true,
+      "pOK": true,
+      "duOK": true,
+      "dpOK": true,
+      "endpoints": [
+        true,
+        true
+      ]
+    },
+    {
+      "lo": 4,
+      "hi": 10,
+      "z": 130,
+      "s": 20,
+      "c": 10185,
+      "uOK": true,
+      "pOK": true,
+      "duOK": true,
+      "dpOK": true,
+      "endpoints": [
+        true,
+        true
+      ]
+    },
+    {
+      "lo": 10,
+      "hi": 20,
+      "z": 186,
+      "s": 50,
+      "c": 10440,
+      "uOK": true,
+      "pOK": true,
+      "duOK": true,
+      "dpOK": true,
+      "endpoints": [
+        true,
+        true
+      ]
+    },
+    {
+      "lo": 20,
+      "hi": 30,
+      "z": 317,
+      "s": 175,
+      "c": 11503,
+      "uOK": true,
+      "pOK": true,
+      "duOK": true,
+      "dpOK": true,
+      "endpoints": [
+        true,
+        true
+      ]
+    },
+    {
+      "lo": 30,
+      "hi": 40,
+      "z": 363,
+      "s": 245,
+      "c": 12058,
+      "uOK": true,
+      "pOK": true,
+      "duOK": true,
+      "dpOK": true,
+      "endpoints": [
+        true,
+        true
+      ]
+    },
+    {
+      "lo": 40,
+      "hi": 45,
+      "z": 384,
+      "s": 280,
+      "c": 12350,
+      "uOK": true,
+      "pOK": true,
+      "duOK": true,
+      "dpOK": true,
+      "endpoints": [
+        true,
+        true
+      ]
+    },
+    {
+      "lo": 45,
+      "hi": 50,
+      "z": 403,
+      "s": 315,
+      "c": 12633,
+      "uOK": true,
+      "pOK": true,
+      "duOK": true,
+      "dpOK": true,
+      "endpoints": [
+        true,
+        true
+      ]
+    }
+  ],
+  "checks": {
+    "small": true,
+    "rp": true,
+    "rm": true,
+    "long": true,
+    "monotone": true,
+    "acceptance": true
+  }
+}

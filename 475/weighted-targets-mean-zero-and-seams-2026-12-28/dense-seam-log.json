@@ -1,0 +1,36 @@
+{
+  "cases": 2502,
+  "yes": 1124,
+  "nonzero": 967,
+  "paired": 790,
+  "strict": 548,
+  "mutations": 1118,
+  "example": {
+    "p": 13,
+    "C": [
+      4,
+      6,
+      10,
+      11,
+      12
+    ],
+    "r": [
+      2,
+      1,
+      8,
+      7,
+      5,
+      9,
+      3
+    ]
+  },
+  "internal": {
+    "cases": 2502,
+    "yes": 576,
+    "nonzero": 482,
+    "paired": 452,
+    "failed": 0,
+    "mutation": 576
+  },
+  "runtime": "hosted V8 seam approx 50s; internal 5.2s"
+}
