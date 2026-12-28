@@ -1,0 +1,24 @@
+# Phase127 — any-group n≥80 degree-three threshold completed
+
+Josep Tormo Costa, MathMining, AI-assisted; 28 December 2026. Exact primary and independent arithmetic.
+
+## Theorem
+For any abelian group (including 2- and 3-torsion), every finite set A of distinct nonzero labels with atomic degree at most3 and |A|≥80 has an ordering with no proper nonempty zero interval; strong when total nonzero, cyclic when total zero. This explicit structural threshold is not the unrestricted #475, not absolute priority, and not an external referee verdict.
+
+Proof: [Phase123](https://github.com/jotorcos/erdos-results/blob/7e9d28104d3414364d79c27ac906938a3ac0a362/475/sparse-rank-quadratic-targets-and-dense-2026-12-28/proof.md) established n≥81 any group. [Phase124/125/126 proofs and checkers](https://github.com/jotorcos/erdos-results/tree/d44078d1f180b9398897b367bfb956be1ab76ddd/475/high-minimum-sharp-targets-and-degree80-2026-12-28) close all n80 inverse-pair counts except p15–18, two disjoint good-center neighborhoods (branch2) with every nonpair atom a triangle and some low incidence-deficit cases. Phase126 used the Phase114 linear theorem only for injective doubling; the present argument closes those exact residual branches without using that theorem or any torsion assumption.
+
+Let p count distinct-label inverse pairs, n=80. [Phase120 §2](https://github.com/jotorcos/erdos-results/blob/29ff7f5b1d24f35183c2afab3e54056df991347d/475/degree-three-threshold-and-hull-hierarchy-2026-12-28/degree-proof.md) establishes W(l)/l! upper bound on probability of each specified internal ordered assignment of an l-set across all starts, where W(l) sums start likelihood bounds divided by binom(n,l). This bound is independent of the specific label order and extends throughout the middle interval range J+2≤l<n−J, not only short intervals. The endpoint sampler eliminates length1/2 and complements length≤J. Every remaining bad ordering has an inclusion-minimal zero interval of some size l. For a fixed zero-subset S, remove its a full inverse pairs and partition remaining labels deterministically into minimal atoms (canonical). In present residual case all atoms have size2 or3, so all remaining constituents are b triangles and l=2a+3b; their supports disjoint. Since l≥J+2≥21, each native constituent is proper. If any one constituent is contiguous in the l-permutation, that zero interval is not inclusion-minimal.
+
+For fixed a,b, the exact number of permutations of the l distinct labels avoiding every individual constituent contiguous is, by inclusion-exclusion and contracting disjoint specified blocks,
+ V(l,a,b)=Σ_{i=0}^aΣ_{j=0}^b (−2)^i(−6)^j binom(a,i)binom(b,j)(l−i−2j)!.
+A pair contributes 2! internal permutations and reduces length by1; a triple contributes 3! and reduces length by2. Simultaneous contractions commute. This counts only avoidance of individual constituents, not all proper zero intervals; hence upper bound. Maximize V over all a from0 to min(p,floor(l/2)) with l−2a nonnegative multiple of3, b=(l−2a)/3. For each fixed zero-subset S of that size its probability of realizing a minimal bad interval is at most W(l) max(V)/l!. Replace W(l) by this smaller rational weight in the previous middle entropy count, global cap and grouped cap greedy (same capacities, sort by *new* weights). All earlier cap arguments remain unchanged. The distribution bound applies pointwise per ordered assignment, so multiplication by allowed permutation count is legitimate and does not presume uniform internal order conditioned on S.
+
+Primary checker computes binomial double sum. Independent computes polynomial product Π(1−d! x^(d−1)) over all constituents, then evaluates Σc_k(l−k)!, maximizing independently across a,b. It verifies all counts within [0,l!]. Each computes its own prior likelihood and LP short-count bounds (primal vertex vs explicit dual), all rational. For all four residual p bins use Phase126 b2 old global/group cap factor .7921 (deficit0), stronger deficit caps unnecessary. Previous exact short bound unchanged. Same schedules as Phase126. Both implementations strict:
+p15 97726227075093 vs 97726225925737;
+p16 98741033247589 vs 98741031939946;
+p17 98237627882098 vs 98237626010625;
+p18 97988085997236 vs 97988084888798;
+all in units10^−14. No missing p80 bin. No dependence on linear odd-group theorem for n80 any group claim. Original Phase126 long-atom proof and earlier rows required for other branches; this is the final closure supplement.
+
+Reproduce `node degree80-allgroups-check.js`. Combined exact hosted-V8 execution returned the supplied JSON, all four + four assertions strict. All math claims internally checked only. No external verdict for this new threshold.
+Independent literal multiset-word enumeration: 11 small profiles, 151256 words, 59971 valid; 571 exact polynomial/double-sum comparisons up to length80. Root separately replayed combined exact code, identical JSON.

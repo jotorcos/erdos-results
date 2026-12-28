@@ -1,0 +1,16 @@
+// Independent uncovered-chain branching; witness validation from generated source.
+function check(log){let lines=log.trim().split('\n'),header=JSON.parse(lines[0]),record=new Map(),cnt={1:0,2:0};const encode=F=>F.reduce((s,x)=>s|(1<<(x-1)),0),key=F=>F.map(encode).sort((a,b)=>a-b).join(',');
+for(let line of lines.slice(1)){let {cut,witness:w}=JSON.parse(line),rel=cut.flatMap(C=>C.slice(1).map(y=>Array.from({length:5},(_,i)=>((C[0]>>i)&1)-((y>>i)&1))));if(!w.independent.every(i=>i>=0&&i<rel.length)||w.co.length!==w.independent.length||![1,2].includes(Math.abs(w.d)))throw 'witness';let t=w.t,nz=t.filter(Boolean);if(t.length!==5||!((nz.length>0&&nz.every(x=>x===1))||(nz.length===2&&nz[0]===-nz[1]&&Math.abs(nz[0])===1)))throw 'target';for(let i=0;i<5;i++){let s=0n;for(let j=0;j<w.co.length;j++)s+=BigInt(w.co[j])*BigInt(rel[w.independent[j]][i]);if(s!==BigInt(w.d)*BigInt(t[i]))throw 'relation'}
+cnt[Math.abs(w.d)]++;let k=key(cut);record.set(k,(record.get(k)||0)+1)}
+const n=5,full=31,pc=x=>{let c=0;while(x){x&=x-1;c++}return c},families=[];
+function rec(mask,used,ls){families.push({bits:used,ls});for(let x=mask;x<full;x++)if(ls.every(y=>(x&y)!==x&&(x&y)!==y&&!(pc(x)===pc(y)&&pc(x^y)===2)))rec(x+1,used|1<<(x-1),[...ls,x])}rec(1,0,[]);
+let perms=[],chains=[];function dfs(b,order,k){if(b===full){perms.push(order);chains.push(k);return}for(let j=0;j<n;j++)if(!(b>>j&1)){let t=b|1<<j;dfs(t,[...order,j],t===full?k:k|1<<(t-1))}}dfs(0,[],0);
+let hit=Array.from({length:120},()=>[]);for(let i=0;i<families.length;i++){let f=families[i],w=[0,0,0,0],count=0;for(let p=0;p<120;p++)if(f.bits&chains[p]){w[p>>5]|=1<<(p&31);hit[p].push(i);count++}f.w=w;f.count=count}
+let reps=[];for(let i=0;i<families.length;i++){let f=families[i],canon=true;for(let P of perms){let y=0;for(let s of f.ls){let x=0;for(let j=0;j<n;j++)if(s>>j&1)x|=1<<P[j];y|=1<<(x-1)}if(y<f.bits){canon=false;break}}if(canon&&f.count>=30)reps.push(i)}
+let covered=0,trials=0,seen=new Map();const allWords=[-1,-1,-1,0xffffff];
+for(let i of reps){let f=families[i],eligible=families.map((g,j)=>j).filter(j=>families[j].count<=f.count&&!(f.bits&families[j].bits)),eligibleSet=new Set(eligible);
+for(let j of eligible){let g=families[j];for(let k of eligible){if(k<j)continue;let h=families[k];if(g.bits&h.bits)continue;let sum=f.count+g.count+h.count;if(sum+f.count<120)continue;let used=f.bits|g.bits|h.bits,w=f.w.map((x,a)=>x|g.w[a]|h.w[a]),req=w.map((x,a)=>(~x)&allWords[a]);let p=-1;for(let z=0;z<4;z++)if(req[z]){p=z*32+(31-Math.clz32(req[z]&-req[z]));break}
+let last=p<0?eligible:hit[p];for(let l of last){if(l<k||!eligibleSet.has(l))continue;let t=families[l];if((used&t.bits)||sum+t.count<120)continue;trials++;if(req.some((x,z)=>(t.w[z]&x)!==x))continue;covered++;let ky=key([f.ls,g.ls,h.ls,t.ls]);seen.set(ky,(seen.get(ky)||0)+1);if(!record.has(ky))throw 'missing from prior cover';}}}}
+if(covered!==header.cuts||seen.size!==record.size||[...seen].some(([k,v])=>record.get(k)!==v)||cnt[1]!==4599||cnt[2]!==100)throw 'count mismatch';return {families:families.length,eligibleReps:reps.length,covered,trials,unique:seen.size,witnessCounts:cnt}}
+
+console.log(JSON.stringify(check(require('fs').readFileSync(process.argv[2]||'target-q4-injective-check.log','utf8'))));

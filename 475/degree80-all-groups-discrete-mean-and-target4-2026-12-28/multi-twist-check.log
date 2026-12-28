@@ -1,0 +1,6 @@
+{"p":17,"ordinaryBases":37,"oneBases":12,"multiBases":1,"old":1905,"nu":1393,"oldDilated":5812,"multiDilated":5716,"strict":103,"example":{"C":"1,13,15","E":[],"kind":"multi","par":4,"A":[6,10,4,16,2,14,8,3,12,7,11,5,9],"blocks":[["delete",12],[6],[10],[4],[16],[2],[14],[8],[3],[15,1,13],[7],[11],[5],[9]]}}
+{"p":19,"ordinaryBases":46,"oneBases":10,"multiBases":5,"old":3231,"nu":1408,"oldDilated":10995,"multiDilated":6531,"strict":31,"example":{"C":"3,4,9,17,18","E":[1],"kind":"multi","par":4,"A":[7,11,5,1,15,13,16,2,14,8,12,6,10],"blocks":[["delete",13],[7],[11],[5],[17,3],[15],[9,4],[16],[2],[14],[8],[12],[6],[10]]}}
+{"p":21,"ordinaryBases":56,"oneBases":15,"multiBases":19,"old":3511,"nu":398,"oldDilated":11803,"multiDilated":984,"strict":0,"example":null}
+{"p":25,"ordinaryBases":79,"oneBases":19,"multiBases":2,"old":6629,"nu":5868,"oldDilated":30770,"multiDilated":32585,"strict":821,"example":{"C":"7,9,15,21,23","E":[],"kind":"multi","par":4,"A":[16,10,14,8,20,6,18,4,24,2,22,13,1,3,19,5,17,11,12],"blocks":[[16],[10],[14],[8],[20],[6],[18],[4],[24],[2],[22],[12,3,23],[1],[21,7],[19],[5],[17],[11],[15,9,13]]}}
+{"independentP17":{"ordinaryOrOne":1905,"multi":1393,"strict":103}}
+{"tests":1920,"passes":115,"failures":1805,"positionChecks":18346,"cuts":115,"mutations":115}

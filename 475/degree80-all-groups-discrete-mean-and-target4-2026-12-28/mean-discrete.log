@@ -1,0 +1,461 @@
+[
+  {
+    "Dn": 427,
+    "n": 50000,
+    "checks": {
+      "small": true,
+      "rp": true,
+      "rm": true,
+      "baseOK": true,
+      "long": true,
+      "monotone": true,
+      "sum": true,
+      "perturb": true,
+      "densityOK": true,
+      "du5": true,
+      "du6": true,
+      "dpLT1": true,
+      "pOK": true,
+      "du5OK": true,
+      "du6OK": true
+    },
+    "slabs": [
+      [
+        25,
+        150,
+        0,
+        true
+      ],
+      [
+        25,
+        150,
+        1,
+        true
+      ],
+      [
+        65,
+        150,
+        0,
+        true
+      ],
+      [
+        65,
+        150,
+        1,
+        true
+      ],
+      [
+        65,
+        200,
+        0,
+        true
+      ],
+      [
+        65,
+        200,
+        1,
+        true
+      ],
+      [
+        100,
+        200,
+        0,
+        true
+      ],
+      [
+        100,
+        200,
+        1,
+        true
+      ],
+      [
+        100,
+        260,
+        0,
+        true
+      ],
+      [
+        100,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        260,
+        0,
+        true
+      ],
+      [
+        160,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        310,
+        0,
+        true
+      ],
+      [
+        160,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        310,
+        0,
+        true
+      ],
+      [
+        220,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        380,
+        0,
+        true
+      ],
+      [
+        220,
+        380,
+        1,
+        true
+      ],
+      [
+        343,
+        380,
+        0,
+        true
+      ],
+      [
+        343,
+        380,
+        1,
+        true
+      ]
+    ],
+    "mid": [
+      [
+        342,
+        true
+      ],
+      [
+        658,
+        true
+      ]
+    ]
+  },
+  {
+    "Dn": 428,
+    "n": 100000,
+    "checks": {
+      "small": true,
+      "rp": true,
+      "rm": true,
+      "baseOK": true,
+      "long": true,
+      "monotone": true,
+      "sum": true,
+      "perturb": true,
+      "densityOK": true,
+      "du5": true,
+      "du6": true,
+      "dpLT1": true,
+      "pOK": true,
+      "du5OK": true,
+      "du6OK": true
+    },
+    "slabs": [
+      [
+        25,
+        150,
+        0,
+        true
+      ],
+      [
+        25,
+        150,
+        1,
+        true
+      ],
+      [
+        65,
+        150,
+        0,
+        true
+      ],
+      [
+        65,
+        150,
+        1,
+        true
+      ],
+      [
+        65,
+        200,
+        0,
+        true
+      ],
+      [
+        65,
+        200,
+        1,
+        true
+      ],
+      [
+        100,
+        200,
+        0,
+        true
+      ],
+      [
+        100,
+        200,
+        1,
+        true
+      ],
+      [
+        100,
+        260,
+        0,
+        true
+      ],
+      [
+        100,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        260,
+        0,
+        true
+      ],
+      [
+        160,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        310,
+        0,
+        true
+      ],
+      [
+        160,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        310,
+        0,
+        true
+      ],
+      [
+        220,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        380,
+        0,
+        true
+      ],
+      [
+        220,
+        380,
+        1,
+        true
+      ],
+      [
+        343,
+        380,
+        0,
+        true
+      ],
+      [
+        343,
+        380,
+        1,
+        true
+      ]
+    ],
+    "mid": [
+      [
+        342,
+        true
+      ],
+      [
+        658,
+        true
+      ]
+    ]
+  },
+  {
+    "Dn": 429,
+    "n": 300000,
+    "checks": {
+      "small": true,
+      "rp": true,
+      "rm": true,
+      "baseOK": true,
+      "long": true,
+      "monotone": true,
+      "sum": true,
+      "perturb": true,
+      "densityOK": true,
+      "du5": true,
+      "du6": true,
+      "dpLT1": true,
+      "pOK": true,
+      "du5OK": true,
+      "du6OK": true
+    },
+    "slabs": [
+      [
+        25,
+        150,
+        0,
+        true
+      ],
+      [
+        25,
+        150,
+        1,
+        true
+      ],
+      [
+        65,
+        150,
+        0,
+        true
+      ],
+      [
+        65,
+        150,
+        1,
+        true
+      ],
+      [
+        65,
+        200,
+        0,
+        true
+      ],
+      [
+        65,
+        200,
+        1,
+        true
+      ],
+      [
+        100,
+        200,
+        0,
+        true
+      ],
+      [
+        100,
+        200,
+        1,
+        true
+      ],
+      [
+        100,
+        260,
+        0,
+        true
+      ],
+      [
+        100,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        260,
+        0,
+        true
+      ],
+      [
+        160,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        310,
+        0,
+        true
+      ],
+      [
+        160,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        310,
+        0,
+        true
+      ],
+      [
+        220,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        380,
+        0,
+        true
+      ],
+      [
+        220,
+        380,
+        1,
+        true
+      ],
+      [
+        343,
+        380,
+        0,
+        true
+      ],
+      [
+        343,
+        380,
+        1,
+        true
+      ]
+    ],
+    "mid": [
+      [
+        342,
+        true
+      ],
+      [
+        658,
+        true
+      ]
+    ]
+  }
+]

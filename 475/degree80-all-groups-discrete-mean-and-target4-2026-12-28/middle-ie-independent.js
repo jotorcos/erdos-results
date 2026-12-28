@@ -1,0 +1,7 @@
+// Independent multiset-word enumeration for atom-contiguity inclusion-exclusion.
+let fac=[1n];for(let j=1;j<=100;j++)fac.push(fac[j-1]*BigInt(j));const C=(n,k)=>fac[n]/fac[k]/fac[n-k];function formula(a,b){let l=2*a+3*b,s=0n;for(let i=0;i<=a;i++)for(let j=0;j<=b;j++)s+=(-2n)**BigInt(i)*(-6n)**BigInt(j)*C(a,i)*C(b,j)*fac[l-i-2*j];return s}
+let profiles=0,words=0,accepted=0,comparisons=0;for(let a=0;a<=5;a++)for(let b=0;b<=3;b++){let l=2*a+3*b;if(l>10||a+b<2)continue;let d=[...Array(a).fill(2),...Array(b).fill(3)],left=[...d],first=Array(d.length).fill(-1),last=Array(d.length).fill(-1),count=0n;
+function dfs(pos){if(pos===l){words++;if(d.every((x,i)=>last[i]-first[i]+1!==x)){accepted++;count++}return}for(let i=0;i<d.length;i++)if(left[i]){let f=first[i],t=last[i];if(f<0)first[i]=pos;last[i]=pos;left[i]--;dfs(pos+1);left[i]++;first[i]=f;last[i]=t}}
+dfs(0);count*=2n**BigInt(a)*6n**BigInt(b);if(count!==formula(a,b))throw 'formula';profiles++}
+for(let l=4;l<=80;l++)for(let a=0;a<=Math.floor(l/2);a++)if((l-2*a)%3===0){let b=(l-2*a)/3;if(a+b<2)continue;let P=[1n];for(let d of [...Array(a).fill(2),...Array(b).fill(3)]){let next=Array(P.length+d-1).fill(0n);for(let i=0;i<P.length;i++){next[i]+=P[i];next[i+d-1]-=P[i]*fac[d]}P=next}let x=P.reduce((s,c,i)=>s+c*fac[l-i],0n);if(x!==formula(a,b)||x<0n||x>fac[l])throw 'poly';comparisons++}
+console.log(JSON.stringify({profiles,words,accepted,comparisons}));

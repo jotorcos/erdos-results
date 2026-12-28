@@ -1,0 +1,4 @@
+// Independent direct power inequalities, no log approximations or prior checker imports.
+let tests=0;for(let z0 of [100,210,260,310,380])for(let k=4;k<=80;k++){let z=BigInt(z0), b=1000n, K=BigInt(k), c=[62n,41n,28n,20n,15n,11n][Math.min(5,k-4)],a=z**K+b**K,den=b**K,base=b**3n+z**3n,baseDen=b**3n;let lhs=a**300n*baseDen**(K*c),rhs=den**300n*base**(K*c);if(lhs>rhs)throw Error('factor '+z0+' '+k);tests++}
+let A=[8,9,10,11,12,13,14,15],n=A.length,atoms=[],sums=new Uint16Array(1<<n);for(let m=1;m<(1<<n);m++){let b=m&-m,j=31-Math.clz32(b);sums[m]=sums[m^b]^A[j];if(!sums[m]&&!atoms.some(a=>(a&m)===a))atoms.push(m)}let counts={};for(let a of atoms){let k=0;while(a){a&=a-1;k++}counts[k]=(counts[k]||0)+1}if(counts[4]!==14||Object.keys(counts).length!==1||sums[(1<<n)-1])throw Error('example');
+console.log(JSON.stringify({tests,counts,exampleMean:58/11,effectiveMean:(2+.62*56)/11}));

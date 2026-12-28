@@ -1,0 +1,162 @@
+{
+  "result": {
+    "stronger": true,
+    "checks": {
+      "small": true,
+      "rp": true,
+      "rm": true,
+      "baseOK": true,
+      "long": true,
+      "monotone": true,
+      "sum": true,
+      "perturb": true,
+      "densityOK": true,
+      "duPositive": true,
+      "dpLT1": true,
+      "uOK": true,
+      "pOK": true
+    },
+    "slabs": [
+      [
+        4,
+        100,
+        0,
+        true
+      ],
+      [
+        4,
+        100,
+        1,
+        true
+      ],
+      [
+        65,
+        100,
+        0,
+        true
+      ],
+      [
+        65,
+        100,
+        1,
+        true
+      ],
+      [
+        65,
+        210,
+        0,
+        true
+      ],
+      [
+        65,
+        210,
+        1,
+        true
+      ],
+      [
+        100,
+        210,
+        0,
+        true
+      ],
+      [
+        100,
+        210,
+        1,
+        true
+      ],
+      [
+        100,
+        260,
+        0,
+        true
+      ],
+      [
+        100,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        260,
+        0,
+        true
+      ],
+      [
+        160,
+        260,
+        1,
+        true
+      ],
+      [
+        160,
+        310,
+        0,
+        true
+      ],
+      [
+        160,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        310,
+        0,
+        true
+      ],
+      [
+        220,
+        310,
+        1,
+        true
+      ],
+      [
+        220,
+        380,
+        0,
+        true
+      ],
+      [
+        220,
+        380,
+        1,
+        true
+      ],
+      [
+        341,
+        380,
+        0,
+        true
+      ],
+      [
+        341,
+        380,
+        1,
+        true
+      ]
+    ],
+    "mid": [
+      [
+        340,
+        true
+      ],
+      [
+        660,
+        true
+      ]
+    ]
+  },
+  "weights": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "smallBridge": true,
+  "dShort": true
+}
