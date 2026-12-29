@@ -1,0 +1,11 @@
+// Global half-arc slot injection with class-specific collisions and individual target sets.
+const mod=(a,q)=>((a%q)+q)%q;
+function match(q,offs,B,C,F){let used=new Set,mid=new Map,X=[];for(let c of C)mid.set(c,new Set);let inds=B.map((_,i)=>i).sort((a,b)=>F[b].size-F[a].size);function rec(i){if(i===B.length)return true;let j=inds[i],M=mid.get(C[j]);for(let t of offs){let y=mod(t+B[j],q);if(!used.has(t)&&!M.has(y)&&!F[j].has(y)){used.add(t);M.add(y);X[j]=t;if(rec(i+1))return true;used.delete(t);M.delete(y);}}return false;}return rec(0)?X:null;}
+function eligible(C,F){let M=new Map;for(let i=0;i<C.length;i++){let x=M.get(C[i])??{n:0,f:0};x.n++;x.f=Math.max(x.f,F[i].size);M.set(C[i],x);}let t=0;for(let {n,f} of [...M.values()].sort((a,b)=>a.f-b.f)){if(f>t)return false;t+=n;}return true;}
+let seed=139138;function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n}
+let trials=70000,accepted=0,labels=0,beyond=0,single=0,repeat=0,nonuniform=0,example=null;
+for(let it=0;it<trials;it++){let q=7+rnd(200),h=Math.floor((q+1)/2),N=2+rnd(Math.min(h-1,11)),g=1+rnd(Math.min(N,6)),C=Array.from({length:N},(_,i)=>i<g?i:rnd(g)),B=Array.from({length:N},()=>rnd(q)),start=rnd(q),offs=[];while(offs.length<N){let x=mod(start+rnd(h),q);if(!offs.includes(x))offs.push(x);}
+let G=Array.from({length:g},(_,i)=>C.filter(x=>x===i).length),fs=[],t=0;for(let i=0;i<g;i++){fs.push(rnd(Math.min(t,4)+1));t+=G[i];}
+let F=C.map(c=>new Set(Array.from({length:rnd(fs[c]+1)},()=>rnd(q))));
+if(!eligible(C,F))throw Error('generator');let X=match(q,offs,B,C,F);if(!X)throw Error(JSON.stringify({q,offs,B,C,F}));let used=new Set(),mids=new Set();for(let i=0;i<N;i++){let y=mod(X[i]+B[i],q),v=C[i]+','+y;if(used.has(X[i])||mids.has(v)||F[i].has(y))throw Error('direct');used.add(X[i]);mids.add(v);}accepted++;labels+=N;let z=0,f=0;for(let c=0;c<g;c++){let a=F.filter((_,i)=>C[i]===c),mx=Math.max(...a.map(v=>v.size));if(!mx)z+=a.length;f+=mx;}if(f>z){beyond++;if(!example)example={q,offs,B,C,F:F.map(x=>[...x]),X,z,f};}single+=z===1&&f>z;repeat+=new Set(B).size<N;nonuniform+=new Set(F.map(x=>[...x].sort((a,b)=>a-b).join())).size>1;}
+console.log(JSON.stringify({trials,accepted,labels,beyond,single,repeat,nonuniform,example}));
