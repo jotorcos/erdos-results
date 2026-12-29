@@ -1,0 +1,3 @@
+const text=x=>console.log(JSON.stringify(x));
+function test(p,A){let h=(p-1)/2,r=A.length,E=false,C=false;function go(i,L,R){if(E&&C)return;if(i===r){if(!R.some((a,j)=>a-j===h+1-r))E=true;let X=new Set(L.map((a,j)=>a-j));if(!R.some((a,j)=>X.has(h+3-(a-j))))C=true;return}let a=A[i];if(!L.length||a-L.at(-1)>1)go(i+1,L.concat(a),R);if(!R.length||a-R.at(-1)>1)go(i+1,L,R.concat(a))}go(0,[],[]);return {E,C}}
+let out=[];for(let p=5;p<=31;p+=2){let h=(p-1)/2,bad=[],stats=[0,0,0,0];for(let m=0;m<2**(h-1);m++){let A=[];for(let i=0;i<h-1;i++)if(m>>i&1)A.push(i+2);let {E,C}=test(p,A);stats[(E?1:0)+(C?2:0)]++;if(!E&&!C&&bad.length<12)bad.push(A)}out.push({p,stats,bad})}text(out)

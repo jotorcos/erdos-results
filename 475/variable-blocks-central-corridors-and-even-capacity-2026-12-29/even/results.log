@@ -1,0 +1,10 @@
+local exact {"nonself":185686,"swap":657291,"preserve":39789,"compositeRestricted":97276}
+local randomized {"total":16000,"nonself":8074,"swap":4000,"preserve":2647,"compositeRestricted":1279,"max":14}
+full-dfs {"q":6,"d":2,"count":16,"w":16,"p":15,"large":0}
+{"q":6,"d":3,"count":247,"w":200,"p":155,"large":0}
+{"q":10,"d":2,"count":247,"w":247,"p":241,"large":11}
+{"q":10,"d":3,"count":6476,"w":6476,"p":6431,"large":0}
+{"q":14,"d":2,"count":1586,"w":1586,"p":1586,"large":111}
+{"q":14,"d":3,"count":21700,"w":21700,"p":21700,"large":0}
+arc {"exhaustive":22164}
+{"rep":4120,"distinct":19880,"split":24000}

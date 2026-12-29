@@ -1,0 +1,1 @@
+Fixed point odd q5..31: 32766 profiles, 160331 tested colorings, 23323 accepted. 2630/2630 density sufficient. Seeded 30000, 21143 eligible, 12669 accepted (9976 central list≥2). q101 a=2..49 f51 direct verified. See checker for per-q counts and exact q101 order.

@@ -1,0 +1,17 @@
+// Phase136 local outside matching for q=2m, m odd.
+const mod=(a,q)=>(a%q+q)%q;
+function match(A,T,m){const k=A.length,out=[],seen=new Set();function dfs(i,used){if(i===k)return true;for(let j=0;j<k;j++)if(!(used>>j&1)){const s=mod(A[j][0]+T[i],m);if(seen.has(s))continue;seen.add(s);out.push([A[j][1],T[i]]);if(dfs(i+1,used|1<<j))return true;out.pop();seen.delete(s)}return false}if(!dfs(0,0))throw Error('matching failure '+JSON.stringify({A,T,m}));return out}
+function construct(q,d,P,T,kind){const m=q/2, groups=[];const emit=(A,B,sgn)=>{for(const t of [0,1]){const slots=B.filter(x=>(x&1)===t);const labels=A.splice(0,slots.length);groups.push(...match(labels.map(x=>[x,x]),slots,m).map(([v,u])=>[v,u,sgn]))}};
+if(kind==='nonself'){const L=P.filter(x=>x%2===0),R=P.filter(x=>x%2===1).map(x=>mod(d-x,q));emit(L,T.slice(0,L.length),0);emit(R,T.slice(P.filter(x=>x%2===0).length),1)}
+else if(d%2){let A=P.map(x=>x%2?mod(d-x,q):x);emit(A,T,0)}
+else {let seen=new Set(),A=[];for(let x of P){if(seen.has(x%m))x=mod(d-x,q);if(seen.has(x%m))throw Error('orientation');seen.add(x%m);A.push([x%m,x])}groups.push(...match(A,T,m).map(([x,t])=>[x,t,0]))}
+let outSet=new Set(groups.map(([x,t,c])=>c*q+mod(x+t,q)));if(outSet.size!==P.length||groups.length!==P.length)throw Error('collision');let orig=new Set(P.map(x=>kind==='nonself'?x:Math.min(x,mod(d-x,q))));let back=new Set(groups.map(([x,t,c])=>kind==='nonself'?(c?mod(d-x,q):x):Math.min(x,mod(d-x,q))));if(orig.size!==back.size||[...orig].some(x=>!back.has(x)))throw Error('label');return groups}
+function sets(n,k){let r=[];function go(i,a){if(a.length===k){r.push(a.slice());return}for(let j=i;j<=n-k+a.length;j++){a.push(j);go(j+1,a);a.pop()}}go(0,[]);return r}
+function reps(q,d){return Array.from({length:q},(_,x)=>x).filter(x=>x<mod(d-x,q))}
+let counts={nonself:0,swap:0,preserve:0,compositeRestricted:0};
+for(let q of [2,6,10,14,18]){let m=q/2,prime=[3,5,7].includes(m);for(let d of [0,1]){let R=reps(q,d);for(let k=0;k<=R.length;k++){let B=sets(q,k);let A=sets(R.length,k);if(q>=14&&A.length*B.length>100000) B=B.filter((_,i)=>!(i%11));for(let a of A)for(let t of B){if(d===0&&!prime&&new Set(t.map(v=>v%m)).size!==t.length)continue;construct(q,d,a.map(v=>R[v]),t,'self');counts[d?'swap':prime?'preserve':'compositeRestricted']++}}}
+if(q<=10)for(let k=0;k<=q;k++)for(let a of sets(q,k))for(let t of sets(q,k)){construct(q,1,a,t,'nonself');counts.nonself++}
+}
+console.log(counts);
+let seed=246813579;function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return (seed>>>0)%n}function sample(A,k){A=A.slice();for(let i=0;i<k;i++){let j=i+rnd(A.length-i);[A[i],A[j]]=[A[j],A[i]]}return A.slice(0,k)}
+let stats={total:0,nonself:0,swap:0,preserve:0,compositeRestricted:0,max:0};for(let test=0;test<16000;test++){let m=[3,5,7,9,11,13,15,17,19,21,23,25][rnd(12)],q=2*m,d=rnd(q),kind=rnd(2)?'self':'nonself';if(kind==='self'&&!(d%2)&&![3,5,7,11,13,17,19,23].includes(m)){let R=reps(q,d),k=rnd(Math.min(9,R.length)+1),a=sample(R,k),t=sample(Array.from({length:m},(_,i)=>i),k).map(x=>x+m*rnd(2));construct(q,d,a,t,kind);stats.compositeRestricted++;stats.total++;stats.max=Math.max(stats.max,k)}else{let R=kind==='self'?reps(q,d):Array.from({length:q},(_,i)=>i),k=rnd(Math.min(14,R.length)+1),a=sample(R,k),t=sample(Array.from({length:q},(_,i)=>i),k);construct(q,d,a,t,kind);stats[kind==='nonself'?'nonself':d%2?'swap':'preserve']++;stats.total++;stats.max=Math.max(stats.max,k)}}console.log(stats);

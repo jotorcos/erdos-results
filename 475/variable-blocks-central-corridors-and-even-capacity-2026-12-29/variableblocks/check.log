@@ -1,0 +1,1 @@
+Exhaustive q5..15 totals valid166292 accepted16766 triple8403 mixed10193 labels79946. Seeded one-positive trials30000 valid14282 accepted9421 triple4868 mixed3111 labels43913. General block trials50000 valid21739 accepted18927 multiPositive8304 labels103310 mutations15166. All exact oracle/direct checks agree.
