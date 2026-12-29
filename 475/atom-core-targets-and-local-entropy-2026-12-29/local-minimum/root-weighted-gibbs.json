@@ -1,0 +1,8 @@
+{
+  "samples": 8319,
+  "eligible": 3046,
+  "repeated": 1587,
+  "checks": 27414,
+  "zeros": 38582,
+  "mut": 11138
+}

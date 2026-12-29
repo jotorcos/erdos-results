@@ -1,0 +1,12 @@
+{
+  "weak": 8000,
+  "strong": 8000,
+  "balanced": 5800,
+  "xlast": 308,
+  "oneSide": 1526,
+  "zeroX": 2813,
+  "zeroR": 975,
+  "both": 172,
+  "subsets": 4159,
+  "mutated": 4963
+}

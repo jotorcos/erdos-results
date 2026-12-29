@@ -1,0 +1,5 @@
+function solve(){let fac=[1n];for(let i=1;i<=30;i++)fac[i]=fac[i-1]*BigInt(i);let C=(n,k)=>k<0||k>n?0n:fac[n]/fac[k]/fac[n-k];function g(e){if(e.some(x=>x<0))return 0n;let power=6,c=1n;for(let i=e.length-1;i>=3;i--){if(e[i]>power)return 0n;c*=C(power,e[i]);power+=6-e[i]}if(e[0]+e[1]+e[2]!==power)return 0n;return c*fac[power]/fac[e[0]]/fac[e[1]]/fac[e[2]]}
+let perms=[];function go(P,s){if(P.length===9){perms.push([P,s]);return}for(let i=0;i<9;i++)if(!P.includes(i))go([...P,i],P.filter(x=>x>i).length%2?-s:s)}go([],1n);
+function cf(E){let sum=0n;const cache=new Map;function get(e){let key=e.join();if(!cache.has(key))cache.set(key,g(e));return cache.get(key)}for(const [P,s] of perms){let a=E.map((x,i)=>x-P[i]);if(a.some(x=>x<0))continue;let c=get(a.slice(0,4));if(c)sum+=s*c*get(a.slice(4))}return sum}
+let E1=[6,7,8,7,6,8,9,7,8],E2=[6,7,9,6,7,8,9,6,8],E3=[5,7,9,7,7,8,9,6,8],E4=[6,8,9,5,7,8,9,6,8];let rows=[];for(let E of [E1,E2,E3,E4])rows.push({E,sum:E.reduce((a,b)=>a+b),c:String(cf(E))});return rows}
+console.log(solve());

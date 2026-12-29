@@ -1,0 +1,6 @@
+function calculation(){const n=11,q=7,a=5,k=2;let fac=[1n];for(let i=1;i<=60;i++)fac[i]=fac[i-1]*BigInt(i);let C=(n,k)=>k<0||k>n?0n:fac[n]/fac[k]/fac[n-k];function g(e){if(e.some(x=>x<0))return 0n;let power=q,c=1n;for(let i=e.length-1;i>=k;i--){if(e[i]>power)return 0n;c*=C(power,e[i]);power+=q-e[i]}if(e.slice(0,k).reduce((a,b)=>a+b)!==power)return 0n;return c*fac[power]/e.slice(0,k).reduce((z,x)=>z*fac[x],1n)}
+const perms={};for(let b of [5,6]){let l=[];function go(P,s){if(P.length===b){l.push([P,s]);return}for(let i=0;i<b;i++)if(!P.includes(i))go([...P,i],P.filter(x=>x>i).length%2?-s:s)}go([],1n);perms[b]=l;}
+function cf(E){let sum=0n;let cache=new Map;function get(e){let key=e.join();if(!cache.has(key))cache.set(key,g(e));return cache.get(key)}function part(E,T){let z=0n;for(let [P,s] of perms[T.length])z+=s*get(P.map((v,i)=>E[i]-T[v]));return z}
+for(let m=0;m<(1<<n);m++){let A=[],B=[],inv=0;for(let i=0;i<n;i++)if(m>>i&1){inv+=B.length;A.push(i)}else B.push(i);if(A.length!==a)continue;let x=part(E.slice(0,a),A);if(x)sum+=(inv%2?-1n:1n)*x*part(E.slice(a),B)}return sum}
+let rows=[];for(let i=0;i<n;i++){let E=Array(n).fill(11);E[0]=10;E[a]=10;E[i]--;let c=cf(E);rows.push({E,sum:E.reduce((a,b)=>a+b),c:String(c)})}return rows}
+console.log(calculation());

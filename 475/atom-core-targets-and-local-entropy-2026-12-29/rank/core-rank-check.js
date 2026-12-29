@@ -1,0 +1,4 @@
+const mod=(a,p)=>(a%p+p)%p;
+function gcd(a,b){while(b){let t=a%b;a=b;b=t}return a<0n?-a:a}
+function rank(rows,n){let A=rows.map(x=>x.map(BigInt)),i=0;for(let j=0;j<n;j++){let k=i;while(k<A.length&&A[k][j]===0n)k++;if(k===A.length)continue;[A[k],A[i]]=[A[i],A[k]];for(let l=i+1;l<A.length;l++)if(A[l][j]!==0n){const x=A[i][j],y=A[l][j];for(let z=j;z<n;z++)A[l][z]=A[l][z]*x-A[i][z]*y;let d=A[l].reduce(gcd,0n);if(d)A[l]=A[l].map(a=>a/d)}i++}return i}
+for(let p of [7,11,13,17]){let n=p-1,rows=[],masks=[];for(let mask=1;mask<(1<<n);mask++){let s=0;for(let i=0;i<n;i++)if(mask>>i&1)s+=i+1;if(s%p===0&&!masks.some(m=>(mask&m)===m)){masks.push(mask);rows.push(Array.from({length:n},(_,i)=>mask>>i&1))}}console.log(p,rows.length,rank(rows,n),JSON.stringify(masks.slice(0,30)))}

@@ -1,0 +1,29 @@
+# Local minimum atom size entropy criterion (Phase130)
+Josep Tormo Costa, MathMining, AI-assisted; 29 Dec 2026.
+
+**Theorem.** A zero-total finite indexed multiset of nonzero group elements in any abelian group has a cyclic order with no proper nonempty zero interval under the following hypotheses. Every minimal nonempty zero subset (atom) has size at least 3. Partition labels into L and H (either allowed empty), where every atom of size less than k is entirely supported on L. Mean atom incidence within L at most d, within H at most D (empty class ignored); fraction θ=|L|/n at most θ0. The following four parameter rows suffice:
+| k | d | D | θ0 | n at least |
+|---:|---:|---:|---:|---:|
+|4|10|60|1/5|10000|
+|4|8|55|1/2|5000|
+|5|10|230|1/2|20000|
+|6|12|950|1/5|20000|
+
+Unlike a global minimum atom size criterion, these permit linearly many triangles or other short atoms; unlike a global mean bound, they permit very high degree in the locally long-atom region. No distinctness assumption needed (absence of 2-atoms already excludes opposite pairs), no general resolution of #475. A nonzero-total distinct set inherits a strong order if its augmentation by the new label −total meets the hypotheses.
+
+**Weighted local entropy.** Choose any k_v≥1 for labels v such that ∑_{v∈E}1/k_v≥1 for each atom E. Every zero subset has a canonical partition into disjoint atoms. Let F(z) count zero subsets weighted z per label, 0<z≤1, and overcount by all disjoint atom families weighted z per occupied label. Normalize these family weights to a distribution. Fix an order on atom-indicator random variables. Local entropy of the vector of variables incident at v is at least the sum of their individual entropies conditioned on all earlier variables (conditioning reduces entropy). Consequently the sum of local entropies weighted 1/k_v is at least global entropy by the covering assumption. The energy log z times total occupied labels equals the sum over v of (1/k_v) k_v log z times indicator of occupation. Gibbs variational inequality for the local possibilities none or any one of the d_v atoms yields
+F(z)≤∏_v (1+d_v z^{k_v})^{1/k_v}.
+This is the weighted-cover analogue of the uniform minimum-size bound of Phase126, and counts actual subset size. In theorem take k_v=3 on L, k on H. An atom of size<k is all L and has at least three labels. Otherwise every weight≥1/k, so sum≥1. Concavity within each class gives
+log F(z)/n ≤ θ log(1+d z³)/3 + (1−θ) log(1+D z^k)/k.
+This inequality does not presume class averages integer or individual incidences bounded.
+
+**Cyclic sampler.** Uniform labelled cyclic permutation; any specified l-subset has probability ≤n/binom(n,l) of appearing as an interval. Total zero reduces l to ≤n/2 by complement. For each row let m=den in exact checker, short cutoff n/m, ρ=(m−1)/m. Total mean ≤D, number atoms ≤Dn/3. Canonical families of r atoms have l≥3r; weight n*l!/(ρ n)^l decreases for l≤n/m. The resulting overcount per r is n (Dn/3)^r/r! (3r)!/(ρ n)^{3r}. Ratio of successive terms is ≤D/(m²ρ³) because 3(r+1)≤n/m for eligible r. First term 2D/(ρ³n); geometric sum ≤2D m³/[n((m−1)^3−Dm)]. All rows have ratio<1 and sum<1/4 at displayed n, decreasing thereafter. If there are no eligible r, contribution zero.
+
+For α=l/n in [1/m, 1/2], binomial entropy bound binom(n,l)≥exp(n h(α))/(n+1). For each interval [i/m,(i+1)/m], choose z=a/1000 from checker. Then log exponential upper bound
+E=θ log(1+d z³)/3+(1−θ)log(1+D z^k)/k−α log z + α log α +(1−α)log(1−α).
+Convex in α, affine in θ; suffice endpoints θ=0,θ0 and α=i/m,(i+1)/m. Independent exact certificates show E<log R for every endpoint, where R is .995,.990,.997,.996 respectively. Primary raises rational expression to common denominator exponent, compares exact integers. Independent directed rational logarithm uses range reduction to [1,2], 80-term atanh series denominator and exact remainder bound, scale 1e18, explicitly checks inequality with correct directions. Tail union ≤n²(n+1)R^n<1/100 at displayed n, decreasing thereafter since R((n+1)/n)^3<1. Hence total failure<.26. Rational z grid selected numerically only; all acceptance exact.
+
+Controls: 1787 actual admissible cyclic modular sets with zero total, 8070 atoms, 12317 nonempty zero subsets, 750 mixed-local profiles, 16083 exact scaled Gibbs comparisons, zero failures; 5446 rejected mutations using k for every vertex despite short atoms. Two numeric certificate implementations pass 28+28+60+124=240 endpoints each and exact short/tail. No priority claim. Prior context: Phase126 high min https://github.com/jotorcos/erdos-results/tree/d44078d1f180b9398897b367bfb956be1ab76ddd/475/high-minimum-sharp-targets-and-degree80-2026-12-28 and Phase127 hybrid https://github.com/jotorcos/erdos-results/tree/dfa27dc382fa6674f794935363ae68ecfe7edb98/475/degree80-all-groups-discrete-mean-and-target4-2026-12-28.
+
+**Actual parameter separation example.** In C5×C101 take labels (1,±j), j=1..10. Total zero, minimal atom size≥5, no pair. Exact all 2^20 subsets: 482 size5 atoms + 5 size10, mean degree123. Each block on an independent direct summand, plus 1000 disjoint triple components {(1,−1),(1,0),(1,1)} in independent C3×C101 summands. Take 1000 high blocks, 1000 triples (n23000), no mixed atoms because independent components must each sum zero, and mixed union not minimal. θ=3/23, d=1,D=123, overall D107.087; short count H=1000, H/n=1/23. Satisfies k5 row, not global high-min, global mean ≤16 or hybrid k5 short count criterion, nor global mean ≤100 in weighted-length criterion. This is a parameter separation example, not a claim that existing component gluing criteria fail. Example script exhausts all masks via integer second-coordinate sums (absolute≤55<101), exact incidence, found 482 size5 and five size10 atoms, no larger. Cost0.
+
