@@ -1,0 +1,9 @@
+# Central singleton extension of the mixed-sum two-chain construction
+
+Let A consist of the two-chain pairs in proof.md and an additional set of distinct nonzero singleton labels J, disjoint from all paired labels, with ordinary integer representatives in [1,p−1]. Put T=Σ_{j∈J}j. Replace the maximum-sum condition by m_L+m_R+T<p, and insert all singleton labels in arbitrary order between L and R.
+
+Proof: All even/pair/singleton boundary prefixes increase strictly to S=E+T+F<p. L intermediate values N_i=p+E_i−a_i remain strictly decreasing, with minimum p+E−m_L>S because p−m_L>m_R+T≥F+T. R intermediates become P_j=c_j+E+T+F−F_j>S, increasing strictly; max P=m_R+E+T<p and, if both chains nonempty, max P<min N. All computations are in ordinary integer range 0..p−1. If either chain is absent omit its conditions. If both are absent the claim reduces to positive labels whose sum is <p. The ordered-abelian-group extension still holds with no maximum-sum condition; L intermediates negative, R beyond S.
+
+Example C13, pairs (2,12),(4,11),(5,9),(6,8), singleton {1}; order (12,2,9,5,1,6,8,4,11), prefixes (0,12,1,10,2,3,9,4,8,6). Admits unpaired labels of arbitrary positive sizes/count under the condition, not only reflection fixed points. With fixed pair assignment and specified J, modify the preceding DP by retaining terminal states satisfying last_L+last_R+T<p. This remains O(n²) transitions. No claim that finding the pair assignment is efficient.
+
+Controls: node central-check.js, independent brute all two-chain assignments for each of 30,000 seeded arbitrary representative/sum configurations in C_p, 7≤p≤256, including 0–4 singletons; direct prefix checker from original labels. 2047 accepted, 8334 successful nonempty prefix steps, 219 accepted including at least one singleton and representative > p/2. All brute/DP decisions agreed. These are configuration-level counts, not counts of distinct sets; rejection does not imply nonsequenceability.

@@ -1,0 +1,12 @@
+{
+  "base": 65535,
+  "local": 2162655,
+  "localStrict": 1048560,
+  "localWeak": 1114095,
+  "rows": 141754,
+  "eligible": 139143,
+  "rejected": 2611,
+  "antipodalExcluded": 0,
+  "largeExcluded": 142,
+  "zeroProper": 37
+}

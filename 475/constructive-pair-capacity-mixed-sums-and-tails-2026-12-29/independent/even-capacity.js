@@ -1,0 +1,6 @@
+const text=x=>console.log(JSON.stringify(x));
+// Even-order common-sum internal construction and dual capacity checks.
+function base(q,A){let k=A.length,B=[];for(let i=0;i<k;i++){let j=i>>1,u=i%2?k-1-j:j,v=i%2?A[i]:q+1-A[i],y=u+v;B.push({u,v,y})}if(new Set(B.map(x=>x.u)).size!==k||new Set(B.map(x=>x.y)).size!==k||B.some(x=>x.y<k+2||x.y>=q))throw Error(JSON.stringify({q,A,B}));return B}
+function assign(q,A,r,proper){let h=q/2,m=A.length,k=r<=h-1?r:r===h?h-1:proper?q-1-r:q-r;if(!proper&&r+m<q)return assign(q,A,r,true);let C=A.slice();for(let x=2;C.length<k&&x<=h;x++)if(!C.includes(x))C.push(x);C.sort((a,b)=>a-b);let B=base(q,C).filter(x=>A.includes(Math.min(x.v,q+1-x.v)));if(r>h)B=B.map(({u,v,y})=>proper?{u:(q-y-1)%q,v,y:(q-u-1)%q}:{u:(q-y)%q,v,y:(q-u)%q});let bd=new Set(Array.from({length:proper?r+1:r},(_,i)=>(proper?i:i+1)%q));if(B.length!==m||new Set(B.map(x=>x.u)).size!==m||new Set(B.map(x=>x.y)).size!==m||B.some(x=>x.u<0||x.u>=r||x.y!==(x.u+x.v)%q||bd.has(x.y)))throw Error(JSON.stringify({q,A,r,proper,B}));}
+let stats={base:0,strict:0,weakEq:0};for(let q=4;q<=32;q+=2){let h=q/2;for(let mask=0;mask<2**(h-1);mask++){let A=[];for(let i=0;i<h-1;i++)if(mask>>i&1)A.push(i+2);base(q,A);stats.base++;for(let r=A.length;r+A.length<=q-1;r++){assign(q,A,r,true);stats.strict++}let r=q-A.length;if(r>=A.length){assign(q,A,r,false);stats.weakEq++}}}text(stats);
+
