@@ -1,0 +1,1875 @@
+{
+  "complete": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "missing": [],
+  "covered": [
+    {
+      "p": 0,
+      "b": 0,
+      "type": "all",
+      "v": "92777287025750",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 0,
+      "b": 1,
+      "type": "all",
+      "v": "94632280361224",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 0,
+      "b": 2,
+      "type": "all",
+      "v": "98006686370315",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 1,
+      "b": 0,
+      "type": "all",
+      "v": "87717265436936",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 1,
+      "b": 1,
+      "type": "all",
+      "v": "93591715893304",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 1,
+      "b": 2,
+      "type": "all",
+      "v": "99933529919805",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 2,
+      "b": 0,
+      "type": "all",
+      "v": "88319889085943",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 2,
+      "b": 1,
+      "type": "all",
+      "v": "94582063330604",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 2,
+      "b": 2,
+      "type": "tri",
+      "v": "98727037842348",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 2,
+      "b": 2,
+      "type": "long0",
+      "v": "98833395830926",
+      "f": "degree78/root-p2-check.json"
+    },
+    {
+      "p": 2,
+      "b": 2,
+      "type": "long1",
+      "v": "99756664669401",
+      "f": "degree78/root-p2-check.json"
+    },
+    {
+      "p": 2,
+      "b": 2,
+      "type": "long2",
+      "v": "99862909161921",
+      "f": "degree78/root-p2-check.json"
+    },
+    {
+      "p": 2,
+      "b": 2,
+      "type": "long3",
+      "v": "99755102250394",
+      "f": "degree78/root-p2-check.json"
+    },
+    {
+      "p": 2,
+      "b": 2,
+      "type": "long4",
+      "v": "99891032704058",
+      "f": "degree78/root-p2-check.json"
+    },
+    {
+      "p": 3,
+      "b": 0,
+      "type": "all",
+      "v": "90568253779165",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 3,
+      "b": 1,
+      "type": "all",
+      "v": "96984292275964",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "type": "tri",
+      "v": "95855880282949",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "type": "long0",
+      "v": "98323242693449",
+      "f": "degree78/n78-weighted-long-low-K0.json"
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "type": "long1",
+      "v": "99183515321293",
+      "f": "degree78/n78-weighted-long-low-K0.json"
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "type": "long2",
+      "v": "99294037693458",
+      "f": "degree78/n78-weighted-long-low-K0.json"
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "type": "long3",
+      "v": "99181889992291",
+      "f": "degree78/n78-weighted-long-low-K0.json"
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "type": "long4",
+      "v": "99323293615502",
+      "f": "degree78/n78-weighted-long-low-K0.json"
+    },
+    {
+      "p": 4,
+      "b": 0,
+      "type": "all",
+      "v": "91534731614327",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 4,
+      "b": 1,
+      "type": "all",
+      "v": "95790896752443",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 4,
+      "b": 2,
+      "type": "tri",
+      "v": "96100779581177",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 4,
+      "b": 2,
+      "type": "long0",
+      "v": "97725311795551",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 4,
+      "b": 2,
+      "type": "long1",
+      "v": "99218950064329",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 4,
+      "b": 2,
+      "type": "long2",
+      "v": "99323840809500",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 4,
+      "b": 2,
+      "type": "long3",
+      "v": "99217407553370",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 4,
+      "b": 2,
+      "type": "long4",
+      "v": "99351606006751",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 5,
+      "b": 0,
+      "type": "all",
+      "v": "90212393762048",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 5,
+      "b": 1,
+      "type": "all",
+      "v": "96299907431110",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 5,
+      "b": 2,
+      "type": "tri",
+      "v": "96272733593032",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 5,
+      "b": 2,
+      "type": "long0",
+      "v": "98854918585527",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 5,
+      "b": 2,
+      "type": "long1",
+      "v": "99748193723506",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 5,
+      "b": 2,
+      "type": "long2",
+      "v": "99849996110446",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 5,
+      "b": 2,
+      "type": "long3",
+      "v": "99746696629580",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 5,
+      "b": 2,
+      "type": "long4",
+      "v": "99876943801107",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 6,
+      "b": 0,
+      "type": "all",
+      "v": "90598083053159",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 6,
+      "b": 1,
+      "type": "all",
+      "v": "97079024500494",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 6,
+      "b": 2,
+      "type": "tri",
+      "v": "97946845323753",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 6,
+      "b": 2,
+      "type": "long0",
+      "v": "98743305214893",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 6,
+      "b": 2,
+      "type": "long1",
+      "v": "99652651843057",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 6,
+      "b": 2,
+      "type": "long2",
+      "v": "99749716943602",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 6,
+      "b": 2,
+      "type": "long3",
+      "v": "99651224415108",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 6,
+      "b": 2,
+      "type": "long4",
+      "v": "99775410646688",
+      "f": "degree78/root-p4-6-check.json"
+    },
+    {
+      "p": 7,
+      "b": 0,
+      "type": "all",
+      "v": "91151755310919",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 7,
+      "b": 1,
+      "type": "all",
+      "v": "96798022276769",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 7,
+      "b": 2,
+      "type": "tri",
+      "v": "96395745126865",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 7,
+      "b": 2,
+      "type": "long0",
+      "v": "95192731607832",
+      "f": "new-low.json"
+    },
+    {
+      "p": 7,
+      "b": 2,
+      "type": "long1",
+      "v": "96278465498695",
+      "f": "new-low.json"
+    },
+    {
+      "p": 7,
+      "b": 2,
+      "type": "long2",
+      "v": "95935242334730",
+      "f": "new-low.json"
+    },
+    {
+      "p": 7,
+      "b": 2,
+      "type": "long3",
+      "v": "94606250838580",
+      "f": "new-low.json"
+    },
+    {
+      "p": 7,
+      "b": 2,
+      "type": "long4",
+      "v": "93562458087406",
+      "f": "new-low.json"
+    },
+    {
+      "p": 8,
+      "b": 0,
+      "type": "all",
+      "v": "91920150174323",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 8,
+      "b": 1,
+      "type": "all",
+      "v": "98041489695310",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 8,
+      "b": 2,
+      "type": "tri",
+      "v": "97234603649082",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 8,
+      "b": 2,
+      "type": "long0",
+      "v": "96798236658191",
+      "f": "new-low.json"
+    },
+    {
+      "p": 8,
+      "b": 2,
+      "type": "long1",
+      "v": "97223563942877",
+      "f": "new-low.json"
+    },
+    {
+      "p": 8,
+      "b": 2,
+      "type": "long2",
+      "v": "96892527227310",
+      "f": "new-low.json"
+    },
+    {
+      "p": 8,
+      "b": 2,
+      "type": "long3",
+      "v": "95610722774425",
+      "f": "new-low.json"
+    },
+    {
+      "p": 8,
+      "b": 2,
+      "type": "long4",
+      "v": "94603990827520",
+      "f": "new-low.json"
+    },
+    {
+      "p": 9,
+      "b": 0,
+      "type": "all",
+      "v": "92570278499480",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 9,
+      "b": 1,
+      "type": "all",
+      "v": "99204995641638",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 9,
+      "b": 2,
+      "type": "tri",
+      "v": "99646279504614",
+      "f": "degree78/n78-weighted-triangle-K0.json"
+    },
+    {
+      "p": 9,
+      "b": 2,
+      "type": "long0",
+      "v": "97807531435864",
+      "f": "new-low.json"
+    },
+    {
+      "p": 9,
+      "b": 2,
+      "type": "long1",
+      "v": "98277892639766",
+      "f": "new-low.json"
+    },
+    {
+      "p": 9,
+      "b": 2,
+      "type": "long2",
+      "v": "97959959311786",
+      "f": "new-low.json"
+    },
+    {
+      "p": 9,
+      "b": 2,
+      "type": "long3",
+      "v": "96728892374614",
+      "f": "new-low.json"
+    },
+    {
+      "p": 9,
+      "b": 2,
+      "type": "long4",
+      "v": "95762009780593",
+      "f": "new-low.json"
+    },
+    {
+      "p": 10,
+      "b": 0,
+      "type": "all",
+      "v": "93851814972220",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 10,
+      "b": 1,
+      "type": "tri",
+      "v": "75624492014106",
+      "f": "degree78/n78-weighted-triangle-low.json"
+    },
+    {
+      "p": 10,
+      "b": 1,
+      "type": "long0",
+      "v": "96930624530104",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 10,
+      "b": 1,
+      "type": "long1",
+      "v": "98845721143618",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 10,
+      "b": 1,
+      "type": "long2",
+      "v": "98824240421103",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 10,
+      "b": 1,
+      "type": "long3",
+      "v": "99418764517343",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 10,
+      "b": 1,
+      "type": "long4",
+      "v": "99386543433569",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 10,
+      "b": 2,
+      "type": "tri",
+      "v": "97794459227635",
+      "f": "new-tri.json"
+    },
+    {
+      "p": 10,
+      "b": 2,
+      "type": "long0",
+      "v": "96942506904491",
+      "f": "new-long.json"
+    },
+    {
+      "p": 10,
+      "b": 2,
+      "type": "long1",
+      "v": "97954038184890",
+      "f": "new-long.json"
+    },
+    {
+      "p": 10,
+      "b": 2,
+      "type": "long2",
+      "v": "97567791963639",
+      "f": "new-long.json"
+    },
+    {
+      "p": 10,
+      "b": 2,
+      "type": "long3",
+      "v": "96120847030275",
+      "f": "new-long.json"
+    },
+    {
+      "p": 10,
+      "b": 2,
+      "type": "long4",
+      "v": "94963748417679",
+      "f": "new-long.json"
+    },
+    {
+      "p": 11,
+      "b": 0,
+      "type": "all",
+      "v": "95388870621313",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 11,
+      "b": 1,
+      "type": "tri",
+      "v": "78465267506050",
+      "f": "degree78/n78-weighted-triangle-low.json"
+    },
+    {
+      "p": 11,
+      "b": 1,
+      "type": "long0",
+      "v": "96787207720899",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 11,
+      "b": 1,
+      "type": "long1",
+      "v": "98265203496498",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 11,
+      "b": 1,
+      "type": "long2",
+      "v": "97632673495100",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 11,
+      "b": 1,
+      "type": "long3",
+      "v": "96909232421586",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 11,
+      "b": 1,
+      "type": "long4",
+      "v": "95598908984257",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 11,
+      "b": 2,
+      "type": "tri",
+      "v": "97765025960675",
+      "f": "new-tri.json"
+    },
+    {
+      "p": 11,
+      "b": 2,
+      "type": "long0",
+      "v": "97956742747530",
+      "f": "new-long.json"
+    },
+    {
+      "p": 11,
+      "b": 2,
+      "type": "long1",
+      "v": "98320080618375",
+      "f": "new-long.json"
+    },
+    {
+      "p": 11,
+      "b": 2,
+      "type": "long2",
+      "v": "97948865472217",
+      "f": "new-long.json"
+    },
+    {
+      "p": 11,
+      "b": 2,
+      "type": "long3",
+      "v": "96501200033677",
+      "f": "new-long.json"
+    },
+    {
+      "p": 11,
+      "b": 2,
+      "type": "long4",
+      "v": "95333990880820",
+      "f": "new-long.json"
+    },
+    {
+      "p": 12,
+      "b": 0,
+      "type": "all",
+      "v": "97262286609814",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 12,
+      "b": 1,
+      "type": "tri",
+      "v": "78860740856100",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 12,
+      "b": 1,
+      "type": "long0",
+      "v": "98799766401386",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 12,
+      "b": 1,
+      "type": "long1",
+      "v": "97302749003231",
+      "f": "new-long.json"
+    },
+    {
+      "p": 12,
+      "b": 1,
+      "type": "long2",
+      "v": "99754126926613",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 12,
+      "b": 1,
+      "type": "long3",
+      "v": "99126237108064",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 12,
+      "b": 1,
+      "type": "long4",
+      "v": "97862904248485",
+      "f": "degree78/n78-weighted-long-low.json"
+    },
+    {
+      "p": 12,
+      "b": 2,
+      "type": "tri",
+      "v": "99229669334259",
+      "f": "new-tri.json"
+    },
+    {
+      "p": 12,
+      "b": 2,
+      "type": "long0",
+      "v": "98344772929411",
+      "f": "new-long.json"
+    },
+    {
+      "p": 12,
+      "b": 2,
+      "type": "long1",
+      "v": "98742087839358",
+      "f": "new-long.json"
+    },
+    {
+      "p": 12,
+      "b": 2,
+      "type": "long2",
+      "v": "98388361352520",
+      "f": "new-long.json"
+    },
+    {
+      "p": 12,
+      "b": 2,
+      "type": "long3",
+      "v": "97036732368809",
+      "f": "new-long.json"
+    },
+    {
+      "p": 12,
+      "b": 2,
+      "type": "long4",
+      "v": "95930062195597",
+      "f": "new-long.json"
+    },
+    {
+      "p": 13,
+      "b": 0,
+      "type": "all",
+      "v": "98982618267567",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 13,
+      "b": 1,
+      "type": "tri",
+      "v": "75014986363573",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 13,
+      "b": 1,
+      "type": "long0",
+      "v": "96823298351217",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 1,
+      "type": "long1",
+      "v": "98054888630101",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 1,
+      "type": "long2",
+      "v": "97265939884449",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 1,
+      "type": "long3",
+      "v": "96109158366687",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 1,
+      "type": "long4",
+      "v": "94472786053286",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 2,
+      "type": "tri",
+      "v": "99701234604586",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 13,
+      "b": 2,
+      "type": "long0",
+      "v": "97462589078920",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 2,
+      "type": "long1",
+      "v": "98630952457008",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 2,
+      "type": "long2",
+      "v": "98328107500810",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 2,
+      "type": "long3",
+      "v": "97083362469367",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 13,
+      "b": 2,
+      "type": "long4",
+      "v": "96182931227198",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 0,
+      "type": "all",
+      "v": "97879143726598",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 14,
+      "b": 1,
+      "type": "tri",
+      "v": "80960371777894",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 14,
+      "b": 1,
+      "type": "long0",
+      "v": "97793416478030",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 1,
+      "type": "long1",
+      "v": "99169900955302",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 1,
+      "type": "long2",
+      "v": "98458004700414",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 1,
+      "type": "long3",
+      "v": "97546788557601",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 1,
+      "type": "long4",
+      "v": "96070232155258",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 2,
+      "type": "tri",
+      "v": "99096644155934",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 14,
+      "b": 2,
+      "type": "long0",
+      "v": "98989877717102",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 2,
+      "type": "long1",
+      "v": "99439258547614",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 2,
+      "type": "long2",
+      "v": "99147855491839",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 2,
+      "type": "long3",
+      "v": "97950138645643",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 14,
+      "b": 2,
+      "type": "long4",
+      "v": "97083726938551",
+      "f": "degree78/n78-long-aggregate.json"
+    },
+    {
+      "p": 15,
+      "b": 0,
+      "type": "all",
+      "v": "99844540050658",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 15,
+      "b": 1,
+      "type": "tri",
+      "v": "85196962533279",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 15,
+      "b": 1,
+      "type": "long0",
+      "v": "98253989208171",
+      "f": "degree78/n78-p15-fine.json"
+    },
+    {
+      "p": 15,
+      "b": 1,
+      "type": "long1",
+      "v": "99957191701775",
+      "f": "degree78/n78-p15-fine.json"
+    },
+    {
+      "p": 15,
+      "b": 1,
+      "type": "long2",
+      "v": "99264765569089",
+      "f": "degree78/n78-p15-fine.json"
+    },
+    {
+      "p": 15,
+      "b": 1,
+      "type": "long3",
+      "v": "98480737150702",
+      "f": "degree78/n78-p15-fine.json"
+    },
+    {
+      "p": 15,
+      "b": 1,
+      "type": "long4",
+      "v": "97044545018042",
+      "f": "degree78/n78-p15-fine.json"
+    },
+    {
+      "p": 15,
+      "b": 2,
+      "type": "tri",
+      "v": "99838357264092",
+      "f": "degree78/n78-weighted-triangle-low.json"
+    },
+    {
+      "p": 15,
+      "b": 2,
+      "type": "long0",
+      "v": "98069915238273",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 15,
+      "b": 2,
+      "type": "long1",
+      "v": "98986335839427",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 15,
+      "b": 2,
+      "type": "long2",
+      "v": "98955617739975",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 15,
+      "b": 2,
+      "type": "long3",
+      "v": "98585986073999",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 15,
+      "b": 2,
+      "type": "long4",
+      "v": "97933446897291",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 0,
+      "type": "all",
+      "v": "99601107047329",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 16,
+      "b": 1,
+      "type": "tri",
+      "v": "87922412394355",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 16,
+      "b": 1,
+      "type": "long0",
+      "v": "95823772292493",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 1,
+      "type": "long1",
+      "v": "97595859315489",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 1,
+      "type": "long2",
+      "v": "97328664298486",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 1,
+      "type": "long3",
+      "v": "97393612574216",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 1,
+      "type": "long4",
+      "v": "96848068670862",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 2,
+      "type": "tri",
+      "v": "94986472068583",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 16,
+      "b": 2,
+      "type": "long0",
+      "v": "94090282049981",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 2,
+      "type": "long1",
+      "v": "95726040807019",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 2,
+      "type": "long2",
+      "v": "95679023209486",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 2,
+      "type": "long3",
+      "v": "95222565077775",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 16,
+      "b": 2,
+      "type": "long4",
+      "v": "94995777298596",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 0,
+      "type": "all",
+      "v": "98187466314122",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 17,
+      "b": 1,
+      "type": "tri",
+      "v": "92080437085152",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 17,
+      "b": 1,
+      "type": "long0",
+      "v": "95056380859986",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 1,
+      "type": "long1",
+      "v": "96896928759501",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 1,
+      "type": "long2",
+      "v": "96641061100842",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 1,
+      "type": "long3",
+      "v": "96775048996807",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 1,
+      "type": "long4",
+      "v": "96252632662801",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 2,
+      "type": "tri",
+      "v": "94022538978193",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 17,
+      "b": 2,
+      "type": "long0",
+      "v": "93774626239699",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 2,
+      "type": "long1",
+      "v": "94642386848312",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 2,
+      "type": "long2",
+      "v": "94597476475278",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 2,
+      "type": "long3",
+      "v": "94161475785218",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 17,
+      "b": 2,
+      "type": "long4",
+      "v": "93944852131591",
+      "f": "degree78/n78-weighted-long.json"
+    },
+    {
+      "p": 18,
+      "b": 0,
+      "type": "all",
+      "v": "98722177737067",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 18,
+      "b": 1,
+      "type": "tri",
+      "v": "93621727540811",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 18,
+      "b": 1,
+      "type": "long0",
+      "v": "97616282995640",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 1,
+      "type": "long1",
+      "v": "99378810325245",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 1,
+      "type": "long2",
+      "v": "99120659768547",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 1,
+      "type": "long3",
+      "v": "99208621991607",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 1,
+      "type": "long4",
+      "v": "98681544563541",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 2,
+      "type": "tri",
+      "v": "93960608322608",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 18,
+      "b": 2,
+      "type": "long0",
+      "v": "97814115486344",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 2,
+      "type": "long1",
+      "v": "98620244995728",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 2,
+      "type": "long2",
+      "v": "98572296729684",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 2,
+      "type": "long3",
+      "v": "98106803444497",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 18,
+      "b": 2,
+      "type": "long4",
+      "v": "97875526617476",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 0,
+      "type": "all",
+      "v": "98775812734281",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 19,
+      "b": 1,
+      "type": "tri",
+      "v": "94573313758732",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 19,
+      "b": 1,
+      "type": "long0",
+      "v": "96928828333387",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 1,
+      "type": "long1",
+      "v": "98718797089964",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 1,
+      "type": "long2",
+      "v": "98457498386829",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 1,
+      "type": "long3",
+      "v": "98549507011066",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 1,
+      "type": "long4",
+      "v": "98016001872952",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 2,
+      "type": "tri",
+      "v": "94222964686901",
+      "f": "degree78/n78-weighted-triangle.json"
+    },
+    {
+      "p": 19,
+      "b": 2,
+      "type": "long0",
+      "v": "97355163619008",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 2,
+      "type": "long1",
+      "v": "99036610453160",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 2,
+      "type": "long2",
+      "v": "98989781325180",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 2,
+      "type": "long3",
+      "v": "98535152901165",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 19,
+      "b": 2,
+      "type": "long4",
+      "v": "98309274198453",
+      "f": "prior/d79-telescope-n78-long-pilot.json"
+    },
+    {
+      "p": 20,
+      "b": 0,
+      "type": "all",
+      "v": "97251062041452",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 20,
+      "b": 1,
+      "type": "all",
+      "v": "99497819173223",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 20,
+      "b": 2,
+      "type": "all",
+      "v": "97460431408471",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 21,
+      "b": 0,
+      "type": "all",
+      "v": "91874529279890",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 21,
+      "b": 1,
+      "type": "all",
+      "v": "96053261398496",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 21,
+      "b": 2,
+      "type": "all",
+      "v": "95266938275765",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 22,
+      "b": 0,
+      "type": "all",
+      "v": "92187959684117",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 22,
+      "b": 1,
+      "type": "all",
+      "v": "92187959684117",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 22,
+      "b": 2,
+      "type": "all",
+      "v": "92187959684117",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 23,
+      "b": 0,
+      "type": "all",
+      "v": "92885903419476",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 23,
+      "b": 1,
+      "type": "all",
+      "v": "99571088939366",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 23,
+      "b": 2,
+      "type": "all",
+      "v": "96585059391353",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 24,
+      "b": 0,
+      "type": "all",
+      "v": "99861464190886",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 24,
+      "b": 1,
+      "type": "all",
+      "v": "99861464190886",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 24,
+      "b": 2,
+      "type": "all",
+      "v": "99861464190886",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 25,
+      "b": 0,
+      "type": "all",
+      "v": "95242166765797",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 25,
+      "b": 1,
+      "type": "all",
+      "v": "95242166765797",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 25,
+      "b": 2,
+      "type": "all",
+      "v": "95242166765797",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 26,
+      "b": 0,
+      "type": "all",
+      "v": "69860912984899",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 26,
+      "b": 1,
+      "type": "all",
+      "v": "69860912984899",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 26,
+      "b": 2,
+      "type": "all",
+      "v": "69860912984899",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 27,
+      "b": 0,
+      "type": "all",
+      "v": "67361366645022",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 27,
+      "b": 1,
+      "type": "all",
+      "v": "67361366645022",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 27,
+      "b": 2,
+      "type": "all",
+      "v": "67361366645022",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 28,
+      "b": 0,
+      "type": "all",
+      "v": "64880565780980",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 28,
+      "b": 1,
+      "type": "all",
+      "v": "64880565780980",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 28,
+      "b": 2,
+      "type": "all",
+      "v": "64880565780980",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 29,
+      "b": 0,
+      "type": "all",
+      "v": "63030124544469",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 29,
+      "b": 1,
+      "type": "all",
+      "v": "63030124544469",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 29,
+      "b": 2,
+      "type": "all",
+      "v": "63030124544469",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 30,
+      "b": 0,
+      "type": "all",
+      "v": "62456629799765",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 30,
+      "b": 1,
+      "type": "all",
+      "v": "62456629799765",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 30,
+      "b": 2,
+      "type": "all",
+      "v": "62456629799765",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 31,
+      "b": 0,
+      "type": "all",
+      "v": "61497050142830",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 31,
+      "b": 1,
+      "type": "all",
+      "v": "61497050142830",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 31,
+      "b": 2,
+      "type": "all",
+      "v": "61497050142830",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 32,
+      "b": 0,
+      "type": "all",
+      "v": "60830887173882",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 32,
+      "b": 1,
+      "type": "all",
+      "v": "60830887173882",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 32,
+      "b": 2,
+      "type": "all",
+      "v": "60830887173882",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 33,
+      "b": 0,
+      "type": "all",
+      "v": "61161556309590",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 33,
+      "b": 1,
+      "type": "all",
+      "v": "61161556309590",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 33,
+      "b": 2,
+      "type": "all",
+      "v": "61161556309590",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 34,
+      "b": 0,
+      "type": "all",
+      "v": "60893465362106",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 34,
+      "b": 1,
+      "type": "all",
+      "v": "60893465362106",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 34,
+      "b": 2,
+      "type": "all",
+      "v": "60893465362106",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 35,
+      "b": 0,
+      "type": "all",
+      "v": "60752403129038",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 35,
+      "b": 1,
+      "type": "all",
+      "v": "60752403129038",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 35,
+      "b": 2,
+      "type": "all",
+      "v": "60752403129038",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 36,
+      "b": 0,
+      "type": "all",
+      "v": "91465471020740",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 36,
+      "b": 1,
+      "type": "all",
+      "v": "91465471020740",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 36,
+      "b": 2,
+      "type": "all",
+      "v": "91465471020740",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 37,
+      "b": 0,
+      "type": "all",
+      "v": "91861117838270",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 37,
+      "b": 1,
+      "type": "all",
+      "v": "91861117838270",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 37,
+      "b": 2,
+      "type": "all",
+      "v": "91861117838270",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 38,
+      "b": 0,
+      "type": "all",
+      "v": "92332973417044",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 38,
+      "b": 1,
+      "type": "all",
+      "v": "92332973417044",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 38,
+      "b": 2,
+      "type": "all",
+      "v": "92332973417044",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 39,
+      "b": 0,
+      "type": "all",
+      "v": "93938323619041",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 39,
+      "b": 1,
+      "type": "all",
+      "v": "93938323619041",
+      "f": "degree78/degree78-base-check.json"
+    },
+    {
+      "p": 39,
+      "b": 2,
+      "type": "all",
+      "v": "93938323619041",
+      "f": "degree78/degree78-base-check.json"
+    }
+  ],
+  "worst": {
+    "p": 15,
+    "b": 1,
+    "type": "long1",
+    "v": "99957191701775",
+    "f": "degree78/n78-p15-fine.json"
+  },
+  "count": 260
+}

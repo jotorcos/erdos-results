@@ -1,0 +1,10 @@
+const Q=10n**9n;
+// Rational cubic ceilings, independent Newton correction
+function cubeCeil(a,b){let N=(a*Q**3n+b-1n)/b,k=1n<<BigInt(Math.ceil(N.toString(2).length/3));while(true){let v=(2n*k+N/(k*k))/3n;if(v>=k)break;k=v;}while(k**3n<N)k++;while((k-1n)**3n>=N)k--;return k;}
+const profiles=[];
+for(let z=0;z<27;z++){let h=[z%3,Math.floor(z/3)%3,Math.floor(z/9)],H=h.reduce((a,b)=>a+b),u=cubeCeil(3n**BigInt(H)*11n**BigInt(6-H),4n**BigInt(1+H)*12n**BigInt(6-H)),ss=h.map((x,i)=>{let g=H-x,k=h.reduce((t,y,j)=>t+(j!==i?Math.max(0,x-y):0),0);return cubeCeil(3n**BigInt(g)*11n**BigInt(k),4n**BigInt(1+x+g)*12n**BigInt(2-x+k))});profiles.push({u,ss,h});}
+let bounds=[];for(let u=0;u<=4;u++){let f=[0,1,2].map(a=>{let i=Math.max(0,u-2*a),j=Math.max(0,4-u-Math.max(0,2*a-u));return cubeCeil(3n**BigInt(i)*11n**BigInt(j),4n**BigInt(i)*12n**BigInt(j))}),max=0n,count=0;
+for(let A of profiles)for(let B of profiles)for(let i=-1;i<3;i++){if(i>=0&&B.h[i]===2)continue;let Au=A.u*Q,As=A.ss.reduce((a,b)=>a+b)*Q,Bu=B.u*(i<0?Q:cubeCeil(48n,55n)),Bs=B.ss.reduce((t,x,j)=>t+x*(i===j?cubeCeil(12n,5n):Q),0n);let v=Au*Bu*f[0]+(Au*Bs+As*Bu)*f[1]+As*Bs*f[2];if(v>max)max=v;count++;}let upper=(max*1000n+Q**5n-1n)/Q**5n;bounds.push({u,count,upper:Number(upper),published:[761,746,734,700,668][u],strict:upper<=BigInt([761,746,734,700,668][u])});}
+let cover=[];for(let p=7;p<=12;p++){let states=0,bad=0;function rec(k,left,ones,zeros){if(k===p){states++;if(!ones&&!zeros)bad++;return;}for(let i=0;i<=left;i++)rec(k+1,left-i,ones+(i===1),zeros+(i===0));}rec(0,12,0,0);cover.push({p,states,bad});}
+let tri=0n;for(let A of profiles)for(let B of profiles)for(let i=-1;i<3;i++){if(i>=0&&B.h[i]===2)continue;let Au=A.u*Q,As=A.ss.reduce((a,b)=>a+b)*Q,Bu=B.u*(i<0?Q:cubeCeil(48n,55n)),Bs=B.ss.reduce((t,x,j)=>t+x*(i===j?cubeCeil(12n,5n):Q),0n);let v=(Au+As)*(Bu+Bs);if(v>tri)tri=v;}let triangleGroup=Number((tri*1000n+Q**4n-1n)/Q**4n);let result={bounds,cover,triangleGroup};
+console.log(JSON.stringify(result,null,2));

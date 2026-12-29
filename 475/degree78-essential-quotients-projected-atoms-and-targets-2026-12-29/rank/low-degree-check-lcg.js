@@ -1,0 +1,19 @@
+// Signed degree-two graph compression, independent rank checks. V8.
+let seed=1312026;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+function atoms(A,p){let n=A.length,ss=new Int32Array(1<<n),at=[];for(let m=1;m<(1<<n);m++){let b=m&-m;ss[m]=(ss[m^b]+A[31-Math.clz32(b)])%p;if(ss[m]===0&&!at.some(a=>(a&m)===a))at.push(m)}return at}
+function contract(A,at,p){let n=A.length,idx=new Map(A.map((x,i)=>[x,i])),col=[],sign=[],c=0;for(let i=0;i<n;i++){if(col[i]!==undefined)continue;let j=idx.get((p-A[i])%p);col[i]=c;sign[i]=1;if(j!==undefined&&j!==i){col[j]=c;sign[j]=-1}c++}return at.filter(m=>{let b=m&-m;return !(m===(b|(1<<idx.get((p-A[31-Math.clz32(b)])%p)))&&m!==b)}).map(m=>{let r=Array(c).fill(0);for(let i=0;i<n;i++)if(m>>i&1)r[col[i]]+=sign[i];return r}).filter(r=>r.some(Boolean))}
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a<0n?-a:a}
+function qrank(M,n){let R=M.map(r=>r.map(BigInt)),i=0;for(let j=0;j<n&&i<R.length;j++){let k=R.findIndex((r,k)=>k>=i&&r[j]!==0n);if(k<0)continue;[R[i],R[k]]=[R[k],R[i]];for(let l=i+1;l<R.length;l++)if(R[l][j]){let a=R[i][j],b=R[l][j];for(let z=j;z<n;z++)R[l][z]=a*R[l][z]-b*R[i][z];let g=R[l].reduce(gcd,0n);if(g)R[l]=R[l].map(x=>x/g)}i++}return i}
+function mrank(M,n,p){let R=M.map(r=>r.map(x=>(x%p+p)%p)),i=0;for(let j=0;j<n&&i<R.length;j++){let k=R.findIndex((r,k)=>k>=i&&r[j]);if(k<0)continue;[R[i],R[k]]=[R[k],R[i]];for(let l=i+1;l<R.length;l++)if(R[l][j]){let a=R[i][j],b=R[l][j];for(let z=j;z<n;z++)R[l][z]=((a*R[l][z]-b*R[i][z])%p+p)%p}i++}return i}
+function compress(M,n){let R=M.map(x=>x.slice()),k=n,peel=0;while(k){let cols=Array.from({length:k},(_,j)=>R.map((r,i)=>r[j]!==0?i:-1).filter(i=>i>=0));let j=cols.findIndex(a=>a.length<=1);if(j<0)break;if(!cols[j].length)return {dependent:true,peel};R.splice(cols[j][0],1);R.forEach(r=>r.splice(j,1));k--;peel++}
+let adj=R.map(()=>[]),high=[],low=0;for(let j=0;j<k;j++){let a=[];for(let i=0;i<R.length;i++)if(R[i][j])a.push(i);if(a.length===2){let [u,v]=a,sgn=-R[u][j]*R[v][j];adj[u].push([v,sgn]);adj[v].push([u,sgn]);low++}else high.push(j)}
+let vis=R.map(()=>0),C=[],unbalanced=0,trees=0,components=[];for(let i=0;i<R.length;i++){if(vis[i])continue;vis[i]=1;let Q=[i],bad=false,E=0;for(let t=0;t<Q.length;t++){let u=Q[t];for(let [v,s] of adj[u]){E++;if(!vis[v]){vis[v]=vis[u]*s;Q.push(v)}else if(vis[v]!==vis[u]*s)bad=true}}E/=2;if(E>Q.length-(bad?0:1))return {dependent:true,peel};if(bad)unbalanced++;else{trees++;C.push(high.map(j=>Q.reduce((a,u)=>a+vis[u]*R[u][j],0)))}components.push({E,V:Q.length,bad})}
+return {dependent:false,peel,low,unbalanced,trees,C,h:high.length,components}}
+let stats={actual:0,synthetic:0,full:0,dep:0,compressed:0,oddChecks:0,evenDifference:0},examples=[];
+function check(M,n,p,A){let q=qrank(M,n),B=compress(M,n);if(B.dependent){if(q===n)throw Error('false dependency');stats.dep++;return}let r=qrank(B.C,B.h);if(q!==B.peel+B.low+r)throw Error('Q rank');if(q===n){stats.full++;if(B.h<n)stats.compressed++;if(A&&B.h<n&&B.h>0&&examples.length<6)examples.push({p,A,M,B})}
+for(let t of [3,5,7,11,17,29,101,p||13]){if(mrank(M,n,t)!==B.peel+B.low+mrank(B.C,B.h,t))throw Error('odd rank');stats.oddChecks++}
+if(mrank(M,n,2)!==B.peel+B.low+mrank(B.C,B.h,2))stats.evenDifference++;
+}
+for(let p of [7,11,13,17,19,23,29,31,37,43,53,71,101])for(let t=0;t<500;t++){let n=Math.min(p-1,4+rnd(9)),A=[];while(A.length<n){let x=1+rnd(p-1);if(!A.includes(x))A.push(x)}let at=atoms(A,p),M=contract(A,at,p);let pairs=A.filter(x=>A.includes(p-x)).length/2;check(M,n-pairs,p,A);stats.actual++}
+for(let t=0;t<6000;t++){let n=2+rnd(10),r=2+rnd(14),M=Array.from({length:r},()=>Array(n).fill(0));for(let j=0;j<n;j++){let d=Math.min(r,1+rnd(4)),inds=[];while(inds.length<d){let i=rnd(r);if(!inds.includes(i))inds.push(i)}for(let i of inds)M[i][j]=rnd(2)?1:-1}check(M,n,null,null);stats.synthetic++}
+console.log(JSON.stringify({stats,examples}));

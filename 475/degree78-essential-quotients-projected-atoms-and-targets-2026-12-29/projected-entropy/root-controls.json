@@ -1,0 +1,20 @@
+{
+  "single": {
+    "tested": 15235,
+    "eligible": 1196,
+    "exceptional": 235,
+    "marked": 2044,
+    "comparisons": 3588,
+    "rejected": 2034,
+    "augmented": 651
+  },
+  "multi": {
+    "tested": 15311,
+    "eligible": 15311,
+    "exceptional": 185452,
+    "marked": 61564,
+    "comparisons": 45933,
+    "rejected": 1771,
+    "augmented": 11506
+  }
+}

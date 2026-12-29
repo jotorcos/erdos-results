@@ -1,0 +1,27 @@
+{
+  "triP": {
+    "ms": 331,
+    "match": true,
+    "rows": 3
+  },
+  "triI": {
+    "ms": 8861,
+    "match": true,
+    "rows": 3
+  },
+  "longP": {
+    "ms": 3366,
+    "match": true,
+    "rows": 16
+  },
+  "longI": {
+    "ms": 34311,
+    "match": true,
+    "rows": 16
+  },
+  "low": {
+    "ms": 8000,
+    "match": true,
+    "rows": 30
+  }
+}

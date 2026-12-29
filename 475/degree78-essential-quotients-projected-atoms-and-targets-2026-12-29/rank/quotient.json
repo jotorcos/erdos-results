@@ -1,0 +1,30 @@
+{
+  "count": 2800,
+  "steps": 1663,
+  "strict": 1305,
+  "checks": 513880,
+  "successful": 2800,
+  "failed": 0,
+  "nodes": 1283463,
+  "essential": 2800,
+  "largest": {
+    "mods": [
+      2,
+      5,
+      5
+    ],
+    "A0": [
+      12,
+      9,
+      30
+    ],
+    "A": [
+      3,
+      4,
+      1
+    ],
+    "from": 50,
+    "to": 5
+  },
+  "mutation": 2800
+}

@@ -1,0 +1,182 @@
+{
+  "generic": {
+    "c": 4,
+    "p": 0,
+    "paths": 240,
+    "eq": 143,
+    "nodes": 18168,
+    "prune": 12622,
+    "cache": 3324,
+    "open": 0,
+    "cap": 0,
+    "factors": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      47,
+      53
+    ],
+    "max": 338
+  },
+  "prime": [
+    {
+      "c": 4,
+      "p": 17,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 17589,
+      "prune": 12621,
+      "cache": 3034,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 19,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 17862,
+      "prune": 12798,
+      "cache": 3088,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 23,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 18011,
+      "prune": 12733,
+      "cache": 3182,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 29,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 18132,
+      "prune": 12650,
+      "cache": 3293,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 31,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 18156,
+      "prune": 12623,
+      "cache": 3318,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 37,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 18161,
+      "prune": 12629,
+      "cache": 3317,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 41,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 18166,
+      "prune": 12624,
+      "cache": 3322,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 47,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 18168,
+      "prune": 12622,
+      "cache": 3324,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 4,
+      "p": 53,
+      "paths": 240,
+      "eq": 143,
+      "nodes": 18168,
+      "prune": 12622,
+      "cache": 3324,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    }
+  ],
+  "small": [
+    {
+      "p": 2,
+      "sets": 0,
+      "zsf": 0
+    },
+    {
+      "p": 3,
+      "sets": 0,
+      "zsf": 0
+    },
+    {
+      "p": 5,
+      "sets": 0,
+      "zsf": 0
+    },
+    {
+      "p": 7,
+      "sets": 1,
+      "zsf": 0
+    },
+    {
+      "p": 11,
+      "sets": 210,
+      "zsf": 0
+    },
+    {
+      "p": 13,
+      "sets": 924,
+      "zsf": 0
+    }
+  ]
+}

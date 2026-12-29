@@ -1,0 +1,18 @@
+
+let seed=1312026;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+function make(mods){let N=mods.reduce((a,b)=>a*b,1),v=Array.from({length:N},(_,i)=>{let j=i;return mods.map(m=>{let x=j%m;j=Math.floor(j/m);return x})}),idx=x=>{let k=1,s=0;for(let i=0;i<mods.length;i++){s+=x[i]*k;k*=mods[i]}return s};return v.map(a=>v.map(b=>idx(a.map((x,i)=>(x+b[i])%mods[i]))))}
+function subs(G){let n=G.length,out=new Map;for(let x=1;x<n;x++){let S=[0],y=x;while(y){S.push(y);y=G[y][x]}let p=S.length;if(p<=1||Array.from({length:Math.floor(Math.sqrt(p))-1},(_,i)=>i+2).some(k=>p%k===0))continue;S.sort((a,b)=>a-b);out.set(S.join(','),S)}return [...out.values()]}
+function quotient(G,H){let n=G.length,co=Array(n).fill(-1),reps=[];for(let x=0;x<n;x++)if(co[x]<0){let i=reps.length;reps.push(x);for(let h of H)co[G[x][h]]=i}return {G:reps.map(x=>reps.map(y=>co[G[x][y]])),co}}
+function good(A,co){let B=A.map(a=>co[a]);return !B.includes(0)&&new Set(B).size===B.length}
+function sum(G,A){return A.reduce((x,a)=>G[x][a],0)}
+function order(G,A){let n=A.length,seen=new Set([0]),P=[],nodes=0,t=sum(G,A);function rec(m,s){nodes++;if(m===(1<<n)-1)return true;for(let j=0;j<n;j++)if(!(m>>j&1)){let v=G[s][A[j]],last=m+2**j===(1<<n)-1;if(seen.has(v)&&!(last&&!t&&!v))continue;let had=seen.has(v);seen.add(v);P.push(j);if(rec(m|1<<j,v))return true;P.pop();if(!had)seen.delete(v)}return false}return {ok:rec(0,0),P,nodes}}
+function direct(G,A,P){let x=0,S=new Set([0]),tot=sum(G,A);if(P.length!==A.length||new Set(P).size!==A.length)return false;for(let i=0;i<P.length;i++){x=G[x][A[P[i]]];if(S.has(x)&&!(i===P.length-1&&tot===0&&x===0))return false;S.add(x)}return true}
+let count=0,steps=0,strict=0,checks=0,successful=0,failed=0,nodes=0,mutation=0,essential=0,largest=null;
+for(let mods of [[2,2,2,2],[3,3],[4,4],[6,3],[5,5],[2,3,5],[4,8],[3,3,3],[2,2,3,3],[2,2,2,3],[3,7],[2,5,5],[2,2,2,2,2],[2,2,2,2,3]]){let G0=make(mods);for(let t=0;t<200;t++){let n=Math.min(G0.length-1,3+rnd(8)),A0=[];while(A0.length<n){let x=1+rnd(G0.length-1);if(!A0.includes(x))A0.push(x)}let G=G0,A=A0.slice();count++;let map=Array.from({length:G0.length},(_,i)=>i);while(true){let done=false;for(let H of subs(G)){let Q=quotient(G,H);if(!good(A,Q.co))continue;steps++;map=map.map(x=>Q.co[x]);A=A.map(x=>Q.co[x]);G=Q.G;done=true;break}if(!done)break}
+let L=subs(G),neg=G.map(row=>row.indexOf(0)),B=[0,...A],hits=new Map;for(let i=0;i<B.length;i++)for(let j=0;j<i;j++){let d=G[B[i]][neg[B[j]]];for(let H of L)if(H.includes(d))hits.set(H.join(','),true)}if(L.some(H=>!hits.has(H.join(',')))||hits.size>n*(n+1)/2)throw Error('essential');essential++;
+for(let p of new Set(L.map(H=>H.length))){let l=L.filter(H=>H.length===p).length,rank=0,pow=1;while((pow-1)/(p-1)<l){pow*=p;rank++}if((pow-1)/(p-1)!==l)throw Error('line count');let eligiblePairs=0;for(let i=0;i<B.length;i++)for(let j=0;j<i;j++){let d=G[B[i]][neg[B[j]]],v=0;for(let x=0;x<p;x++)v=G[v][d];if(!v)eligiblePairs++}if(l>eligiblePairs)throw Error('local bound')}
+for(let m=1;m<(1<<n);m++){let U=A0.filter((_,j)=>m>>j&1),V=A.filter((_,j)=>m>>j&1),u=sum(G0,U),v=sum(G,V);if(map[u]!==v)throw Error('sum homomorphism');checks++}
+if(G.length<G0.length){strict++;if(!largest||G0.length*largest.to>G.length*largest.from)largest={mods,A0,A,from:G0.length,to:G.length}}
+let r=order(G,A);nodes+=r.nodes;if(r.ok){if(!direct(G,A,r.P)||!direct(G0,A0,r.P))throw Error('transfer');successful++;let P=r.P.slice();P[1]=P[0];if(direct(G,A,P))throw Error('mutation');mutation++}else failed++;
+}}
+console.log({count,steps,strict,checks,successful,failed,nodes,essential,largest,mutation});

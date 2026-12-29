@@ -1,0 +1,72 @@
+{
+  "bounds": [
+    {
+      "u": 0,
+      "count": 2187,
+      "upper": 761,
+      "published": 761,
+      "strict": true
+    },
+    {
+      "u": 1,
+      "count": 2187,
+      "upper": 746,
+      "published": 746,
+      "strict": true
+    },
+    {
+      "u": 2,
+      "count": 2187,
+      "upper": 734,
+      "published": 734,
+      "strict": true
+    },
+    {
+      "u": 3,
+      "count": 2187,
+      "upper": 700,
+      "published": 700,
+      "strict": true
+    },
+    {
+      "u": 4,
+      "count": 2187,
+      "upper": 668,
+      "published": 668,
+      "strict": true
+    }
+  ],
+  "cover": [
+    {
+      "p": 7,
+      "states": 50388,
+      "bad": 0
+    },
+    {
+      "p": 8,
+      "states": 125970,
+      "bad": 0
+    },
+    {
+      "p": 9,
+      "states": 293930,
+      "bad": 0
+    },
+    {
+      "p": 10,
+      "states": 646646,
+      "bad": 0
+    },
+    {
+      "p": 11,
+      "states": 1352078,
+      "bad": 0
+    },
+    {
+      "p": 12,
+      "states": 2704156,
+      "bad": 0
+    }
+  ],
+  "triangleGroup": 811
+}

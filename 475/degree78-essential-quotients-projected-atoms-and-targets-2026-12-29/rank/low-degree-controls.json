@@ -1,0 +1,44 @@
+{
+  "lcg": {
+    "actual": 6500,
+    "synthetic": 6000,
+    "full": 4952,
+    "dep": 5780,
+    "compressed": 1699,
+    "oddChecks": 53760,
+    "evenDifference": 28
+  },
+  "xorshift": {
+    "actual": 6500,
+    "synthetic": 6000,
+    "full": 5424,
+    "dep": 5724,
+    "compressed": 2988,
+    "oddChecks": 54208,
+    "evenDifference": 114,
+    "detM": -17,
+    "detC": 17,
+    "example": [
+      5,
+      15,
+      7,
+      10,
+      6,
+      1,
+      9,
+      11
+    ],
+    "order": [
+      5,
+      15,
+      7,
+      6,
+      10,
+      9,
+      1,
+      11
+    ],
+    "before": 1200,
+    "after": 378
+  }
+}
