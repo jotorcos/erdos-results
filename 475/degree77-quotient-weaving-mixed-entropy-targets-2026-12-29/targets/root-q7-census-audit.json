@@ -1,0 +1,26 @@
+[
+  {
+    "p": 67,
+    "normalized": 77,
+    "classes": 7,
+    "countsMatch": true,
+    "allZSF": true,
+    "rowsMatch": true
+  },
+  {
+    "p": 71,
+    "normalized": 693,
+    "classes": 63,
+    "countsMatch": true,
+    "allZSF": true,
+    "rowsMatch": true
+  },
+  {
+    "p": 73,
+    "normalized": 1694,
+    "classes": 154,
+    "countsMatch": true,
+    "allZSF": true,
+    "rowsMatch": true
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "p": 59,
+    "sets": 1002,
+    "closed": 22616,
+    "direct": 22616,
+    "boundary11": 648,
+    "five": 0,
+    "boundary21": 21658,
+    "boundary22": 310,
+    "cut": 0,
+    "residual": 0,
+    "example": null
+  },
+  {
+    "p": 67,
+    "sets": 991,
+    "closed": 5313,
+    "direct": 5313,
+    "boundary11": 662,
+    "five": 0,
+    "boundary21": 4569,
+    "boundary22": 82,
+    "cut": 0,
+    "residual": 0,
+    "example": null
+  },
+  {
+    "p": 101,
+    "sets": 979,
+    "closed": 28,
+    "direct": 28,
+    "boundary11": 0,
+    "five": 0,
+    "boundary21": 28,
+    "boundary22": 0,
+    "cut": 0,
+    "residual": 0,
+    "example": null
+  },
+  {
+    "p": 257,
+    "sets": 1318,
+    "closed": 0,
+    "direct": 0,
+    "boundary11": 0,
+    "five": 0,
+    "boundary21": 0,
+    "boundary22": 0,
+    "cut": 0,
+    "residual": 0,
+    "example": null
+  },
+  {
+    "p": 1009,
+    "sets": 1616,
+    "closed": 0,
+    "direct": 0,
+    "boundary11": 0,
+    "five": 0,
+    "boundary21": 0,
+    "boundary22": 0,
+    "cut": 0,
+    "residual": 0,
+    "example": null
+  }
+]

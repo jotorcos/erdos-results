@@ -1,0 +1,122 @@
+[
+  {
+    "p": 11,
+    "b": 0,
+    "u": -1,
+    "J": 22,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLLLRRRR",
+    "result": [
+      "98271828619221",
+      "59218256240411",
+      "39053572378810"
+    ]
+  },
+  {
+    "p": 12,
+    "b": 0,
+    "u": -1,
+    "J": 22,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLLLRRRR",
+    "result": [
+      "100394560948434",
+      "62864432420316",
+      "37530128528118"
+    ]
+  },
+  {
+    "p": 13,
+    "b": 0,
+    "u": -1,
+    "J": 22,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLLRRRR",
+    "result": [
+      "102058601447362",
+      "64374102051095",
+      "37684499396267"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 0,
+    "u": -1,
+    "J": 22,
+    "s": "LLLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLRRRR",
+    "result": [
+      "104215289051364",
+      "65962464596746",
+      "38252824454618"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 0,
+    "u": -1,
+    "J": 22,
+    "s": "LLLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLRRRR",
+    "result": [
+      "106746236742624",
+      "70154711195242",
+      "36591525547382"
+    ]
+  },
+  {
+    "p": 16,
+    "b": 0,
+    "u": -1,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLLLLLLLRRRRRRRR",
+    "result": [
+      "103126595654478",
+      "55470733149049",
+      "47655862505429"
+    ]
+  },
+  {
+    "p": 17,
+    "b": 0,
+    "u": -1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRRLLLLLLLLRRRR",
+    "result": [
+      "103595246069369",
+      "67623849134401",
+      "35971396934968"
+    ]
+  },
+  {
+    "p": 18,
+    "b": 0,
+    "u": -1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRRLLLLLLLLRRRR",
+    "result": [
+      "102103224417136",
+      "70163259063508",
+      "31939965353628"
+    ]
+  },
+  {
+    "p": 19,
+    "b": 0,
+    "u": -1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLLRRR",
+    "result": [
+      "102378228480852",
+      "75546306069277",
+      "26831922411575"
+    ]
+  },
+  {
+    "p": 24,
+    "b": 0,
+    "u": -1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLRRRRR",
+    "result": [
+      "89954876765262",
+      "74046053996664",
+      "15908822768598"
+    ]
+  }
+]

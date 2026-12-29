@@ -1,0 +1,280 @@
+{
+  "F": [
+    [
+      2,
+      2,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      1,
+      -1,
+      3
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      -2,
+      3
+    ],
+    [
+      0,
+      2,
+      -1,
+      1
+    ],
+    [
+      3,
+      2,
+      -1,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      1
+    ]
+  ],
+  "forbidden": 267,
+  "result": {
+    "nodes": 460,
+    "reject": 380,
+    "ends": 0,
+    "ranks": {},
+    "example": null
+  },
+  "max": 685,
+  "primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137
+  ],
+  "exceptions": [
+    [
+      59,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      61,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      67,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      71,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      73,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      79,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      83,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      89,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      97,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      101,
+      {
+        "nodes": 316,
+        "reject": 260,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      103,
+      {
+        "nodes": 280,
+        "reject": 230,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      107,
+      {
+        "nodes": 340,
+        "reject": 280,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      109,
+      {
+        "nodes": 316,
+        "reject": 260,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      113,
+      {
+        "nodes": 316,
+        "reject": 260,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      127,
+      {
+        "nodes": 400,
+        "reject": 330,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      131,
+      {
+        "nodes": 436,
+        "reject": 360,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ],
+    [
+      137,
+      {
+        "nodes": 436,
+        "reject": 360,
+        "ends": 0,
+        "ranks": {},
+        "example": null
+      }
+    ]
+  ]
+}

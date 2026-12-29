@@ -1,0 +1,24 @@
+[
+  {
+    "p": 18,
+    "b": 1,
+    "J": 19,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRLLLLLLLRRRR",
+    "result": [
+      "98597073786713",
+      "61203591209578",
+      "37393482577135"
+    ]
+  },
+  {
+    "p": 23,
+    "b": 1,
+    "J": 20,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLRRRR",
+    "result": [
+      "95837306122412",
+      "81607028851217",
+      "14230277271195"
+    ]
+  }
+]

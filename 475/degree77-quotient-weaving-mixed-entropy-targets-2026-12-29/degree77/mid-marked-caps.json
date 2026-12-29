@@ -1,0 +1,126 @@
+{
+  "a": [
+    {
+      "u": 0,
+      "branch": 1,
+      "global": 760887,
+      "group": 760887
+    },
+    {
+      "u": 0,
+      "branch": 2,
+      "global": 675556,
+      "group": 695662
+    },
+    {
+      "u": 1,
+      "branch": 1,
+      "global": 782856,
+      "group": 736134
+    },
+    {
+      "u": 1,
+      "branch": 2,
+      "global": 690851,
+      "group": 649269
+    },
+    {
+      "u": 2,
+      "branch": 1,
+      "global": 755890,
+      "group": 688505
+    },
+    {
+      "u": 2,
+      "branch": 2,
+      "global": 666074,
+      "group": 606102
+    },
+    {
+      "u": 3,
+      "branch": 1,
+      "global": 739774,
+      "group": 642588
+    },
+    {
+      "u": 3,
+      "branch": 2,
+      "global": 652176,
+      "group": 565681
+    },
+    {
+      "u": 4,
+      "branch": 1,
+      "global": 740032,
+      "group": 599866
+    },
+    {
+      "u": 4,
+      "branch": 2,
+      "global": 652820,
+      "group": 528072
+    }
+  ],
+  "b": [
+    {
+      "u": 0,
+      "branch": 1,
+      "global": 760887,
+      "group": 760887
+    },
+    {
+      "u": 0,
+      "branch": 2,
+      "global": 675556,
+      "group": 695662
+    },
+    {
+      "u": 1,
+      "branch": 1,
+      "global": 782856,
+      "group": 736134
+    },
+    {
+      "u": 1,
+      "branch": 2,
+      "global": 690851,
+      "group": 649269
+    },
+    {
+      "u": 2,
+      "branch": 1,
+      "global": 755890,
+      "group": 688505
+    },
+    {
+      "u": 2,
+      "branch": 2,
+      "global": 666074,
+      "group": 606102
+    },
+    {
+      "u": 3,
+      "branch": 1,
+      "global": 739774,
+      "group": 642588
+    },
+    {
+      "u": 3,
+      "branch": 2,
+      "global": 652176,
+      "group": 565681
+    },
+    {
+      "u": 4,
+      "branch": 1,
+      "global": 740032,
+      "group": 599866
+    },
+    {
+      "u": 4,
+      "branch": 2,
+      "global": 652820,
+      "group": 528072
+    }
+  ]
+}

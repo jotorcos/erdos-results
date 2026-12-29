@@ -1,0 +1,111 @@
+{
+  "cyclic": {
+    "sets": 23811,
+    "weak": 15797,
+    "emptyX": 6919,
+    "singletonR": 1375,
+    "repeated": 9404,
+    "weakOnly": 2974,
+    "weakGap": 10065,
+    "strongPath": 5211,
+    "strongZero": 2111,
+    "promote": 7644,
+    "promoteStrict": 2331,
+    "promoteBoundary": 2514,
+    "prefixCases": 3356,
+    "boundarySameFail": 0,
+    "mutations": 7644,
+    "lineSamples": 0,
+    "linePairs": 0,
+    "lineInternal": 0
+  },
+  "product": {
+    "sets": 9360,
+    "weak": 7192,
+    "emptyX": 3052,
+    "singletonR": 855,
+    "repeated": 4149,
+    "weakOnly": 1334,
+    "weakGap": 4614,
+    "strongPath": 2616,
+    "strongZero": 974,
+    "promote": 3460,
+    "promoteStrict": 986,
+    "promoteBoundary": 1190,
+    "prefixCases": 1399,
+    "boundarySameFail": 2,
+    "mutations": 3460,
+    "lineSamples": 3200,
+    "linePairs": 73390,
+    "lineInternal": 4723
+  },
+  "examples": {
+    "1": {
+      "A": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "w": [
+        2,
+        1,
+        1
+      ],
+      "X": [
+        3
+      ],
+      "B": [
+        [
+          3
+        ]
+      ],
+      "candidate": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "G": [
+        6
+      ],
+      "Q": [
+        3
+      ]
+    },
+    "2": {
+      "A": [
+        4,
+        2,
+        5,
+        3
+      ],
+      "w": [
+        1,
+        2,
+        2
+      ],
+      "X": [
+        3
+      ],
+      "B": [
+        [
+          3
+        ]
+      ],
+      "candidate": [
+        4,
+        2,
+        5,
+        3
+      ],
+      "G": [
+        3,
+        2
+      ],
+      "Q": [
+        3
+      ]
+    }
+  }
+}

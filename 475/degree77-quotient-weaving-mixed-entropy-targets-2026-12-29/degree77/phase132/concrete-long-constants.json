@@ -1,0 +1,614 @@
+{
+  "primary": {
+    "patterns": 384,
+    "distinct": 63,
+    "out": [
+      {
+        "p": 4,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 719,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 709,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 676,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 648,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 5,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 6,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 9,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 10,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 11,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 12,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 13,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 20,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 38,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      }
+    ]
+  },
+  "independent": {
+    "patterns": 384,
+    "distinct": 63,
+    "out": [
+      {
+        "p": 4,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 719,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 709,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 676,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 648,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 5,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 6,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 9,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 10,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 11,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 12,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 13,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 20,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      },
+      {
+        "p": 38,
+        "bounds": [
+          {
+            "u": 0,
+            "group": 730,
+            "global": 7664
+          },
+          {
+            "u": 1,
+            "group": 720,
+            "global": 7718
+          },
+          {
+            "u": 2,
+            "group": 711,
+            "global": 7861
+          },
+          {
+            "u": 3,
+            "group": 679,
+            "global": 7880
+          },
+          {
+            "u": 4,
+            "group": 650,
+            "global": 8068
+          }
+        ]
+      }
+    ]
+  }
+}

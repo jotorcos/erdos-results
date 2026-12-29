@@ -1,0 +1,35 @@
+[
+  {
+    "p": 10,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLLLRRRRR",
+    "result": [
+      "99798651784154",
+      "61054277900354",
+      "38744373883800"
+    ]
+  },
+  {
+    "p": 11,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLLLRRRRR",
+    "result": [
+      "100117661795562",
+      "63516140798522",
+      "36601520997040"
+    ]
+  },
+  {
+    "p": 12,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLRRR",
+    "result": [
+      "101438109411627",
+      "64817110283459",
+      "36620999128168"
+    ]
+  }
+]

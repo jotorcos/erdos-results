@@ -1,0 +1,6 @@
+{
+  "cases": 1200,
+  "comp": 104484,
+  "exactTight": 0,
+  "mutantWithoutMomentPenaltyFails": 1065
+}

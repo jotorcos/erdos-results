@@ -1,0 +1,797 @@
+[
+  {
+    "p": 14,
+    "b": 1,
+    "t": "long2",
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "v": "99606035534401",
+    "ind": "99606033996637",
+    "primary": [
+      "99606035534401",
+      "68516270906048",
+      "31089764628353"
+    ],
+    "independent": [
+      "99606033996637",
+      "68516270906048",
+      "31089763090589"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "t": "long3",
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "v": "97968294341673",
+    "ind": "97968292803909",
+    "primary": [
+      "97968294341673",
+      "68516270906048",
+      "29452023435625"
+    ],
+    "independent": [
+      "97968292803909",
+      "68516270906048",
+      "29452021897861"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "t": "long4",
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "v": "96615740411949",
+    "ind": "96615738874185",
+    "primary": [
+      "96615740411949",
+      "68516270906048",
+      "28099469505901"
+    ],
+    "independent": [
+      "96615738874185",
+      "68516270906048",
+      "28099467968137"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "t": "long2",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "v": "98498451660743",
+    "ind": "98498448835476",
+    "primary": [
+      "98498451660743",
+      "69654271057840",
+      "28844180602903"
+    ],
+    "independent": [
+      "98498448835476",
+      "69654271057840",
+      "28844177777636"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "t": "long3",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "v": "96982505183609",
+    "ind": "96982502358341",
+    "primary": [
+      "96982505183609",
+      "69654271057840",
+      "27328234125769"
+    ],
+    "independent": [
+      "96982502358341",
+      "69654271057840",
+      "27328231300501"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "t": "long4",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "v": "95732626281096",
+    "ind": "95732623455829",
+    "primary": [
+      "95732626281096",
+      "69654271057840",
+      "26078355223256"
+    ],
+    "independent": [
+      "95732623455829",
+      "69654271057840",
+      "26078352397989"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "t": "long3",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "v": "99509888164129",
+    "ind": "99509884919805",
+    "primary": [
+      "99509888164129",
+      "70032976973712",
+      "29476911190417"
+    ],
+    "independent": [
+      "99509884919805",
+      "70032976973712",
+      "29476907946093"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "t": "long4",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "v": "98197634938250",
+    "ind": "98197631373935",
+    "primary": [
+      "98197634938250",
+      "70032976973712",
+      "28164657964538"
+    ],
+    "independent": [
+      "98197631373935",
+      "70032976973712",
+      "28164654400223"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "t": "long3",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "v": "98711863814245",
+    "ind": "98711858234938",
+    "primary": [
+      "98711863814245",
+      "72737601608277",
+      "25974262205968"
+    ],
+    "independent": [
+      "98711858234938",
+      "72737601608277",
+      "25974256626661"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "t": "long4",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "v": "97558711618476",
+    "ind": "97558705475160",
+    "primary": [
+      "97558711618476",
+      "72737601608277",
+      "24821110010199"
+    ],
+    "independent": [
+      "97558705475160",
+      "72737601608277",
+      "24821103866883"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "t": "long0",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "v": "98767137104692",
+    "ind": "98767089876838",
+    "primary": [
+      "98767137104692",
+      "62624250405249",
+      "36142886699443"
+    ],
+    "independent": [
+      "98767089876838",
+      "62624250405249",
+      "36142839471589"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "t": "long1",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "v": "99554527708181",
+    "ind": "99554480480328",
+    "primary": [
+      "99554527708181",
+      "63454601107097",
+      "36099926601084"
+    ],
+    "independent": [
+      "99554480480328",
+      "63454601107097",
+      "36099879373231"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "t": "long2",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "v": "99475964924463",
+    "ind": "99475917696610",
+    "primary": [
+      "99475964924463",
+      "64284951808945",
+      "35191013115518"
+    ],
+    "independent": [
+      "99475917696610",
+      "64284951808945",
+      "35190965887665"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "t": "long3",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "v": "98700933001718",
+    "ind": "98700887160344",
+    "primary": [
+      "98700933001718",
+      "64284951808945",
+      "34415981192773"
+    ],
+    "independent": [
+      "98700887160344",
+      "64284951808945",
+      "34415935351399"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "t": "long4",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "v": "97509844784369",
+    "ind": "97509842961653",
+    "primary": [
+      "97509844784369",
+      "64284951808945",
+      "33224892975424"
+    ],
+    "independent": [
+      "97509842961653",
+      "64284951808945",
+      "33224891152708"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "t": "long0",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "v": "98393648870714",
+    "ind": "98393612292978",
+    "primary": [
+      "98393648870714",
+      "66155079517684",
+      "32238569353030"
+    ],
+    "independent": [
+      "98393612292978",
+      "66155079517684",
+      "32238532775294"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "t": "long1",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "v": "99239037630788",
+    "ind": "99239001053051",
+    "primary": [
+      "99239037630788",
+      "67023356430225",
+      "32215681200563"
+    ],
+    "independent": [
+      "99239001053051",
+      "67023356430225",
+      "32215644622826"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "t": "long2",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "v": "99270959110774",
+    "ind": "99270922533036",
+    "primary": [
+      "99270959110774",
+      "67891633342765",
+      "31379325768009"
+    ],
+    "independent": [
+      "99270922533036",
+      "67891633342765",
+      "31379289190271"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "t": "long3",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "v": "98577236212977",
+    "ind": "98577200701337",
+    "primary": [
+      "98577236212977",
+      "67891633342765",
+      "30685602870212"
+    ],
+    "independent": [
+      "98577200701337",
+      "67891633342765",
+      "30685567358572"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "t": "long4",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "v": "98068133724910",
+    "ind": "98068097964109",
+    "primary": [
+      "98068133724910",
+      "67891633342765",
+      "30176500382145"
+    ],
+    "independent": [
+      "98068097964109",
+      "67891633342765",
+      "30176464621344"
+    ],
+    "source": "markLongPout",
+    "indSource": "markLongIout"
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "t": "long0",
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "v": "98592788139540",
+    "ind": "98592770187221",
+    "primary": [
+      "98592788139540",
+      "66744857390135",
+      "31847930749405",
+      "33442341912177",
+      "5",
+      "22521080386371744",
+      "12",
+      "7",
+      "749785276818"
+    ],
+    "independent": [
+      "98592770187221",
+      "66744857390135",
+      "31847912797086"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "t": "long1",
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "v": "98794517254767",
+    "ind": "98794492186298",
+    "primary": [
+      "98794517254767",
+      "67630564148092",
+      "31163953106675",
+      "32903627751787",
+      "5",
+      "22521085829135458",
+      "11",
+      "8",
+      "74673603010387"
+    ],
+    "independent": [
+      "98794492186298",
+      "67630564148092",
+      "31163928038206"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "t": "long0",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "v": "98922003481087",
+    "ind": "98921958098992",
+    "primary": [
+      "98922003481087",
+      "68793194848527",
+      "30128808632560",
+      "31950897892034",
+      "5",
+      "23734103102662853",
+      "12",
+      "7",
+      "1185937611440"
+    ],
+    "independent": [
+      "98921958098992",
+      "68793194848527",
+      "30128763250465"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "t": "long1",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "v": "98477992088183",
+    "ind": "98477946556958",
+    "primary": [
+      "98477992088183",
+      "69654271057840",
+      "28823721030343",
+      "30580651201779",
+      "5",
+      "23734010901106141",
+      "11",
+      "8",
+      "78695650031121"
+    ],
+    "independent": [
+      "98477946556958",
+      "69654271057840",
+      "28823675499118"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "t": "long0",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "v": "99342856368077",
+    "ind": "99342834106159",
+    "primary": [
+      "99342856368077",
+      "68230070630759",
+      "31112785737318",
+      "33339874048722",
+      "5",
+      "25078762749921097",
+      "12",
+      "7",
+      "1253126501140"
+    ],
+    "independent": [
+      "99342834106159",
+      "68230070630759",
+      "31112763475400"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "t": "long1",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "v": "99702337889876",
+    "ind": "99702315627983",
+    "primary": [
+      "99702337889876",
+      "69131523802236",
+      "30570814087640",
+      "32831286543283",
+      "5",
+      "25078851825200976",
+      "12",
+      "7",
+      "1253124284183"
+    ],
+    "independent": [
+      "99702315627983",
+      "69131523802236",
+      "30570791825747"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "t": "long0",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "v": "99886072196479",
+    "ind": "99885952164280",
+    "primary": [
+      "99886072196479",
+      "71836095026971",
+      "28049977169508",
+      "30125520194146",
+      "6",
+      "21088965519551904",
+      "12",
+      "7",
+      "1324300302586"
+    ],
+    "independent": [
+      "99885952164280",
+      "71836095026971",
+      "28049857137309"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "t": "long1",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "v": "99512679291631",
+    "ind": "99512631806391",
+    "primary": [
+      "99512679291631",
+      "72737601608277",
+      "26775077683354",
+      "28978982222103",
+      "5",
+      "25123582494339461",
+      "12",
+      "7",
+      "1620901187519"
+    ],
+    "independent": [
+      "99512631806391",
+      "72737601608277",
+      "26775030198114"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "t": "long2",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "v": "98286716783555",
+    "ind": "98286678593230",
+    "primary": [
+      "98286716783555",
+      "72737601608277",
+      "25549115175278",
+      "27372602391535",
+      "5",
+      "24363925227345102",
+      "12",
+      "7",
+      "1274093644013"
+    ],
+    "independent": [
+      "98286678593230",
+      "72737601608277",
+      "25549076984953"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "t": "long2",
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "v": "99202588550290",
+    "ind": "99202566077498",
+    "primary": [
+      "99202588550290",
+      "70032976973712",
+      "29169611576578",
+      "31066264380473",
+      "5",
+      "24320675008727023",
+      "12",
+      "7",
+      "1271800123164"
+    ],
+    "independent": [
+      "99202566077498",
+      "70032976973712",
+      "29169589103786"
+    ],
+    "source": "markMomentPout",
+    "indSource": "markMomentIout"
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "t": "tri",
+    "J": 19,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLRRR",
+    "v": "94291318254345",
+    "ind": "94314028173331",
+    "primary": [
+      "94291318254345",
+      "52469934182816",
+      "41821384071529"
+    ],
+    "independent": [
+      "94314028173331",
+      "52488608511237",
+      "41825419662094"
+    ],
+    "source": "triChosen",
+    "indSource": "triChosenI"
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "t": "tri",
+    "J": 19,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLRRR",
+    "v": "91313721188640",
+    "ind": "91316345977181",
+    "primary": [
+      "91313721188640",
+      "53474057165882",
+      "37839664022758"
+    ],
+    "independent": [
+      "91316345977181",
+      "53474057165882",
+      "37842288811299"
+    ],
+    "source": "triChosen",
+    "indSource": "triChosenI"
+  },
+  {
+    "p": 16,
+    "b": 2,
+    "t": "tri",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRLRRRRRRLLLLRRLRLRLR",
+    "v": "92156525611554",
+    "ind": "92175647753176",
+    "primary": [
+      "92156525611554",
+      "67593308597003",
+      "24563217014551"
+    ],
+    "independent": [
+      "92175647753176",
+      "67611027520547",
+      "24564620232629"
+    ],
+    "source": "triChosen",
+    "indSource": "triChosenI"
+  },
+  {
+    "p": 17,
+    "b": 2,
+    "t": "tri",
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRLLRLLRLLRRLRRL",
+    "v": "91547408573284",
+    "ind": "91592418958143",
+    "primary": [
+      "91547408573284",
+      "70392407508486",
+      "21155001064798"
+    ],
+    "independent": [
+      "91592418958143",
+      "70435619948159",
+      "21156799009984"
+    ],
+    "source": "triChosen",
+    "indSource": "triChosenI"
+  },
+  {
+    "p": 18,
+    "b": 2,
+    "t": "tri",
+    "J": 20,
+    "s": "LLLLLLLLLLLLLLRRRRRRRRRRRRRRLRRLRRLLLLRR",
+    "v": "90123908694195",
+    "ind": "90126048166569",
+    "primary": [
+      "90123908694195",
+      "69606926163228",
+      "20516982530967"
+    ],
+    "independent": [
+      "90126048166569",
+      "69606926163228",
+      "20519122003341"
+    ],
+    "source": "triChosen",
+    "indSource": "triChosenI"
+  }
+]

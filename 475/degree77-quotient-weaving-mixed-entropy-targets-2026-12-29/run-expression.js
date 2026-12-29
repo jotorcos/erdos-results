@@ -1,0 +1,1 @@
+const fs=require("fs"),vm=require("vm"),path=require("path");const p=process.argv[2];if(!p)throw Error("pass a JS file");const c=fs.readFileSync(p,"utf8");let out=vm.runInNewContext(c,{console,require:require("module").createRequire(path.resolve(p)),process,Buffer,setTimeout});if(out!==undefined)console.log(JSON.stringify(out,null,2));

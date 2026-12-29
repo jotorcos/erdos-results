@@ -1,0 +1,19 @@
+{
+  "p": 67,
+  "normalized": 77,
+  "classes": 7,
+  "complete": true,
+  "nodeChecks": 4095944,
+  "prunes": 1919446,
+  "firstNodes": 10854,
+  "secondNodes": 15201,
+  "firstBranches": 13894,
+  "secondBranches": 22386,
+  "literalSteps": 183364,
+  "firstCuts": 0,
+  "secondCuts": 0,
+  "censusMatch": true,
+  "classSizes": [
+    11
+  ]
+}

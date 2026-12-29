@@ -1,0 +1,247 @@
+{
+  "F": [
+    [
+      2,
+      2,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      1,
+      -1,
+      3
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      -2,
+      3
+    ],
+    [
+      0,
+      2,
+      -1,
+      1
+    ],
+    [
+      3,
+      2,
+      -1,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      1
+    ]
+  ],
+  "forbidden": 381,
+  "result": {
+    "nodes": 460,
+    "reject": 380,
+    "ends": 0,
+    "ranks": {},
+    "example": null,
+    "maxWitness": 60
+  },
+  "max": 60,
+  "primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53
+  ],
+  "exceptions": [
+    [
+      3,
+      {
+        "nodes": 1,
+        "reject": 1,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 1
+      }
+    ],
+    [
+      5,
+      {
+        "nodes": 1,
+        "reject": 1,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 1
+      }
+    ],
+    [
+      7,
+      {
+        "nodes": 102,
+        "reject": 82,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 6
+      }
+    ],
+    [
+      11,
+      {
+        "nodes": 102,
+        "reject": 82,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 6
+      }
+    ],
+    [
+      13,
+      {
+        "nodes": 162,
+        "reject": 132,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 22
+      }
+    ],
+    [
+      17,
+      {
+        "nodes": 174,
+        "reject": 142,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      19,
+      {
+        "nodes": 174,
+        "reject": 142,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      23,
+      {
+        "nodes": 186,
+        "reject": 152,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      31,
+      {
+        "nodes": 244,
+        "reject": 200,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      37,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      41,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      43,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      47,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ],
+    [
+      53,
+      {
+        "nodes": 256,
+        "reject": 210,
+        "ends": 0,
+        "ranks": {},
+        "example": null,
+        "maxWitness": 24
+      }
+    ]
+  ]
+}

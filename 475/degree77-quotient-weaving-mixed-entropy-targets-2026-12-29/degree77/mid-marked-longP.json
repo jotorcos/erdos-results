@@ -1,0 +1,362 @@
+[
+  {
+    "p": 14,
+    "b": 1,
+    "u": 0,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "result": [
+      "100187199302318",
+      "66744857390135",
+      "33442341912183"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "u": 1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "result": [
+      "100534191899884",
+      "67630564148092",
+      "32903627751792"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "u": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "result": [
+      "99606035534401",
+      "68516270906048",
+      "31089764628353"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "u": 3,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "result": [
+      "97968294341673",
+      "68516270906048",
+      "29452023435625"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 1,
+    "u": 4,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRLRRLRRRLLLLRRLLLRRR",
+    "result": [
+      "96615740411949",
+      "68516270906048",
+      "28099469505901"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "u": 0,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "result": [
+      "100744092740566",
+      "68793194848527",
+      "31950897892039"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "u": 1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "result": [
+      "100234922259625",
+      "69654271057840",
+      "30580651201785"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "u": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "result": [
+      "98498451660743",
+      "69654271057840",
+      "28844180602903"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "u": 3,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "result": [
+      "96982505183609",
+      "69654271057840",
+      "27328234125769"
+    ]
+  },
+  {
+    "p": 14,
+    "b": 2,
+    "u": 4,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRLRRRLRRLLRLLRRRLRL",
+    "result": [
+      "95732626281096",
+      "69654271057840",
+      "26078355223256"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "u": 0,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "result": [
+      "101569944679487",
+      "68230070630759",
+      "33339874048728"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "u": 1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "result": [
+      "101962810345525",
+      "69131523802236",
+      "32831286543289"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "u": 3,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "result": [
+      "99509888164129",
+      "70032976973712",
+      "29476911190417"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "u": 4,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "result": [
+      "98197634938250",
+      "70032976973712",
+      "28164657964538"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "u": 0,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "result": [
+      "101961615221125",
+      "71836095026971",
+      "30125520194154"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "u": 1,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "result": [
+      "101716583830387",
+      "72737601608277",
+      "28978982222110"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "u": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "result": [
+      "100110203999819",
+      "72737601608277",
+      "27372602391542"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "u": 3,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "result": [
+      "98711863814245",
+      "72737601608277",
+      "25974262205968"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 2,
+    "u": 4,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+    "result": [
+      "97558711618476",
+      "72737601608277",
+      "24821110010199"
+    ]
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "u": 0,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "result": [
+      "98767137104692",
+      "62624250405249",
+      "36142886699443"
+    ]
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "u": 1,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "result": [
+      "99554527708181",
+      "63454601107097",
+      "36099926601084"
+    ]
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "u": 2,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "result": [
+      "99475964924463",
+      "64284951808945",
+      "35191013115518"
+    ]
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "u": 3,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "result": [
+      "98700933001718",
+      "64284951808945",
+      "34415981192773"
+    ]
+  },
+  {
+    "p": 16,
+    "b": 1,
+    "u": 4,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRLRLRLRLRRLLLLRR",
+    "result": [
+      "97509844784369",
+      "64284951808945",
+      "33224892975424"
+    ]
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "u": 0,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "result": [
+      "98393648870714",
+      "66155079517684",
+      "32238569353030"
+    ]
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "u": 1,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "result": [
+      "99239037630788",
+      "67023356430225",
+      "32215681200563"
+    ]
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "u": 2,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "result": [
+      "99270959110774",
+      "67891633342765",
+      "31379325768009"
+    ]
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "u": 3,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "result": [
+      "98577236212977",
+      "67891633342765",
+      "30685602870212"
+    ]
+  },
+  {
+    "p": 17,
+    "b": 1,
+    "u": 4,
+    "J": 20,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRLLRRRRLLRLRLRLRL",
+    "result": [
+      "98068133724910",
+      "67891633342765",
+      "30176500382145"
+    ]
+  },
+  {
+    "p": 15,
+    "b": 1,
+    "u": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRLRLRRLLRRLLRLRLR",
+    "result": [
+      "101099241354191",
+      "70032976973712",
+      "31066264380479"
+    ]
+  }
+]

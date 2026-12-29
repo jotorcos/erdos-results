@@ -1,0 +1,31 @@
+{
+  "primary": {
+    "p": 9,
+    "b": 1,
+    "J": 21,
+    "s": "LLLLLLLLLLLRRRRRRRRRRRRRLRLLLRLRLRRLLLRRRL",
+    "u": 2,
+    "v": [
+      "99711116300007",
+      "54405643873774",
+      "45305472426233"
+    ]
+  },
+  "independent": {
+    "p": 9,
+    "b": 1,
+    "J": 21,
+    "s": "LLLLLLLLLLLRRRRRRRRRRRRRLRLLLRLRLRRLLLRRRL",
+    "u": 2,
+    "v": [
+      "99711116300007",
+      "54405643873774",
+      "45305472426233"
+    ],
+    "result": [
+      "99711002599224",
+      "54405643873774",
+      "45305358725450"
+    ]
+  }
+}

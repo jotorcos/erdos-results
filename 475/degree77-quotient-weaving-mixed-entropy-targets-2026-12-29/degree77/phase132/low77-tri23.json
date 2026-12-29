@@ -1,0 +1,70 @@
+{
+  "primary": [
+    {
+      "p": 2,
+      "b": 2,
+      "J": 22,
+      "s": "LLLLLLLLLLRRRRRRLRRRRRLRRLLRLLRRLRLRLLRLRRLR",
+      "total": "96566143476147",
+      "short": "53623241466545",
+      "middle": "42942902009602",
+      "initial": "96566143476147",
+      "prices": [
+        "0",
+        "0",
+        "0"
+      ],
+      "limits": [
+        "1379315875492539",
+        "1792540916161265",
+        "827097207774759"
+      ]
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "J": 22,
+      "s": "LLLLLLLLLLLRRRRRRRRRRRRLRLLRLRRLRLLRLLRLRRLR",
+      "total": "98546929369858",
+      "short": "54918653291759",
+      "middle": "43628276078099",
+      "initial": "98546929369858",
+      "prices": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "limits": [
+        "961743028501886",
+        "1685082504110135",
+        "1328729945158749",
+        "446578979185127"
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "p": 2,
+      "b": 2,
+      "J": 22,
+      "s": "LLLLLLLLLLRRRRRRLRRRRRLRRLLRLLRRLRLRLLRLRRLR",
+      "result": [
+        "96597528196340",
+        "53623241466545",
+        "42974286729795"
+      ]
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "J": 22,
+      "s": "LLLLLLLLLLLRRRRRRRRRRRRLRLLRLRRLRLLRLLRLRRLR",
+      "result": [
+        "98547276158519",
+        "54918653291759",
+        "43628622866760"
+      ]
+    }
+  ]
+}

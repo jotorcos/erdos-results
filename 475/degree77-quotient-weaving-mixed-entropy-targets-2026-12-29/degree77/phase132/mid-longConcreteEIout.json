@@ -1,0 +1,62 @@
+[
+  {
+    "p": 10,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLLLRRRRR",
+    "u": 1,
+    "result": [
+      "99602731969912",
+      "60331380361845",
+      "39271351608067"
+    ]
+  },
+  {
+    "p": 10,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLLLRRRRR",
+    "u": 2,
+    "result": [
+      "99289537431686",
+      "60331380361845",
+      "38958157069841"
+    ]
+  },
+  {
+    "p": 11,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLLLRRRRR",
+    "u": 0,
+    "result": [
+      "99833571545142",
+      "62004986745884",
+      "37828584799258"
+    ]
+  },
+  {
+    "p": 12,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLRRR",
+    "u": 3,
+    "result": [
+      "99396652997301",
+      "63244737258773",
+      "36151915738528"
+    ]
+  },
+  {
+    "p": 13,
+    "b": 2,
+    "J": 21,
+    "s": "LLLLLLLLLLLLLRRRRRRRRRRRRRRLRLRLRLRLRLLLRR",
+    "u": 4,
+    "result": [
+      "99711898429364",
+      "66750485511585",
+      "32961412917779"
+    ]
+  }
+]
