@@ -1,0 +1,7 @@
+// exact coefficient enumerator + literal interpolation check (Node)
+const C=Array.from({length:21},()=>Array(21).fill(0));for(let n=0;n<21;n++){C[n][0]=C[n][n]=1;for(let k=1;k<n;k++)C[n][k]=C[n-1][k-1]+C[n-1][k]}
+const bc=(n,k)=>n>=0&&k>=0&&k<=n?C[n][k]:0;
+function tri(a,b,i,j,k){if(i<0||j<0||k<0||i+j+k!==a+b||k>b)return 0;return bc(b,k)*bc(a+b-k,i)}
+const perms=[];function rec(P,inv){if(P.length===6){perms.push([P,inv%2?-1:1]);return}for(let v=0;v<6;v++)if(!P.includes(v))rec(P.concat(v),inv+P.filter(x=>x>v).length)}rec([],0);
+function cf(T,d){let out=0;for(let [P,sg] of perms){let E=T.map((t,i)=>t-P[i]);out+=sg*tri(d[0],d[1],E[0],E[1],E[2])*tri(d[2],d[3],E[4],E[5],E[3]);}return out}
+function gcd(a,b){while(b){let c=a%b;a=b;b=c}return Math.abs(a)}let rows=[];for(let d=1;d<=7;d++){let all=[];function go(E,left){if(E.length===6){if(left||E[0]>=E[1]||E[4]>=E[5])return;let K=0,R=0;if(d<=5)for(let i=0;i<4;i++){let D=[5,5,5,5];D[i]-=d;K+=(-1)**d*(i<2?1:(-1)**d)*cf(E,D)}for(let i=0;i<6;i++)if(E[i]+d>=7){let F=E.slice();F[i]+=d;R+=(-1)**(d+1)*cf(F,[5,5,5,5])}if(K||R)all.push({E,K,R});return}for(let a=Math.max(0,left-(5-E.length)*6);a<=Math.min(6,left);a++)go(E.concat(a),left-a)}go([],35-d);let g=0,sel=[];if(d<=5){for(let i=0;i<all.length;i++)for(let j=i+1;j<all.length;j++){let v=all[i].K*all[j].R-all[j].K*all[i].R;if(v){let h=gcd(g,v);if(h!==g){g=h;sel.push([all[i],all[j],v]);}}}}else{for(let a of all){let h=gcd(g,a.R);if(h!==g){g=h;sel.push(a)}}}rows.push({d,len:all.length,g,sel,d1:all.slice(0,4)});}console.log(JSON.stringify(rows));

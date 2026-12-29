@@ -1,0 +1,54 @@
+{
+  "deficitPrimary": [
+    [
+      79,
+      16,
+      20,
+      "LLLLLLLLLLLLRRRRRRRRRLRRRRRRLLLLRRLRLRLR",
+      1,
+      2,
+      1,
+      "99390744200585",
+      "59992022552826",
+      "39398721647759"
+    ],
+    [
+      79,
+      15,
+      21,
+      "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+      1,
+      2,
+      0,
+      "99483267145285",
+      "65652737072860",
+      "33830530072425"
+    ]
+  ],
+  "deficitIndependent": [
+    [
+      79,
+      16,
+      20,
+      "LLLLLLLLLLLLRRRRRRRRRLRRRRRRLLLLRRLRLRLR",
+      1,
+      2,
+      1,
+      "99390743542592",
+      "59992022552826",
+      "39398720989766"
+    ],
+    [
+      79,
+      15,
+      21,
+      "LLLLLLLLLLLLLRRRRRRRRRRRRLRRRRLLRRLLLRLRRL",
+      1,
+      2,
+      0,
+      "99483266365055",
+      "65652737072860",
+      "33830529292195"
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sets": 2000,
+  "eligible": 1622,
+  "families": 16638,
+  "weighted": 8110,
+  "low": 205155,
+  "mutation": 368,
+  "maxAtoms": 12,
+  "ms": 737
+}

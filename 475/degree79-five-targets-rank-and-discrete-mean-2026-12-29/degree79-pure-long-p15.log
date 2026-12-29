@@ -1,0 +1,36 @@
+{
+  "longPrimary": [
+    [
+      79,
+      15,
+      21,
+      "LLLLLLLLLLLLLRRRRRRRRRRRRRLLRRRLLRRLLRLRLR",
+      1,
+      1,
+      [
+        [
+          "84632292225358",
+          "62521995971927",
+          "22110296253431"
+        ]
+      ]
+    ]
+  ],
+  "longIndependent": [
+    [
+      79,
+      15,
+      21,
+      "LLLLLLLLLLLLLRRRRRRRRRRRRRLLRRRLLRRLLRLRLR",
+      1,
+      1,
+      [
+        [
+          "84632290125903",
+          "62521995971927",
+          "22110294153976"
+        ]
+      ]
+    ]
+  ]
+}

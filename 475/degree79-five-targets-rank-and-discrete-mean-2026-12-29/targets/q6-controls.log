@@ -1,0 +1,36 @@
+[
+  {
+    "n": 12,
+    "trials": 300,
+    "checks": 6000,
+    "byK": {
+      "1": 2069,
+      "2": 2479,
+      "3": 1120,
+      "4": 323,
+      "5": 9
+    },
+    "weak11": 0,
+    "minSafe": 902,
+    "maxDeadL": 0,
+    "maxDeadU": 0,
+    "mutations": 300
+  },
+  {
+    "n": 11,
+    "trials": 300,
+    "checks": 6000,
+    "byK": {
+      "1": 2029,
+      "2": 2466,
+      "3": 1170,
+      "4": 329,
+      "5": 6
+    },
+    "weak11": 1170,
+    "minSafe": null,
+    "maxDeadL": 0,
+    "maxDeadU": 0,
+    "mutations": 300
+  }
+]
