@@ -1,0 +1,4 @@
+const mod=(a,q)=>((a%q)+q)%q;
+function match(q,offs,B,F){let used=new Set,mid=new Set,chosen=[];function dfs(i){if(i===B.length)return true;for(let t of offs){let y=mod(t+B[i],q);if(!used.has(t)&&!mid.has(y)&&!F[i].has(y)){used.add(t);mid.add(y);chosen.push(t);if(dfs(i+1))return true;chosen.pop();used.delete(t);mid.delete(y);}}return false;}return dfs(0)?chosen:null;}
+let seed=1387631;function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n;}
+let configs=0,labels=0;for(let q=3;q<=9;q++){let h=Math.floor((q+1)/2);for(let k=1;k<=Math.min(3,h-1);k++){let T=Array.from({length:k+1},(_,i)=>i),B=[],F=[];function go(i){if(i===k){let x=match(q,T,B,F);if(!x)throw Error('exhaustive');configs++;labels+=k;return;}for(let b=0;b<q;b++)for(let f=0;f<q;f++){B.push(b);F.push(new Set([f]));go(i+1);B.pop();F.pop();}}go(0);}}console.log(JSON.stringify({configs,labels}));

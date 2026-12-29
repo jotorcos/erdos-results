@@ -1,0 +1,6 @@
+const mod=(a,q)=>((a%q)+q)%q;
+function match(q,offs,B,F){let used=new Set,mid=new Set,chosen=[];function dfs(i){if(i===B.length)return true;for(let t of offs){let y=mod(t+B[i],q);if(!used.has(t)&&!mid.has(y)&&!F[i].has(y)){used.add(t);mid.add(y);chosen.push(t);if(dfs(i+1))return true;chosen.pop();used.delete(t);mid.delete(y);}}return false;}return dfs(0)?chosen:null;}
+let seed=1387631;function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n;}
+let tested=0,labels=0,repeated=0,nonuniform=0;
+for(let z=0;z<50000;z++){let q=7+rnd(300),h=Math.floor((q+1)/2),k=1+rnd(Math.min(h,10)),f=rnd(Math.min(h-k,4)+1),start=rnd(q),off=[];while(off.length<k+f){let t=mod(start+rnd(h),q);if(!off.includes(t))off.push(t);}let B=Array.from({length:k},()=>rnd(q)),F=Array.from({length:k},()=>new Set(Array.from({length:rnd(f+1)},()=>rnd(q))));let x=match(q,off,B,F);if(!x||new Set(x).size!==k||new Set(x.map((t,i)=>mod(t+B[i],q))).size!==k||x.some((t,i)=>F[i].has(mod(t+B[i],q))))throw Error('forbidden match');tested++;labels+=k;repeated+=new Set(B).size<k;nonuniform+=new Set(F.map(x=>[...x].sort((a,b)=>a-b).join())).size>1;}
+console.log(JSON.stringify({tested,labels,repeated,nonuniform}));

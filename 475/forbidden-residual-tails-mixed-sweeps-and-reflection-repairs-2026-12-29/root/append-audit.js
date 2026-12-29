@@ -1,0 +1,6 @@
+// Independent direct fold check, no formulas from proof except critical condition.
+function direct(q,A,parity){let h=(q-1)/2,o=[h+1];for(let i=parity;i<A.length;i+=2)o.push(q+1-A[i],A[i]);for(let i=A.length-1;i>=0;i--)if(i%2!==parity)o.push(A[i],q+1-A[i]);let t=0,U=new Set([0]);for(let x of o){t=(t+x)%q;if(U.has(t))return null;U.add(t);}return o;}
+let n=0,pos=0,neg=0,both=0,union=0,j0short=0;
+function check(q,o){let s=0,S=new Set([0]);for(let a of o){s=(s+a)%q;if(S.has(s))return false;S.add(s);}return true;}
+for(let q=5;q<=37;q+=2){let h=(q-1)/2;for(let m=0;m<2**(h-1);m++){let A=[];for(let a=2;a<=h;a++)if(m>>(a-2)&1)A.push(a);let r=A.length,j=-1;for(let k=0;2*k+2<r;k++)if(A[2*k+2]===A[2*k+1]+1&&h===r-1-k+A[2*k+1])j=k;if(j<0)continue;let B=A.slice(),b=A[2*j+1],c=B.splice(2*j+2,1)[0],base=direct(q,B,0);if(!base)throw Error('base');let P=check(q,base.concat(c,q+1-c)),N=check(q,base.concat(q+1-c,c)),C=true;for(let l=j+1;2*l+2<r;l++)if(A[2*l+2]===b+2+l)C=false;let x=2*r-j-1,D=x<=h;for(let i=0;2*i<B.length;i++)if(x===h+2+i-B[2*i])D=false;if(P!==C||N!==D)throw Error('criterion');if(j===0){let a=1;while(A[1+a]===b+a)a++;let z=1;while(1-z>=0&&A[1-z]===b-z)z++;if(a+z-1<=3){j0short++;if(!P)throw Error('subclass');}}n++;pos+=P;neg+=N;both+=P&&N;union+=P||N;}}
+console.log(JSON.stringify({n,pos,neg,both,union,j0short}));

@@ -1,0 +1,1 @@
+{"count":262142,"both":43673,"repairs":10921,"residual":32752,"strict":6560,"example":{"q":13,"A":[2,4,5],"order":[7,12,2,10,4,5,9]},"oldStrict":{"h":9,"A":[2,3,4,6,7]},"big":50000,"bigBoth":1824,"bigRepair":436}

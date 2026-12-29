@@ -1,0 +1,27 @@
+const mod=(a,q)=>((a%q)+q)%q;
+function match(q,offs,B,F){let used=new Set,mid=new Set,chosen=[];function dfs(i){if(i===B.length)return true;for(let t of offs){let y=mod(t+B[i],q);if(!used.has(t)&&!mid.has(y)&&!F[i].has(y)){used.add(t);mid.add(y);chosen.push(t);if(dfs(i+1))return true;chosen.pop();used.delete(t);mid.delete(y);}}return false;}return dfs(0)?chosen:null;}
+let seed=1387631;function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n;}
+
+// Actual C_q x C_e pair orders with residual path at end, allocating forbidden-target slack.
+function combinations(q,h,m){let U=[];for(let a=2;a<=h;a++)U.push(a);let ans=[];while(ans.length<m){let i=rnd(U.length);ans.push(U.splice(i,1)[0]);}return ans;}
+function internal(q,r,A){let h=Math.floor(q/2),k=r<=h-1?r:h-1,B=A.slice();for(let x=2;B.length<k;x++)if(!B.includes(x))B.push(x);B.sort((a,b)=>a-b);let out=[];for(let i=0;i<k;i++){if(!A.includes(B[i]))continue;let t=i%2?k-1-Math.floor(i/2):i/2,v=i%2?B[i]:q+1-B[i];out.push({t,x:[v,0],y:[mod(1-v,q),0]});}return out;}
+
+// Large r, free-slot two arcs, arbitrary reservoir classes.
+function fullInternal(q,r,A){let h=Math.floor(q/2),k=r<=h-1?r:r===h?h-1:q-1-r;if(k<A.length)throw Error('capacity');let B=A.slice();for(let x=2;B.length<k;x++)if(!B.includes(x))B.push(x);B.sort((a,b)=>a-b);let out=[];for(let i=0;i<k;i++){if(!A.includes(B[i]))continue;let u=i%2?k-1-Math.floor(i/2):i/2,v=i%2?B[i]:q+1-B[i],y=u+v,t=r>=h+1?mod(-(y+1),q):u;out.push({t,x:[v,0],y:[mod(1-v,q),0]});}return out;}
+function arcSplit(q,slots,CL){let half=Math.floor((q+1)/2),A=slots.filter(x=>x<half),B=slots.filter(x=>x>=half);let U=[],V=[];function dfs(i,a,b){if(i===CL.length)return true;let k=CL[i].P.length+CL[i].F.size;if(k<=a){U.push(CL[i]);if(dfs(i+1,a-k,b))return true;U.pop();}if(k<=b){V.push(CL[i]);if(dfs(i+1,a,b-k))return true;V.pop();}return false;}return dfs(0,A.length,B.length)?{A,B,U,V}:null;}
+let cases=20000,eligible=0,accepted=0,constrained=0,labels=0,withInternal=0,cyclic=0,even=0,largest=0;
+for(let z=0;z<cases;z++){let q=13+rnd(28),h=Math.floor(q/2),e=7+rnd(4),r=h+1+rnd(q-h-1),m=rnd(Math.min(q-1-r,h-1,4)+1),A=combinations(q,h,m),seen=new Set;
+ for(let a of A){seen.add(a);seen.add(q+1-a);}
+ let classes=Array.from({length:Math.floor(e/2)},(_,i)=>({c:i+1,P:[]}));for(let j=0;j<r-m;j++){let C=classes[rnd(classes.length)],done=false;for(let t=0;t<80;t++){let x=rnd(q),y=mod(1-x,q),u=C.c*q+x,v=(e-C.c)*q+y;if(u===v||seen.has(u)||seen.has(v))continue;seen.add(u);seen.add(v);C.P.push([[x,C.c],[y,e-C.c]]);done=true;break;}if(!done)break;}if(classes.reduce((t,C)=>t+C.P.length,0)!==r-m)continue;
+ let Q=[[0,0]],n=1+rnd(Math.min(5,e-2));for(let i=0;i<n;i++)Q.push([rnd(q),1+rnd(e-1)]);if(rnd(4)===0)Q.push([mod(-r,q),0]);let R=Q.slice(1).map(([a,b],i)=>[mod(a-Q[i][0],q),mod(b-Q[i][1],e)]),K=R.map(([a,b])=>b*q+a),W=Q.slice(1).map(([a,b])=>b*q+a);if(K.includes(0)||K.some(x=>seen.has(x))||new Set(K).size!==K.length||new Set(W).size!==W.length)continue;
+ let F=new Map;for(let [x,c] of Q.slice(1)){if(c===0)continue;if(!F.has(c))F.set(c,new Set);F.get(c).add(mod(r+x,q));}
+ let CL=[],RES=[];for(let C of classes.filter(C=>C.P.length)){let a=F.get(C.c)??new Set,b=F.get(e-C.c)??new Set;if(!a.size&&!b.size){RES.push(C);continue;}let flip=b.size<a.size;CL.push({...C,F:flip?b:a,B:C.P.map(p=>flip?p.slice().reverse():p)});}
+ let slack=CL.reduce((s,C)=>s+C.F.size,0),reservoir=RES.reduce((s,C)=>s+C.P.length,0);if(reservoir<slack)continue;
+ let slots=Array(r).fill(null);for(let z of fullInternal(q,r,A))slots[z.t]=[z.x,z.y];let free=Array.from({length:r},(_,i)=>i).filter(i=>!slots[i]),split=arcSplit(q,free,CL);if(!split)continue;eligible++;let left=[];
+ for(let [T,classes] of [[split.A,split.U],[split.B,split.V]]){for(let C of classes){let pool=T.splice(0,C.P.length+C.F.size),b=C.B.map(p=>p[0][0]),X=match(q,pool,b,b.map(()=>C.F));if(!X)throw Error('class no match');for(let i=0;i<b.length;i++)slots[X[i]]=C.B[i];left.push(...pool.filter(x=>!X.includes(x)));}left.push(...T);}
+ for(let C of RES){let T=left.splice(0,C.P.length);if(C.c!==e-C.c){let a=T.filter(x=>x<Math.floor((q+1)/2)),b=T.filter(x=>x>=Math.floor((q+1)/2)),P=C.P.slice();for(let part of [a,b]){let pairs=P.splice(0,part.length).map(p=>part===b?p.slice().reverse():p),B=pairs.map(p=>p[0][0]),X=match(q,part,B,B.map(()=>new Set));if(!X)throw Error('res nonsym');for(let i=0;i<X.length;i++)slots[X[i]]=pairs[i];}}else{
+ // x+y=1 for normalized product group; choose reflection reps in [1,h] for even q, [1,h] after translate by inv2 for odd q.
+ let b=q%2?(q+1)/2:0,sel=C.P.map(p=>{let first=p.findIndex(([x])=>{let y=mod(x-b,q);return y>=1&&y<=h;});if(first<0)throw Error('self orientation');return first?p.slice().reverse():p;});let B=sel.map(p=>p[0][0]),X=match(q,B,T,T.map(()=>new Set));if(!X)throw Error('self transposed');for(let i=0;i<X.length;i++)slots[T[i]]=sel[B.indexOf(X[i])];}}
+ if(left.length||slots.some(x=>!x))throw Error('slot fill');
+ let order=slots.flat().concat(R),S=new Set([0]),a=0,c=0;for(let i=0;i<order.length;i++){a=mod(a+order[i][0],q);c=mod(c+order[i][1],e);let k=c*q+a;if(S.has(k)&&!(i===order.length-1&&k===0&&Q.at(-1)[1]===0))throw Error('full collision');S.add(k);}if(new Set(order.map(([x,y])=>y*q+x)).size!==order.length)throw Error('duplicate label');accepted++;labels+=order.length;constrained+=slack>0;cyclic+=Q.at(-1)[1]===0;withInternal+=m>0;even+=q%2===0;largest=Math.max(largest,slack);}
+console.log(JSON.stringify({cases,eligible,accepted,labels,constrained,cyclic,withInternal,even,largest}));
