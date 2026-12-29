@@ -1,0 +1,214 @@
+{
+  "generic": {
+    "c": 3,
+    "p": 0,
+    "paths": 360,
+    "eq": 194,
+    "nodes": 90583,
+    "prune": 63127,
+    "cache": 17122,
+    "open": 0,
+    "cap": 0,
+    "factors": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43
+    ],
+    "max": 363
+  },
+  "prime": [
+    {
+      "c": 3,
+      "p": 17,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 89407,
+      "prune": 63378,
+      "cache": 16391,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 3,
+      "p": 19,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 89897,
+      "prune": 63409,
+      "cache": 16618,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 3,
+      "p": 23,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 90203,
+      "prune": 63381,
+      "cache": 16776,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 3,
+      "p": 29,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 90497,
+      "prune": 63206,
+      "cache": 17035,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 3,
+      "p": 31,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 90515,
+      "prune": 63189,
+      "cache": 17058,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 3,
+      "p": 37,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 90573,
+      "prune": 63137,
+      "cache": 17112,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 3,
+      "p": 41,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 90581,
+      "prune": 63129,
+      "cache": 17120,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 3,
+      "p": 43,
+      "paths": 360,
+      "eq": 194,
+      "nodes": 90583,
+      "prune": 63128,
+      "cache": 17121,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    }
+  ],
+  "small": [
+    {
+      "p": 2,
+      "sets": 0,
+      "zsf": 0
+    },
+    {
+      "p": 3,
+      "sets": 0,
+      "zsf": 0
+    },
+    {
+      "p": 5,
+      "sets": 0,
+      "zsf": 0
+    },
+    {
+      "p": 7,
+      "sets": 1,
+      "zsf": 0
+    },
+    {
+      "p": 11,
+      "sets": 210,
+      "zsf": 0
+    },
+    {
+      "p": 13,
+      "sets": 924,
+      "zsf": 0
+    }
+  ],
+  "primaryGeneric": {
+    "c": 3,
+    "p": 0,
+    "n": 8,
+    "paths": 360,
+    "eq": 194,
+    "nodes": 90583,
+    "prune": 63127,
+    "cache": 17122,
+    "closed": 0,
+    "open": 0,
+    "cap": 0,
+    "factors": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43
+    ],
+    "maxInt": 1485
+  },
+  "primaryP17": {
+    "c": 3,
+    "p": 17,
+    "n": 8,
+    "paths": 360,
+    "eq": 194,
+    "nodes": 89407,
+    "prune": 63378,
+    "cache": 16391,
+    "closed": 0,
+    "open": 0,
+    "cap": 0,
+    "factors": [],
+    "maxInt": 0
+  },
+  "note": "Primary loop terminated by parent after p17 completed; independent kernel projector all eight exceptional primes completed. No claims for incomplete primary modular cases."
+}

@@ -1,0 +1,90 @@
+{
+  "generic": {
+    "c": 2,
+    "p": 0,
+    "n": 9,
+    "paths": 480,
+    "eq": 197,
+    "nodes": 4247,
+    "prune": 0,
+    "cache": 198,
+    "closed": 1218,
+    "open": 0,
+    "cap": 0,
+    "factors": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31
+    ],
+    "maxInt": 448,
+    "ms": 25761
+  },
+  "prime": [
+    {
+      "c": 2,
+      "p": 23,
+      "n": 9,
+      "paths": 480,
+      "eq": 197,
+      "nodes": 4085,
+      "prune": 0,
+      "cache": 198,
+      "closed": 1218,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "maxInt": 0,
+      "ms": 22556
+    },
+    {
+      "c": 2,
+      "p": 29,
+      "n": 9,
+      "paths": 480,
+      "eq": 197,
+      "nodes": 4241,
+      "prune": 0,
+      "cache": 198,
+      "closed": 1218,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "maxInt": 0,
+      "ms": 22227
+    },
+    {
+      "c": 2,
+      "p": 31,
+      "n": 9,
+      "paths": 480,
+      "eq": 197,
+      "nodes": 4241,
+      "prune": 0,
+      "cache": 198,
+      "closed": 1218,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "maxInt": 0,
+      "ms": 21733
+    }
+  ],
+  "smallPrimeZsfEmpty": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19
+  ]
+}

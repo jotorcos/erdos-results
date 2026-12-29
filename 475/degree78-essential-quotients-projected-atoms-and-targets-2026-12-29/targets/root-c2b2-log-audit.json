@@ -1,0 +1,20 @@
+{
+  "c2b2-proj": {
+    "nodes": 32803,
+    "rows": 6
+  },
+  "c2b2-row": {
+    "nodes": 58326,
+    "rows": 11
+  },
+  "c2b2-overlap-proj": {
+    "nodes": 94508,
+    "rows": 14
+  },
+  "c2b2-overlap-row": {
+    "nodes": 106939,
+    "rows": 16
+  },
+  "c2b2-common": 6,
+  "c2b2-overlap-common": 14
+}

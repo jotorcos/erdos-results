@@ -1,0 +1,1 @@
+let rows=[];for(let p of [17,19]){let sets=0,zsf=0;function rec(R,start){if(R.length===6){sets++;let sums=new Uint8Array(64);for(let m=1;m<64;m++){let b=m&-m;sums[m]=(sums[m^b]+R[31-Math.clz32(b)])%p;}if(sums.slice(1).every(Boolean))zsf++;return}for(let x=start;x<=p-(6-R.length);x++)rec([...R,x],x+1)}rec([],1);rows.push({p,sets,zsf})}rows

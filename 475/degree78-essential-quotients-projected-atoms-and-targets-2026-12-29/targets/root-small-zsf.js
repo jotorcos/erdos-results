@@ -1,0 +1,1 @@
+for(let p of [17,19,23,29,31]){let sets=0,zsf=0;function rec(R,start){if(R.length===6){sets++;let S=[0];for(let x of R){S.push(...S.map(v=>(v+x)%p));if(S.slice(1).includes(0))return}zsf++;return}for(let x=start;x<p;x++)rec([...R,x],x+1)}rec([],1);console.log(JSON.stringify({p,sets,zsf}))}
