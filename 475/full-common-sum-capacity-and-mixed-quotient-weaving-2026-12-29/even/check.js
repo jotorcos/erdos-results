@@ -1,0 +1,21 @@
+// Phase137 exact local self-inverse coset transversal checks; Node or hosted JS.
+function pop(n){let c=0;while(n){n&=n-1;c++}return c}
+function match(q,A,T){let usedA=new Uint8Array(A.length),usedY=new Uint8Array(q),out=[];function dfs(i){if(i===T.length)return true;for(let j=0;j<A.length;j++){let y=(A[j]+T[i])%q;if(!usedA[j]&&!usedY[y]){usedA[j]=usedY[y]=1;out[i]=A[j];if(dfs(i+1))return true;usedA[j]=usedY[y]=0}}return false}if(!dfs(0))return null;return out}
+function verify(q,d,P,T){let A=P.map(([a,b])=>{if(d%2===0){let shift=d/2;let aa=(a-shift+q)%q;return aa>=1&&aa<q/2?a:b}else{let shift=(d-1)/2;let aa=(a-shift+q)%q;return aa>=1&&aa<=q/2?a:b}}),out=match(q,A,T);if(!out)throw Error(JSON.stringify({q,d,P,T,A}));if(new Set(out).size!==P.length||new Set(out.map((a,i)=>(a+T[i])%q)).size!==P.length||out.some(a=>!A.includes(a)))throw Error("bad witness");return out}
+function pairs(q,d){let P=[];for(let a=0;a<q;a++){let b=(d-a+q)%q;if(a<b)P.push([a,b])}return P}
+function subsets(n,k,f,A=[],i=0){if(A.length===k){f(A.slice());return}for(let j=i;j<=n-k+A.length;j++){A.push(j);subsets(n,k,f,A,j+1);A.pop()}}
+let rows=[];for(let q=2;q<=14;q+=2){for(let d=0;d<2;d++){let P=pairs(q,d),count=0,large=0;for(let k=0;k<=P.length;k++)subsets(P.length,k,ps=>subsets(q,k,slots=>{verify(q,d,ps.map(i=>P[i]),slots);count++;if(k>3)large++}));rows.push({q,d,count,large})}}
+let seed=2390923;function rng(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return (seed>>>0)%n}function sample(A,k){A=A.slice();for(let j=0;j<k;j++){let i=j+rng(A.length-j);[A[i],A[j]]=[A[j],A[i]]}return A.slice(0,k)}let seeded=0,large=0,maxk=0,composite=0;for(let j=0;j<30000;j++){let q=16+2*rng(93),d=rng(q),P=pairs(q,d),k=1+rng(Math.min(P.length,12)),X=sample(P,k),T=sample(Array.from({length:q},(_,i)=>i),k);verify(q,d,X,T);seeded++;large+=k>3;maxk=Math.max(maxk,k);let m=q/2;if(m%2&&Array.from({length:Math.floor(Math.sqrt(m))-1},(_,i)=>i+2).some(p=>m%p===0))composite++}
+console.log(JSON.stringify({rows,seeded,large,maxk,composite}));
+
+// Full independently constructed instances in nonsplit G=C_(dq).
+function solveFull(q,dg,P){let mod=q*dg,r=P.length,used=new Set,slots=Array(r).fill(null),strict=r+P.filter(([a])=>a%dg===0).length<q; if(r>q)return null;for(let i=1;i<=r;i++)used.add(i*dg%mod);if(strict)used.add(0);let inP=P.filter(([a])=>a%dg===0),outP=P.filter(([a])=>a%dg!==0);
+function fill(i){if(i===inP.length)return true;let [a,b]=inP[i];for(let t=0;t<r;t++)if(!slots[t])for(let x of [a,b]){let y=(t*dg+x)%mod;if(!used.has(y)){used.add(y);slots[t]=[x,x===a?b:a];if(fill(i+1))return true;slots[t]=null;used.delete(y)}}return false}
+if(!fill(0))return null;
+let groups=new Map;for(let pp of outP){let c=pp[0]%dg,c2=pp[1]%dg,key=Math.min(c,c2);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(pp)}
+let free=slots.map((p,i)=>p===null?i:-1).filter(t=>t>=0);
+for(let [c,ps] of groups){let T=free.splice(0,ps.length);if(c===dg-c){let rc=((dg-2*c)/dg+q)%q,mapped=ps.map(([a,b])=>[(a-c)/dg,(b-c)/dg]);let w=verify(q,rc,mapped,T);for(let i=0;i<T.length;i++){let x=c+dg*w[i],pair=ps.find(p=>p.includes(x));slots[T[i]]=[x,pair[0]===x?pair[1]:pair[0]]}}
+else{let sides=[T.filter(t=>t<q/2),T.filter(t=>t>=q/2)],remain=ps.slice();for(let j=0;j<2;j++){let U=sides[j],C=j?dg-c:c,ps2=remain.splice(0,U.length),A=ps2.map(p=>(p.find(x=>x%dg===C)-C)/dg),w=match(q,A,U);if(!w)return null;for(let i=0;i<U.length;i++){let x=C+dg*w[i],pair=ps2.find(p=>p.includes(x));slots[U[i]]=[x,pair[0]===x?pair[1]:pair[0]]}}}}
+let order=slots.flat(),tot=0,Y=new Set(strict?[0]:[]);for(let x of order){tot=(tot+x)%mod;if(Y.has(tot))throw Error("bad prefixes "+JSON.stringify({q,dg,P,order}));Y.add(tot)}if(new Set(order).size!==2*r)throw Error("duplicate label");return order}
+let full=0,fullLarge=0,fullWeak=0;for(let j=0;j<20000;j++){let q=4+2*rng(19),dg=2+rng(5),M=q*dg,P=[];for(let a=1;a<M;a++){let b=(dg-a+M)%M;if(b>a)P.push([a,b])}let r=1+rng(Math.min(q,12,P.length)),X=sample(P,r),m=X.filter(([a])=>a%dg===0).length;if(r+m>q)continue;let w=solveFull(q,dg,X);if(!w)throw Error("unexpected failure");full++;fullWeak+=r+m===q;let cc=new Map;for(let [a,b] of X){let c=a%dg;if(c&&c===dg-c)cc.set(c,1+(cc.get(c)||0))}fullLarge+=Math.max(0,...cc.values())>3;}
+console.log(JSON.stringify({full,fullLarge,fullWeak}));

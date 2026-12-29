@@ -1,0 +1,9 @@
+{
+  "trials": 30000,
+  "eligible": 10219,
+  "nonsym": 6428,
+  "self": 3791,
+  "successNon": 6428,
+  "successSelf": 3790,
+  "tests": 58976
+}

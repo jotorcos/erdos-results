@@ -1,0 +1,9 @@
+// Independent full product-group direct test of the two opposite-coset mixed-sum split.
+const mod=(a,q)=>((a%q)+q)%q;
+function make(q,P){let R=P.map(([x,y])=>({x,y,u:mod(x+y,q)})).sort((a,b)=>a.x-b.x);let t=0;for(let p of R){p.h=p.x+t;t+=p.u;}if(t>q||R.some(p=>!p.u))throw Error('ineligible');const base=R[0]?.h??0,L=R.filter(p=>p.h<base+q),H=R.filter(p=>p.h>=base+q).reverse();return L.flatMap(p=>[[p.x,1],[p.y,2]]).concat(H.flatMap(p=>[[p.y,2],[p.x,1]]));}
+function actual(q,P,seq){let total=P.reduce((s,[x,y])=>s+mod(x+y,q),0),a=0,b=0,V=new Set([0]);for(let i=0;i<seq.length;i++){a=mod(a+seq[i][0],q);b=(b+seq[i][1])%3;let key=b*q+a;if(V.has(key)&&!(i===seq.length-1&&total===q&&key===0))return false;V.add(key);}return a===total%q&&b===0&&V.size===seq.length+(total===q?0:1);}
+let n=0,zero=0,max=0,cross=0,labels=0;
+for(let q=2;q<=12;q++) {function rec(i,mask,t,P){if(P.length){let seq=make(q,P);if(!actual(q,P,seq))throw Error(JSON.stringify({q,P,seq}));n++;zero+=t===q;labels+=2*P.length;max=Math.max(max,P.length);if(seq[0][1]!==seq[seq.length-1][1])cross++;}for(let x=i;x<q;x++)for(let y=0;y<q;y++)if(!(mask>>y&1)){let u=mod(x+y,q);if(u>0&&t+u<=q)rec(x+1,mask|1<<y,t+u,P.concat([[x,y]]));}}rec(0,0,0,[]);}
+let seed=137001989,rand=n=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n},tested=0,mixed=0,large=0;
+for(let j=0;j<80000;j++){let q=13+rand(487),r=2+rand(Math.min(30,q-1)),P=[],X=new Set,Y=new Set,t=0;for(let k=0;k<r;k++){let x=rand(q),u=1+rand(9),y=mod(u-x,q);if(X.has(x)||Y.has(y)||t+u>q)continue;X.add(x);Y.add(y);P.push([x,y]);t+=u;}if(P.length<2)continue;let seq=make(q,P);if(!actual(q,P,seq))throw Error('random failure');tested++;large+=P.length>6;mixed+=new Set(P.map(([x,y])=>mod(x+y,q))).size>1;}
+console.log(JSON.stringify({n,zero,max,cross,labels,tested,mixed,large}));

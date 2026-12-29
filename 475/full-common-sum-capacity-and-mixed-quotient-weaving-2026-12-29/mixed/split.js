@@ -1,0 +1,11 @@
+// node split.js
+let seed=12345678;function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n}
+const mod=(a,q)=>(a%q+q)%q;
+function plan(q,A,d,self){let a=A.slice().sort((x,y)=>x.x-y.x),p=[],T=0;for(let o of a){p.push(o.x+T);T+=o.u}let n=a.length;let lo=0,hi=n,forbid=new Int32Array(n+2),previous=new Map;
+for(let j=0;j<n;j++){let i=previous.get(p[j]-q);if(i!==undefined){lo=Math.max(lo,i+1);hi=Math.min(hi,j)}previous.set(p[j],j)}
+if(self){let seen=new Map;for(let j=0;j<n;j++){let r=mod(p[j],q),want=mod(T-d-r,q);for(let i of seen.get(want)??[]){forbid[i+1]++;forbid[j+1]--}if(!seen.has(r))seen.set(r,[]);seen.get(r).push(j)}}
+let good=[],f=0;for(let k=0;k<=n;k++){f+=forbid[k];if(k>=lo&&k<=hi&&!f)good.push(k)}return {a,p,T,good}}
+function direct(q,a,d,self,k){let e=self?2:3,c=1;let cur=[0,0],seen=new Set(["0,0"]);let order=a.slice(0,k).map(o=>[o.x,o.y,1,e-1]).concat(a.slice(k).reverse().map(o=>[o.y,o.x,e-1,1]));
+for(let [x,y,j,l] of order){for(let [v,h] of [[x,j],[y,l]]){let before=cur[1];cur=[mod(cur[0]+v+(self&&before+h>=e?d:0),q),mod(before+h,e)];let key=cur.join(",");if(seen.has(key))return false;seen.add(key)}}return true}
+let counts={eligible:0,nonsym:0,self:0,successNon:0,successSelf:0,tests:0,largeNon:0,largeSelf:0,threeTotals:0,labels:0,firstSelfFailure:null};for(let trial=0;trial<100000;trial++){let q=7+rnd(250),n=2+rnd(Math.min(40,q-2)),self=trial%2===0,d=self?rnd(q):0,A=[],T=0,X=new Set,Y=new Set;for(let i=0;i<n;i++){let x=rnd(q),u=1+rnd(Math.max(1,Math.floor((q-1)/n)*2)),y=mod(u-d-x,q);if(X.has(x)||Y.has(y)||(self&&(x===y||X.has(y)||Y.has(x))))continue;X.add(x);Y.add(y);A.push({x,y,u});T+=u;}if(A.length<2||T>=q)continue;counts.eligible++;counts.labels+=2*A.length;counts[self?"self":"nonsym"]++;let c=plan(q,A,d,self),good=[];for(let k=0;k<=A.length;k++){counts.tests++;if(direct(q,c.a,d,self,k))good.push(k)}if(JSON.stringify(good)!==JSON.stringify(c.good))throw Error(JSON.stringify({q,A,d,self,c,good}));if(!self&&!good.length)throw Error("nonsym theorem");if(good.length){counts[self?"successSelf":"successNon"]++;if(A.length>6)counts[self?"largeSelf":"largeNon"]++;if(new Set(A.map(o=>o.u)).size>=3)counts.threeTotals++}else if(!counts.firstSelfFailure)counts.firstSelfFailure={q,d,A};}
+console.log(JSON.stringify(counts,null,2));

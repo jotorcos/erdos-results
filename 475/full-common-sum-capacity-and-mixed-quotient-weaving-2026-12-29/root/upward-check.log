@@ -1,0 +1,1 @@
+{"cases":42000,"eligible":12823,"accept":6810,"strict":1073,"multi":6561,"labels":60255,"mutations":6810,"oldOnly":1694,"example":{"q":251,"blocks":[[-12,20],[-7,-22,38],[-5,-35,45]],"bridge":[],"ordering":[-5,-35,45,20,-12,38,-22,-7],"prefixes":[246,211,5,25,13,51,29,22]}}

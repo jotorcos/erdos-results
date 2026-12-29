@@ -1,0 +1,9 @@
+// Independent fixed-first theorem and terminal-loop sufficient condition.
+function verify(q,A){let h=(q-1)/2,r=A.length,f=h+1,B=new Set([0,...Array.from({length:r+1},(_,i)=>f+i)]),E=[],loops=[],P=[];for(let i=0;i<r;i++){let p=(f+i+A[i])%q,n=h+2+i-A[i];P.push(p);if(B.has(p))loops.push(n);E.push(B.has(p)?[n]:[p,n]);}
+ let parent=Array.from({length:q},(_,i)=>i),F=i=>parent[i]===i?i:parent[i]=F(parent[i]);for(let e of E)if(e.length===2){let a=F(e[0]),b=F(e[1]);if(a===b)throw Error('ordinary cycle');parent[a]=b;}let counts=new Map(),ok=true;for(let x of loops){let a=F(x);counts.set(a,(counts.get(a)||0)+1);if(counts.get(a)>1)ok=false;}
+ let v=new Set(),chosen=[];function dfs(i){if(i===r)return true;for(let x of E[i])if(!v.has(x)){v.add(x);chosen.push(x);if(dfs(i+1))return true;chosen.pop();v.delete(x);}return false;}let actual=dfs(0);if(actual!==ok)throw Error('forest mismatch');if(actual){let ord=[f];for(let i=0;i<r;i++){let start=f+i,x=((chosen[i]-start)%q+q)%q;ord.push(x,(1-x+q)%q);}let t=0,Z=new Set([0]);for(let x of ord){t=(t+x)%q;if(Z.has(t))throw Error('bad order');Z.add(t);}}
+ let auto=loops.every(x=>x>=r)&&new Set(loops).size===loops.length,strict=auto&&loops.length>=2;if(auto&&!ok)throw Error('terminal loop');return {ok,auto,strict};
+}
+let cases=0,accepted=0,auto=0,strict=0,example=null;
+for(let q=5;q<=35;q+=2){let h=(q-1)/2;for(let m=0;m<2**(h-1);m++){let A=[];for(let i=2;i<=h;i++)if(m>>(i-2)&1)A.push(i);let a=verify(q,A);cases++;accepted+=a.ok;auto+=a.auto;strict+=a.strict;if(a.strict&&!example)example={q,A};}}
+console.log(JSON.stringify({cases,accepted,auto,strict,example}));

@@ -1,0 +1,153 @@
+{
+  "audit": {
+    "tests": 4094,
+    "accepted": 2459,
+    "automatic": 607,
+    "strict": 30,
+    "ex": {
+      "q": 15,
+      "a": [
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "large": {
+    "n": 30000,
+    "accepted": 30000,
+    "fail": 0,
+    "automatic": 12268
+  },
+  "census": [
+    {
+      "q": 5,
+      "counts": [
+        2,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 7,
+      "counts": [
+        4,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 9,
+      "counts": [
+        8,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 11,
+      "counts": [
+        16,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 13,
+      "counts": [
+        32,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 15,
+      "counts": [
+        64,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 17,
+      "counts": [
+        128,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 19,
+      "counts": [
+        256,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 21,
+      "counts": [
+        512,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 23,
+      "counts": [
+        1024,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 25,
+      "counts": [
+        2048,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 27,
+      "counts": [
+        4096,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 29,
+      "counts": [
+        8191,
+        1
+      ],
+      "bad": []
+    },
+    {
+      "q": 31,
+      "counts": [
+        16384,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 33,
+      "counts": [
+        32768,
+        0
+      ],
+      "bad": []
+    },
+    {
+      "q": 35,
+      "counts": [
+        65527,
+        9
+      ],
+      "bad": []
+    }
+  ],
+  "note": "Primary schedule subset count and direct checker via first census; additional adjacent swap repair via second. Source assembled from same functions."
+}
