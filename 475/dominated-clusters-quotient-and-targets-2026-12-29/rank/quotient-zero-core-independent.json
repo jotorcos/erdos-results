@@ -1,0 +1,62 @@
+{
+  "st": {
+    "tested": 4500,
+    "eligible": 1190,
+    "strong": 1190,
+    "weak": 1190,
+    "coreZero": 123,
+    "projectionZero": 277,
+    "mutation": 0,
+    "groups": 9,
+    "oldEssential": 3141,
+    "newEssential": 2300,
+    "strict": 841
+  },
+  "examples": [
+    {
+      "p": 3,
+      "q": 3,
+      "A": [
+        8,
+        5,
+        6
+      ],
+      "lines": 4,
+      "failed": [
+        0,
+        5,
+        7
+      ]
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "A": [
+        4,
+        1,
+        2
+      ],
+      "lines": 4,
+      "failed": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "A": [
+        2,
+        7,
+        8
+      ],
+      "lines": 4,
+      "failed": [
+        0,
+        5,
+        7
+      ]
+    }
+  ]
+}

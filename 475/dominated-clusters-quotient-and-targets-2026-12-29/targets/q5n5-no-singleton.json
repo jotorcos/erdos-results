@@ -1,0 +1,66 @@
+{
+  "generic": {
+    "c": 0,
+    "p": 0,
+    "paths": 120,
+    "eq": 100,
+    "nodes": 9997,
+    "prune": 0,
+    "cache": 84,
+    "open": 0,
+    "cap": 0,
+    "factors": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "max": 120
+  },
+  "mod": [
+    {
+      "c": 0,
+      "p": 17,
+      "paths": 120,
+      "eq": 100,
+      "nodes": 9613,
+      "prune": 0,
+      "cache": 84,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 0,
+      "p": 19,
+      "paths": 120,
+      "eq": 100,
+      "nodes": 9613,
+      "prune": 0,
+      "cache": 84,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    },
+    {
+      "c": 0,
+      "p": 23,
+      "paths": 120,
+      "eq": 100,
+      "nodes": 9901,
+      "prune": 0,
+      "cache": 84,
+      "open": 0,
+      "cap": 0,
+      "factors": [],
+      "max": 0
+    }
+  ]
+}

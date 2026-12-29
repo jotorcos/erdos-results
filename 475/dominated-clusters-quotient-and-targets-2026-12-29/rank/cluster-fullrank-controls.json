@@ -1,0 +1,1 @@
+{"sets":11700,"full":4460,"contractions":20,"rankDrop":20,"subsetChecks":25708,"example":{"A":[18,9,6,15,16,7,10,2],"p":19,"a":18,"b":6,"B":[9,15,16,7,10,2,5],"rankBefore":8,"rankAfter":6,"oldAtoms":[54,56,66,108,117,157,175,224],"newAtoms":[14,17,56,92,102,107]}}

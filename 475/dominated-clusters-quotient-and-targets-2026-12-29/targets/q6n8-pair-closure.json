@@ -1,0 +1,168 @@
+{
+  "small": [
+    {
+      "p": 2,
+      "nodes": 1,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 3,
+      "nodes": 1,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 5,
+      "nodes": 3,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 7,
+      "nodes": 8,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 11,
+      "nodes": 42,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 13,
+      "nodes": 87,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 17,
+      "nodes": 353,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 19,
+      "nodes": 670,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 23,
+      "nodes": 2176,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 29,
+      "nodes": 10981,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "nodes": 14322,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0,
+      "examples": []
+    }
+  ],
+  "large": [
+    {
+      "p": 31,
+      "nodes": 18056,
+      "sets": 0,
+      "viable": 0,
+      "fail": 0,
+      "candidates": 0,
+      "cut": 0
+    },
+    {
+      "p": 37,
+      "nodes": 71847,
+      "sets": 56,
+      "viable": 728,
+      "fail": 0,
+      "candidates": 5696,
+      "cut": 0
+    },
+    {
+      "p": 41,
+      "nodes": 168476,
+      "sets": 760,
+      "viable": 8112,
+      "fail": 0,
+      "candidates": 46504,
+      "cut": 0
+    },
+    {
+      "p": 43,
+      "nodes": 253678,
+      "sets": 2184,
+      "viable": 18480,
+      "fail": 0,
+      "candidates": 76624,
+      "cut": 0
+    },
+    {
+      "p": 47,
+      "nodes": 556576,
+      "sets": 12888,
+      "viable": 64680,
+      "fail": 0,
+      "candidates": 158952,
+      "cut": 0
+    },
+    {
+      "p": 53,
+      "nodes": 1672675,
+      "sets": 110912,
+      "viable": 214072,
+      "fail": 0,
+      "candidates": 216728,
+      "cut": 0
+    },
+    {
+      "nodes": 2741308,
+      "sets": 126800,
+      "viable": 306072,
+      "fail": 0,
+      "candidates": 504504,
+      "cut": 0,
+      "examples": []
+    }
+  ]
+}
