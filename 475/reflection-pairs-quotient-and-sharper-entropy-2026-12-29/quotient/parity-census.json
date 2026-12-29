@@ -1,0 +1,38 @@
+{
+  "7": {
+    "sets": 22,
+    "nonZSF": 22,
+    "parityCandidate": 0,
+    "compressedProper": 0,
+    "nonZSFCompressed": 0,
+    "maxCard": 0,
+    "fullMark": 0
+  },
+  "11": {
+    "sets": 848,
+    "nonZSF": 818,
+    "parityCandidate": 140,
+    "compressedProper": 70,
+    "nonZSFCompressed": 60,
+    "maxCard": 6,
+    "fullMark": 30
+  },
+  "13": {
+    "sets": 3784,
+    "nonZSF": 3664,
+    "parityCandidate": 636,
+    "compressedProper": 420,
+    "nonZSFCompressed": 384,
+    "maxCard": 7,
+    "fullMark": 84
+  },
+  "17": {
+    "sets": 57954,
+    "nonZSF": 56978,
+    "parityCandidate": 7744,
+    "compressedProper": 6560,
+    "nonZSFCompressed": 6208,
+    "maxCard": 9,
+    "fullMark": 296
+  }
+}

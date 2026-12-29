@@ -1,0 +1,6 @@
+// Explicit pair ordering for odd cyclic modulus p and unit sum s.
+function order(p,s,A){let h=(p-1)/2,r=A.length;let slots=Array(r);for(let i=0;i<r;i++){let j=Math.floor(i/2),a=A[i],b=p+1-a;if(i%2===0)slots[j]=[b,a];else slots[r-1-j]=[a,b]}return slots.flat().map(x=>x*s%p)}
+function verify(p,s,A){let w=order(p,s,A),target=A.flatMap(a=>[a*s%p,(p+1-a)*s%p]).sort((a,b)=>a-b);let sorted=w.slice().sort((a,b)=>a-b);if(sorted.join()!=target.join() || new Set(w).size!==w.length || w.includes(0))throw Error("labels");let z=0,v=new Set([0]);for(let a of w){z=(z+a)%p;if(v.has(z))throw Error("collision "+JSON.stringify({p,s,A,w,z}));v.add(z)}return w}
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+function main(){let exact=[],total=0;for(let p=5;p<=33;p+=2){let h=(p-1)/2,N=0;for(let s=1;s<p;s++)if(gcd(p,s)===1)for(let mask=1;mask<(1<<(h-1));mask++){let A=[];for(let i=0;i<h-1;i++)if(mask>>i&1)A.push(i+2);verify(p,s,A);N++}exact.push([p,N]);total+=N}let seed=67201,rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed};let random=0,labels=0;for(let k=0;k<20000;k++){let p=35+2*(rng()%2500),s=1+rng()%(p-1);if(gcd(p,s)!==1)s=1;let A=[];for(let a=2;a<=(p-1)/2;a++)if((rng()>>>24)<64)A.push(a);if(!A.length)continue;verify(p,s,A);random++;labels+=A.length*2}return {exact,total,random,labels}}
+if(typeof process!=="undefined")console.log(JSON.stringify(main()));

@@ -1,0 +1,83 @@
+[
+  {
+    "p": 5,
+    "tested": 1,
+    "ok": 1,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 2,
+    "example": null
+  },
+  {
+    "p": 7,
+    "tested": 3,
+    "ok": 3,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 7,
+    "example": null
+  },
+  {
+    "p": 11,
+    "tested": 15,
+    "ok": 15,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 47,
+    "example": null
+  },
+  {
+    "p": 13,
+    "tested": 31,
+    "ok": 31,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 111,
+    "example": null
+  },
+  {
+    "p": 17,
+    "tested": 127,
+    "ok": 127,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 582,
+    "example": null
+  },
+  {
+    "p": 19,
+    "tested": 255,
+    "ok": 255,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 1322,
+    "example": null
+  },
+  {
+    "p": 23,
+    "tested": 1023,
+    "ok": 1023,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 6642,
+    "example": null
+  },
+  {
+    "p": 29,
+    "tested": 8191,
+    "ok": 8191,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 85109,
+    "example": null
+  },
+  {
+    "p": 31,
+    "tested": 16383,
+    "ok": 16383,
+    "fail": 0,
+    "cap": 0,
+    "nodes": 223068,
+    "example": null
+  }
+]

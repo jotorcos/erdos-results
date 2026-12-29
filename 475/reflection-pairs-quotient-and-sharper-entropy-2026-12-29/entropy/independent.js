@@ -1,0 +1,19 @@
+const rows=[{"k":4,"d":10,"T":1,"V":5,"D":60,"f":10,"m":16,"M":64,"n":3125,"grid":[[1829,895542],[1948,882794],[2052,872419],[2147,864004],[2233,857260],[2280,852057],[2351,848277],[2419,845690],[2484,844198],[2607,844207],[2665,845597],[2722,847856],[2778,850955],[2832,854870],[2886,859585],[2939,865088],[2991,871373],[3043,878438],[3094,886286],[3145,894922],[3195,904357],[3245,914604],[3295,925681],[3345,937610],[3394,950415],[3443,964127],[3492,978779],[3540,994410]]},{"k":4,"d":8,"T":1,"V":2,"D":55,"f":6,"m":16,"M":64,"n":850,"grid":[[1924,893829],[1978,880627],[2079,870085],[2170,861531],[2254,854671],[2332,849289],[2405,845223],[2475,842347],[2541,840564],[2666,839978],[2726,841063],[2785,843011],[2842,845792],[2898,849380],[2953,853760],[3007,858918],[3061,864848],[3114,871546],[3167,879014],[3219,887256],[3271,896283],[3323,906106],[3374,916741],[3426,928208],[3477,940531],[3528,953738],[3579,967860],[3630,982935]]},{"k":5,"d":10,"T":1,"V":2,"D":230,"f":2,"m":16,"M":64,"n":1525,"grid":[[1928,892835],[2049,879413],[2154,868406],[2247,859400],[2332,852098],[2411,846287],[2485,841802],[2555,838516],[2621,836329],[2686,835161],[2785,835659],[2785,837456],[2785,840350],[2792,844308],[2835,849178],[2877,854876],[2918,861396],[2960,868735],[3000,876897],[3041,885887],[3081,895716],[3121,906399],[3162,917953],[3202,930401],[3242,943768],[3283,958083],[3324,973380],[3365,989698]]},{"k":6,"d":12,"T":1,"V":5,"D":950,"f":10,"m":16,"M":64,"n":3675,"grid":[[1989,887962],[2083,874292],[2164,863208],[2235,854262],[2299,847137],[2357,841602],[2412,837484],[2463,834647],[2511,832987],[2602,832881],[2644,834317],[2686,836686],[2726,839957],[2765,844105],[2803,849113],[2841,854968],[2879,861665],[2915,869202],[2952,877582],[2988,886812],[3025,896904],[3061,907872],[3097,919735],[3100,932592],[3100,946561],[3113,961673],[3145,977854],[3177,995122]]}];const Q=10n**22n,B=BigInt;
+function ceil(a,b){return(a+b-1n)/b}
+function logCore(a,b){let u=a-b,v=a;let lower=0n,upper=0n;for(let i=1n;i<=100n;i++){let p=Q*u**i,q=i*v**i;lower+=p/q;upper+=ceil(p,q)}return[lower,upper+ceil(2n*Q*u**101n,101n*v**101n)]}
+let log2=logCore(2n,1n);
+function log(a,b){let shift=0;while(a>=2n*b){b*=2n;shift++}while(a<b){a*=2n;shift--}let [l,h]=logCore(a,b),k=B(shift);return k<0?[l+k*log2[1],h+k*log2[0]]:[l+k*log2[0],h+k*log2[1]]}
+// divide signed positive coeff by integer, upper bound output
+function upper(a,b){return a>=0n?ceil(a,b):a/b}
+
+let output=[];
+for(let {k,d,T,V,D,f,m,M,n,grid} of rows){let N=B(n),s=1n;while((s+1n)**2n<=N)s++;let M0=B(M),K=B(k),q=10000n,scale=1000000n,v=B(V),h=B(m-1),mm=B(m),ex=[[2,f,1000],[8,f,4],[12,8*f,1],[16,400*f,1]];let done=0,tail=0n,worst=-Q;
+let beta=ceil(Q*B(d*T)*mm,v*h**3n)+ceil(Q*B(D)*mm,h**K),init=ceil(Q*2n*B(d*T)*mm**3n,v*h**3n*N);
+let factorial=1n;for(let i=1n;i<K;i++)factorial*=i;init+=ceil(Q*B(D)*factorial*mm**K,h**K*N**(K-2n));
+for(let [len,c,e] of ex){let l=B(len),f1=1n;for(let i=2n;i<=l;i++)f1*=i;beta+=ceil(Q*l*B(c)*mm,B(e)*h**l);init+=ceil(Q*B(c)*f1*mm**l,B(e)*h**l*N**(l-2n))}
+for(let [j,[zz,RR]] of grid.entries()){let x=B(zz),R=B(RR),i=M/m+j;for(let a0 of [i,i+1])for(let t of [0,T]){let a=B(a0),t0=B(t);let S=upper(t0*log(q**3n+B(d)*x**3n,q**3n)[1],3n*v)+upper((v-t0)*log(q**K+B(D)*x**K,q**K)[1],K*v)+upper(a*(log(a,M0)[1]-log(x,q)[0]),M0)+upper((M0-a)*log(M0-a,M0)[1],M0)-log(R,scale)[0];for(let[len,c,e]of ex)S+=upper(B(c)*log(q**B(len)+x**B(len),q**B(len))[1],B(e));if(S>=0n)throw Error('entropy');if(S>worst)worst=S;done++}
+if(R*(N+1n)**3n>=scale*N**3n)throw Error('monotonic');
+// round geometric probability first, separate prefactor
+let pow=ceil(Q*R**N,scale**N);tail+=ceil(pow*(N+M0)*4n*N*N,M0*s)}
+if(beta>=Q)throw Error('beta');let short=ceil(Q*init,Q-beta);if(short+tail>=Q)throw Error('total');output.push({k,d,n,done,beta:String(beta),short:String(short),tail:String(tail),gap:String(worst),scale:String(Q)})}
+console.log(JSON.stringify(output));
