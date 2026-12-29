@@ -1,0 +1,15 @@
+{
+  "tested": 7565,
+  "accept1": 7350,
+  "accept2": 7529,
+  "accept3": 7534,
+  "strict2": 179,
+  "strict3": 5,
+  "beyondArc": 1236,
+  "cyclic": 1056,
+  "withF": 7422,
+  "smallBrute": 2000,
+  "states": 186289,
+  "maxFront": 19,
+  "example": null
+}

@@ -1,0 +1,15 @@
+
+let seed=20261230;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}function sample(n,k){let s=new Set();while(s.size<k)s.add(rnd(n));return [...s]}
+function solve(slots,classes,q){const A=classes.flatMap((C,j)=>C.items.map(b=>({...b,class:j}))).sort((a,b)=>a.allowed.length-b.allowed.length);let seen=0;let sets=classes.map(()=>new Set());function dfs(i,m){seen++;if(i===A.length)return true;let x=A[i],s=sets[x.class];for(let j of x.allowed){if(m>>j&1)continue;let ys=x.b.map(b=>(b+slots[j])%q);if(ys.some(y=>s.has(y)))continue;for(let y of ys)s.add(y);if(dfs(i+1,m|1<<j))return true;for(let y of ys)s.delete(y)}return false}return [dfs(0,0),seen]}
+function test(){let total=0,labels=0,multi=0,full=0,half=0,restricted=0,nodes=0,negative=0,examples=[];for(let v=0;v<26000;v++){let q=13+rnd(28),N=4+rnd(9),isHalf=v%2===0;if(isHalf&&N>Math.floor((q+1)/2))continue;let slots=sample(isHalf?Math.floor((q+1)/2):q,N);let classes=[],a=0;while(a<N){let k=1+rnd(Math.min(3,N-a)),d=1+rnd(3),D=(isHalf?1:2)*d*d;let E=Array(k).fill(0).map((_,i)=>N-a-k+(D%2===1?(D+1)*(k-1)/2:D/2*(k-1)+i));if(E.some(e=>e>=N)){k=1;D=0;E=[N-a-1];d=1+rnd(3)}let items=E.map(e=>{let f=rnd(N-e);let allowed=sample(N,e+1+f);let forbidden=sample(N,f);let valid=allowed.filter(j=>!forbidden.includes(j));return {b:sample(q,d),allowed:valid,e,f,domainSize:allowed.length}});if(items.some(x=>x.allowed.length<x.e+1))throw Error('domain bound');classes.push({k,D,items});a+=k}
+let [ok,c]=solve(slots,classes,q);nodes+=c;if(!ok)throw Error(JSON.stringify({q,slots,classes}));total++;labels+=N;if(isHalf)half++;else full++;if(classes.some(C=>C.k>1&&C.items.some(b=>b.b.length>1))){multi++;if(examples.length<2)examples.push({q,slots,classes})}if(classes.some(C=>C.items.some(b=>b.allowed.length<N)))restricted++;
+}
+// Known obstruction without slack: two equal singleton profiles, only same slot.
+if(!solve([0,1],[{items:[{b:[0],allowed:[0]},{b:[0],allowed:[0]}]}],5)[0])negative++;
+return {total,labels,multi,full,half,restricted,nodes,negative,examples}}
+function coeff(k,D){
+ const deg=D+1, target=Array.from({length:k},(_,i)=>D%2===1?deg*(k-1)/2:D/2*(k-1)+i);
+ let M=new Map([[Array(k).fill(0).join(','),1n]]);
+ function C(n,r){let z=1n;for(let i=1;i<=r;i++)z=z*BigInt(n+1-i)/BigInt(i);return z}
+ for(let i=0;i<k;i++)for(let j=i+1;j<k;j++){const next=new Map();for(let [s,v] of M){let a=s.split(',').map(Number);for(let l=0;l<=deg;l++){let b=a.slice();b[i]+=l;b[j]+=deg-l;if(b[i]>target[i]||b[j]>target[j])continue;let key=b.join(',');next.set(key,(next.get(key)||0n)+v*C(deg,l)*((deg-l)%2?-1n:1n))}}M=next}let v=M.get(target.join(','))||0n;return {k,D,target,coefficient:String(v)}}
+let results=test(),coeffs=[];for(let k=1;k<=5;k++)for(let D=0;D<=8;D++){let c=coeff(k,D);if(c.coefficient==='0')throw Error('zero');coeffs.push(c)}console.log(JSON.stringify({results,coeffs}));

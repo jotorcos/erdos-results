@@ -1,0 +1,7 @@
+function build(q,A,e){let h=(q-1)/2,o=[h+1];for(let i=e;i<A.length;i+=2)o.push(q+1-A[i],A[i]);for(let i=A.length-1;i>=0;i--)if(i%2!==e)o.push(A[i],q+1-A[i]);return o;}
+function ok(q,o){let s=0,S=new Set([0]);for(let a of o){s=(s+a)%q;if(S.has(s))return false;S.add(s);}return true;}
+let n=0,res=0,two=0,fail=null,remaining=[];for(let q=5;q<=37;q+=2){let h=(q-1)/2;for(let m=0;m<2**(h-1);m++){let A=[];for(let a=2;a<=h;a++)if(m>>(a-2)&1)A.push(a);let r=A.length,j=-1;for(let k=0;2*k+2<r;k++)if(A[2*k+2]===A[2*k+1]+1&&h===r-1-k+A[2*k+1])j=k;if(j<0)continue;let C=A.slice();[C[2*j+1],C[2*j+2]]=[C[2*j+2],C[2*j+1]];if(ok(q,build(q,C,0)))continue;
+function test(i,e){let B=A.slice(),a=B.splice(i,1)[0],o=build(q,B,e);return ok(q,o.concat(a,q+1-a))||ok(q,o.concat(q+1-a,a));}
+let found=false;for(let i=0;i<r&&!found;i++)for(let e=0;e<2;e++)if(test(i,e)){found=true;break;}if(found)continue;n++;
+let good=false;outer:for(let i=0;i<r;i++)for(let j=i+1;j<r;j++){let B=A.filter((a,k)=>k!==i&&k!==j),x=A[i],y=A[j];for(let e=0;e<2;e++){let base=build(q,B,e);for(let ord of [[x,y],[y,x]])for(let mask=0;mask<4;mask++){let O=base.slice();ord.forEach((a,k)=>O.push(...((mask>>k)&1?[q+1-a,a]:[a,q+1-a])));if(ok(q,O)){good=true;break outer;}}}}if(good)two++;else {remaining.push({q,A,j});if(!fail)fail={q,A,j};}
+}}console.log(JSON.stringify({n,two,fail,remaining}));

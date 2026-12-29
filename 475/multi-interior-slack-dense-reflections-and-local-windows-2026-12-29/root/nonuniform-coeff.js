@@ -1,0 +1,7 @@
+
+let seed=20261230;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}function bin(n,k){let c=1n;for(let i=1;i<=k;i++)c=c*BigInt(n+1-i)/BigInt(i);return c}
+function poly(k,E){let M=new Map([[Array(k).fill(0).join(','),1n]]);for(let [i,j,d] of E){if(!d)continue;let Q=new Map();for(let [s,v] of M){let a=s.split(',').map(Number);for(let l=0;l<=d;l++){let b=a.slice();b[i]+=l;b[j]+=d-l;let key=b.join(',');Q.set(key,(Q.get(key)||0n)+v*bin(d,l)*((d-l)%2?-1n:1n))}}M=new Map([...Q].filter(([,v])=>v))}return M}
+let cases=0,strict=0,terms=0,normsign=0,examples=[];
+for(let z=0;z<1600;z++){let k=2+rnd(3),E=[],P0=[],w=Array(k).fill(0),odd=Array(k).fill(0),D=0;for(let i=0;i<k;i++)for(let j=i+1;j<k;j++){let d=rnd(7),h=Math.floor(d/2);E.push([i,j,d+1]);P0.push([i,j,1+d%2]);w[i]+=h;w[j]+=h;odd[i]+=d%2;odd[j]+=d%2;D=Math.max(D,d)}
+let A=poly(k,P0),B=poly(k,E),S=0n;let best=Infinity;for(let [s,c] of A){let a=s.split(',').map(Number).map((x,i)=>x+w[i]);let b=B.get(a.join(','))||0n;S+=b*c;if(b){let mx=Math.max(...a);best=Math.min(best,mx)}}if(S===0n)throw Error('zero norm');let sign=w.reduce((x,y)=>x+y,0)/2%2?-1n:1n;if(S*sign<=0n)throw Error('wrong sign');let uniform=D%2?(D+1)*(k-1)/2:D/2*(k-1)+k-1;if(best<uniform){strict++;if(examples.length<3)examples.push({k,E,w,best,uniform})}cases++;terms+=A.size+B.size;normsign++}
+console.log(JSON.stringify({cases,strict,terms,normsign,examples}));

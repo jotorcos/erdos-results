@@ -1,0 +1,7 @@
+// Independent local polynomial coefficient verification for every graph on <=5 vertices.
+// Expand V^2 Q by integer convolution (not torus integration).
+function mul(P,i,j,k){let R=new Map,bi=8**i,bj=8**j;for(let [n,c] of P){R.set(n+bi,(R.get(n+bi)||0)+c);R.set(n+bj,(R.get(n+bj)||0)-c)}for(let [n,c] of R)if(!c)R.delete(n);return R}
+let graphs=0,monomials=0,fully=0;for(let k=1;k<=5;k++){let E=[];for(let i=0;i<k;i++)for(let j=i+1;j<k;j++)E.push([i,j]); // key radix 16 needed for <=12 exponent
+let V=new Map([[0n,1n]]);function step(P,i,j){let R=new Map,bi=16n**BigInt(i),bj=16n**BigInt(j);for(let [n,c] of P){R.set(n+bi,(R.get(n+bi)||0n)+c);R.set(n+bj,(R.get(n+bj)||0n)-c)}for(let [n,c] of R)if(!c)R.delete(n);return R}for(let [i,j] of E)V=step(step(V,i,j),i,j);let o=Array.from({length:k},(_,i)=>BigInt(k-1)*16n**BigInt(i)).reduce((a,b)=>a+b,0n);
+for(let m=0;m<2**E.length;m++){let Q=new Map([[0n,1n]]),P=V;for(let t=0;t<E.length;t++)if(m&(1<<t)){let [i,j]=E[t];Q=step(Q,i,j);P=step(P,i,j)}let s=0n,count=0;for(let [d,c] of Q){let C=P.get(o+d)||0n;s+=c*C;count+=C!==0n?1:0;monomials++}if(s===0n||!count)throw "zero norm";if(m===2**E.length-1){if(count!==Q.size)throw "stagger failure";fully++}graphs++}}
+console.log(JSON.stringify({graphs,monomials,fully}));

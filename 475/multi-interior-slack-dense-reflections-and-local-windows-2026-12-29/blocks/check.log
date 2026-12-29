@@ -1,0 +1,43 @@
+run 2026-12-29 UTC, generation167
+{
+  "random": {
+    "random": 50000,
+    "passes": 49995,
+    "guaranteed": 20905,
+    "rotationFail": 2,
+    "oneRunFail": 1249,
+    "oracle": 10000,
+    "labels": 804018,
+    "mutations": 1000
+  },
+  "exhaustive": {
+    "c": 333312,
+    "pass": 159495,
+    "fail": 173817
+  },
+  "strict": {
+    "a": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "F": [
+      2,
+      6,
+      7
+    ],
+    "w": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "u": [
+      1,
+      2,
+      4,
+      3
+    ]
+  }
+}
