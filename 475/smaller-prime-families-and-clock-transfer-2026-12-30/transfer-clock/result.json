@@ -1,0 +1,472 @@
+{
+  "tables": [
+    {
+      "p": 3,
+      "q": 5,
+      "sources": 1,
+      "embeddings": 6,
+      "baseTrials": 6,
+      "accepted": 6,
+      "splitcount": 0,
+      "uniqueBase": 2,
+      "uniqueSplit": 0,
+      "uniqueUnion": 2,
+      "by": {
+        "2": {
+          "total": 2,
+          "base": 2,
+          "union": 2,
+          "splitOnly": 0
+        },
+        "4": {
+          "total": 1,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        }
+      }
+    },
+    {
+      "p": 5,
+      "q": 7,
+      "sources": 3,
+      "embeddings": 15,
+      "baseTrials": 45,
+      "accepted": 37,
+      "splitcount": 48,
+      "uniqueBase": 6,
+      "uniqueSplit": 2,
+      "uniqueUnion": 8,
+      "by": {
+        "2": {
+          "total": 3,
+          "base": 3,
+          "union": 3,
+          "splitOnly": 0
+        },
+        "3": {
+          "total": 2,
+          "base": 0,
+          "union": 2,
+          "splitOnly": 2
+        },
+        "4": {
+          "total": 3,
+          "base": 3,
+          "union": 3,
+          "splitOnly": 0
+        },
+        "6": {
+          "total": 1,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        }
+      }
+    },
+    {
+      "p": 7,
+      "q": 11,
+      "sources": 9,
+      "embeddings": 210,
+      "baseTrials": 1890,
+      "accepted": 1442,
+      "splitcount": 9433,
+      "uniqueBase": 47,
+      "uniqueSplit": 61,
+      "uniqueUnion": 81,
+      "by": {
+        "2": {
+          "total": 5,
+          "base": 5,
+          "union": 5,
+          "splitOnly": 0
+        },
+        "3": {
+          "total": 10,
+          "base": 10,
+          "union": 10,
+          "splitOnly": 0
+        },
+        "4": {
+          "total": 20,
+          "base": 18,
+          "union": 20,
+          "splitOnly": 2
+        },
+        "5": {
+          "total": 22,
+          "base": 0,
+          "union": 22,
+          "splitOnly": 22
+        },
+        "6": {
+          "total": 20,
+          "base": 14,
+          "union": 14,
+          "splitOnly": 0
+        },
+        "7": {
+          "total": 10,
+          "base": 0,
+          "union": 10,
+          "splitOnly": 10
+        },
+        "8": {
+          "total": 5,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        },
+        "10": {
+          "total": 1,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        }
+      }
+    },
+    {
+      "p": 11,
+      "q": 13,
+      "sources": 93,
+      "embeddings": 66,
+      "baseTrials": 6138,
+      "accepted": 3655,
+      "splitcount": 15043,
+      "uniqueBase": 241,
+      "uniqueSplit": 299,
+      "uniqueUnion": 309,
+      "by": {
+        "2": {
+          "total": 6,
+          "base": 6,
+          "union": 6,
+          "splitOnly": 0
+        },
+        "3": {
+          "total": 16,
+          "base": 16,
+          "union": 16,
+          "splitOnly": 0
+        },
+        "4": {
+          "total": 39,
+          "base": 39,
+          "union": 39,
+          "splitOnly": 0
+        },
+        "5": {
+          "total": 60,
+          "base": 57,
+          "union": 60,
+          "splitOnly": 3
+        },
+        "6": {
+          "total": 72,
+          "base": 62,
+          "union": 72,
+          "splitOnly": 10
+        },
+        "7": {
+          "total": 60,
+          "base": 39,
+          "union": 60,
+          "splitOnly": 21
+        },
+        "8": {
+          "total": 39,
+          "base": 21,
+          "union": 39,
+          "splitOnly": 18
+        },
+        "9": {
+          "total": 16,
+          "base": 0,
+          "union": 16,
+          "splitOnly": 16
+        },
+        "10": {
+          "total": 6,
+          "base": 1,
+          "union": 1,
+          "splitOnly": 0
+        },
+        "12": {
+          "total": 1,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        }
+      }
+    },
+    {
+      "p": 13,
+      "q": 17,
+      "sources": 315,
+      "embeddings": 1820,
+      "baseTrials": 573300,
+      "accepted": 307907,
+      "splitcount": 3442560,
+      "uniqueBase": 2551,
+      "uniqueSplit": 3715,
+      "uniqueUnion": 3744,
+      "by": {
+        "2": {
+          "total": 8,
+          "base": 8,
+          "union": 8,
+          "splitOnly": 0
+        },
+        "3": {
+          "total": 32,
+          "base": 32,
+          "union": 32,
+          "splitOnly": 0
+        },
+        "4": {
+          "total": 108,
+          "base": 108,
+          "union": 108,
+          "splitOnly": 0
+        },
+        "5": {
+          "total": 256,
+          "base": 249,
+          "union": 256,
+          "splitOnly": 7
+        },
+        "6": {
+          "total": 472,
+          "base": 447,
+          "union": 472,
+          "splitOnly": 25
+        },
+        "7": {
+          "total": 672,
+          "base": 612,
+          "union": 672,
+          "splitOnly": 60
+        },
+        "8": {
+          "total": 758,
+          "base": 566,
+          "union": 758,
+          "splitOnly": 192
+        },
+        "9": {
+          "total": 672,
+          "base": 344,
+          "union": 672,
+          "splitOnly": 328
+        },
+        "10": {
+          "total": 472,
+          "base": 168,
+          "union": 467,
+          "splitOnly": 299
+        },
+        "11": {
+          "total": 256,
+          "base": 0,
+          "union": 252,
+          "splitOnly": 252
+        },
+        "12": {
+          "total": 108,
+          "base": 17,
+          "union": 17,
+          "splitOnly": 0
+        },
+        "13": {
+          "total": 32,
+          "base": 0,
+          "union": 30,
+          "splitOnly": 30
+        },
+        "14": {
+          "total": 8,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        },
+        "16": {
+          "total": 1,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        }
+      }
+    },
+    {
+      "p": 17,
+      "q": 19,
+      "sources": 3855,
+      "embeddings": 153,
+      "baseTrials": 589815,
+      "accepted": 252069,
+      "splitcount": 1564648,
+      "uniqueBase": 10064,
+      "uniqueSplit": 13701,
+      "uniqueUnion": 13716,
+      "by": {
+        "2": {
+          "total": 9,
+          "base": 9,
+          "union": 9,
+          "splitOnly": 0
+        },
+        "3": {
+          "total": 42,
+          "base": 42,
+          "union": 42,
+          "splitOnly": 0
+        },
+        "4": {
+          "total": 162,
+          "base": 162,
+          "union": 162,
+          "splitOnly": 0
+        },
+        "5": {
+          "total": 450,
+          "base": 447,
+          "union": 450,
+          "splitOnly": 3
+        },
+        "6": {
+          "total": 978,
+          "base": 959,
+          "union": 978,
+          "splitOnly": 19
+        },
+        "7": {
+          "total": 1674,
+          "base": 1596,
+          "union": 1674,
+          "splitOnly": 78
+        },
+        "8": {
+          "total": 2304,
+          "base": 2053,
+          "union": 2304,
+          "splitOnly": 251
+        },
+        "9": {
+          "total": 2558,
+          "base": 2012,
+          "union": 2558,
+          "splitOnly": 546
+        },
+        "10": {
+          "total": 2304,
+          "base": 1489,
+          "union": 2304,
+          "splitOnly": 815
+        },
+        "11": {
+          "total": 1674,
+          "base": 883,
+          "union": 1674,
+          "splitOnly": 791
+        },
+        "12": {
+          "total": 978,
+          "base": 334,
+          "union": 975,
+          "splitOnly": 641
+        },
+        "13": {
+          "total": 450,
+          "base": 60,
+          "union": 439,
+          "splitOnly": 379
+        },
+        "14": {
+          "total": 162,
+          "base": 18,
+          "union": 120,
+          "splitOnly": 102
+        },
+        "15": {
+          "total": 42,
+          "base": 0,
+          "union": 27,
+          "splitOnly": 27
+        },
+        "16": {
+          "total": 9,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        },
+        "18": {
+          "total": 1,
+          "base": 0,
+          "union": 0,
+          "splitOnly": 0
+        }
+      }
+    }
+  ],
+  "fixture": {
+    "split": {
+      "p": 7,
+      "q": 11,
+      "A": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "O": [
+        1,
+        2,
+        6,
+        5
+      ],
+      "V": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "f": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "D": [
+        1,
+        3,
+        9,
+        10
+      ],
+      "U": [
+        0,
+        2,
+        5,
+        4
+      ],
+      "W": [
+        2,
+        3,
+        10,
+        7
+      ],
+      "w": 9,
+      "i": 2,
+      "T": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "T": {
+    "7": {
+      "total": 8,
+      "base": 6,
+      "cap": 0,
+      "baseNegative": 2,
+      "shortDirect": 2,
+      "shortSwap": 0,
+      "unsolved": 0,
+      "shortCap": 0,
+      "allModelNo": 0,
+      "repairChecks": 0,
+      "directH": {
+        "3": 2
+      }
+    },
+    "11": {
+      "total": 77,
+      "base": 55,
+      "cap": 0,
+      "baseNegative": 22,
+      "shortDirect": 22,
+      "shortSwap": 0,
+      "unsolved": 0,
+      "shortCap": 0,
+      "allModelNo": 0,
+      "repairChecks": 0,
+      "directH": {
+        "2": 20,
+        "3": 2
+      }
+    },
+    "13": {
+      "total": 314,
+      "base": 256,
+      "cap": 0,
+      "baseNegative": 58,
+      "shortDirect": 14,
+      "shortSwap": 44,
+      "unsolved": 0,
+      "shortCap": 0,
+      "allModelNo": 0,
+      "repairChecks": 48,
+      "directH": {
+        "2": 6,
+        "3": 8
+      },
+      "swapH": {
+        "2": 34,
+        "3": 10
+      }
+    },
+    "17": {
+      "total": 3814,
+      "base": 2306,
+      "cap": 0,
+      "baseNegative": 1508,
+      "shortDirect": 616,
+      "shortSwap": 892,
+      "unsolved": 0,
+      "shortCap": 0,
+      "allModelNo": 0,
+      "repairChecks": 1152,
+      "swapH": {
+        "1": 8,
+        "2": 737,
+        "3": 147
+      },
+      "directH": {
+        "2": 131,
+        "3": 485
+      }
+    },
+    "19": {
+      "total": 782,
+      "base": 602,
+      "cap": 0,
+      "baseNegative": 180,
+      "shortDirect": 82,
+      "shortSwap": 98,
+      "unsolved": 0,
+      "shortCap": 0,
+      "allModelNo": 0,
+      "repairChecks": 137,
+      "swapH": {
+        "2": 68,
+        "3": 30
+      },
+      "directH": {
+        "2": 2,
+        "3": 80
+      }
+    },
+    "23": {
+      "total": 853,
+      "base": 674,
+      "cap": 0,
+      "baseNegative": 179,
+      "shortDirect": 97,
+      "shortSwap": 82,
+      "unsolved": 0,
+      "shortCap": 0,
+      "allModelNo": 0,
+      "repairChecks": 90,
+      "directH": {
+        "2": 4,
+        "3": 93
+      },
+      "swapH": {
+        "2": 22,
+        "3": 60
+      }
+    },
+    "29": {
+      "total": 913,
+      "base": 723,
+      "cap": 0,
+      "baseNegative": 190,
+      "shortDirect": 90,
+      "shortSwap": 100,
+      "unsolved": 0,
+      "shortCap": 0,
+      "allModelNo": 0,
+      "repairChecks": 104,
+      "directH": {
+        "3": 90
+      },
+      "swapH": {
+        "2": 8,
+        "3": 92
+      }
+    }
+  },
+  "strict": {
+    "direct": {
+      "A": [
+        1,
+        2,
+        4
+      ],
+      "q": 7,
+      "r": 5,
+      "h": 3,
+      "map": [
+        1,
+        2,
+        3
+      ],
+      "word": [
+        1,
+        2,
+        4
+      ],
+      "short": []
+    },
+    "swap": {
+      "A": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      "q": 13,
+      "r": 11,
+      "h": 3,
+      "map": [
+        1,
+        6,
+        7,
+        2,
+        9,
+        3,
+        4
+      ],
+      "word": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        8,
+        10
+      ],
+      "repair": {
+        "b": [
+          1,
+          2,
+          3,
+          6,
+          9,
+          10,
+          8
+        ],
+        "ids": [
+          6
+        ]
+      },
+      "short": [
+        22,
+        37,
+        67,
+        68
+      ]
+    }
+  },
+  "controls": 1531,
+  "seed": 3252863534
+}

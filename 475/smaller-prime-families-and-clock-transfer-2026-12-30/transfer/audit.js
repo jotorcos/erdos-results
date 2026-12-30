@@ -1,0 +1,13 @@
+const INPUT=process.argv.slice(2).flatMap(p=>JSON.parse(require("fs").readFileSync(p,"utf8")));
+// Independent direct verifier for JSON witness records, node audit.js witnesses.json
+const W=INPUT;let models=0,expanded=0,placements=0,nested=0;function sum(a){return a.reduce((x,y)=>x+y,0)}function subsets(a){let L=[[]];for(let x of a)L=L.concat(L.map(y=>[...y,x]));return L}
+function check(w,a,q){if(JSON.stringify(w.slice().sort((a,b)=>a-b))!==JSON.stringify(a.slice().sort((a,b)=>a-b)))throw Error('not permutation');let P=w.map((_,i)=>sum(w.slice(0,i))%q);if(sum(w)%q||new Set(P).size!==w.length)throw Error('not cycle')}
+function model(a,q,m){let p=m.p,y=m.y;let nonzero=y.filter(Boolean);if(new Set(nonzero).size!==nonzero.length||y.length!==a.length||!(p<q))throw Error('model shape');for(let s of subsets(a)){if(!s.length||sum(s)%q)continue;let sy=s.map(x=>y[a.indexOf(x)]);if(sum(sy)%p||sy.every(x=>!x))throw Error('relation')};check(m.word,a,q);check(m.word.map(x=>y[a.indexOf(x)]).filter(Boolean),nonzero,p);models++}
+function cont(a,q,c){let [x,y]=c.pair,remain=a.filter(v=>v!==x&&v!==y);if(c.c!==(x+y)%q||remain.includes(c.c)||!c.c)throw Error('contract condition');let b=[c.c,...remain];model(b,q,c.model);check(c.w,a,q);if(c.sf.safe){let S=subsets(remain),U=S.filter(s=>(sum(s)+x)%q===0),V=S.filter(s=>(sum(s)+y)%q===0);for(let u of U)for(let v of V){if(u.every(t=>v.includes(t))||v.every(t=>u.includes(t)))throw Error('nested')}nested++}if(c.sf.old){let zz=subsets(a).filter(s=>! (sum(s)%q));for(let e of c.pair){if(!a.some(t=>t!==e&&zz.every(s=>s.includes(t)===s.includes(e))))throw Error('old')}}
+expanded++}
+for(let {q,a,d,c,strict} of W){if(d){model(a,q,d);let nz=d.word.filter(v=>d.y[a.indexOf(v)]),z=d.word.filter(v=>!d.y[a.indexOf(v)]);for(let i=0;i<nz.length;i++){let w=nz.slice();w.splice(i,0,...z.slice().reverse());check(w,a,q);placements++}}if(c)cont(a,q,c);if(strict)cont(a,q,strict)}
+console.log(JSON.stringify({witnessRecords:W.length,models,expanded,placements,nested}));
+let A=[1,2,3,4,5,6],zz=subsets(A).filter(s=>s.length&&sum(s)%7===0),num=0,eligible=0;
+for(let p of [3,5]){for(let k=0;k<p**6;k++){let x=k,y=[];for(let i=0;i<6;i++){y.push(x%p);x=Math.floor(x/p)}let V=y.filter(Boolean);num++;if(V.length<2||new Set(V).size!==V.length)continue;if(zz.some(s=>{let v=s.map(a=>y[a-1]);return sum(v)%p||v.every(x=>x===0)}))continue;eligible++}}
+if(eligible)throw Error('negative example failed');
+console.log(JSON.stringify({F7NegativeAssignments:num,eligible,contraction:'All pair sums either zero or another original label'}));

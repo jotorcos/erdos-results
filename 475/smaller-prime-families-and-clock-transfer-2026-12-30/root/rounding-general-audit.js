@@ -1,0 +1,11 @@
+// Independent inverse rounding test; node audit-rounding.js
+const P=[3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97];
+function proper(w,p){let all=new Set([0]);let s=0;for(let i=0;i<w.length-1;i++){s=(s+w[i])%p;if(all.has(s))return false;all.add(s)}return (s+w[w.length-1])%p===0}
+function atom(b,p){for(let m=1;m<(1<<b.length)-1;m++){let s=0;for(let i=0;i<b.length;i++)if(m&(1<<i))s+=b[i];if(s%p===0)return false}return true}
+function weak(a,q){let seen=new Set(),s=0;for(let x of a){s=(s+x)%q;if(seen.has(s))return false;seen.add(s)}return true}
+function roundGeneral(a,q,p){let b=a.map(v=>Math.floor((2*p*v+q)/(2*q)));if(b.some(x=>x<=0||x>=p)||new Set(b).size!==b.length)return null;let e=a.map((x,i)=>p*x-q*b[i]),T=e.reduce((s,x)=>s+x,0),L=Math.min(0,T,...e),U=Math.max(0,T,...e);if(U-L>=q)return null;
+let rem=e.map((_,i)=>i),o=[],s=0,min=0,max=0;
+while(rem.length){let j=rem.findIndex(i=>s===0||s*e[i]<0);if(j<0){for(let i of rem){o.push(i);s+=e[i];min=Math.min(min,s);max=Math.max(max,s)}break}let i=rem.splice(j,1)[0];o.push(i);s+=e[i];min=Math.min(min,s);max=Math.max(max,s)}
+if(s!==T||min<L||max>U)throw Error('window');let aWord=o.map(i=>a[i]),bWord=o.map(i=>b[i]);let source=atom(b,p);if(source&&(!weak(aWord,q)||!weak(bWord,p)))throw Error('failed valid weak');return {source,target:weak(aWord,q),T}}
+let rows=[];let seed=151;function rnd(N){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%N}
+for(let q of P.filter(x=>x>=7)){let A=[];if(q<=17){for(let m=1;m<(1<<(q-1));m++){let a=[];for(let i=1;i<q;i++)if(m>>(i-1)&1)a.push(i);if(a.length>=2&&a.length<=12)A.push(a)}}else for(let k=0;k<200;k++){let n=2+rnd(10),a=[];while(a.length<n){let x=1+rnd(q-1);if(!a.includes(x))a.push(x)}A.push(a)}let row={q,N:A.length,window:0,source:0,sourceTargetArbitraryNonzero:0,sourceTNonzero:0,mixed:0};for(let a of A)for(let p of P.filter(p=>p<q&&p>a.length)){let r=roundGeneral(a,q,p);if(!r)continue;row.window++;if(r.source){row.source++;if(a.reduce((s,x)=>s+x,0)%q)row.sourceTargetArbitraryNonzero++;if(r.T)row.sourceTNonzero++}else if(!r.target)row.mixed++}rows.push(row)}console.log(JSON.stringify({rows},null,2))

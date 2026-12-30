@@ -1,0 +1,202 @@
+{
+  "rows": [
+    {
+      "q": 7,
+      "N": 57,
+      "window": 33,
+      "source": 17,
+      "sourceTargetArbitraryNonzero": 12,
+      "sourceTNonzero": 12,
+      "mixed": 4
+    },
+    {
+      "q": 11,
+      "N": 1013,
+      "window": 357,
+      "source": 113,
+      "sourceTargetArbitraryNonzero": 96,
+      "sourceTNonzero": 96,
+      "mixed": 76
+    },
+    {
+      "q": 13,
+      "N": 4083,
+      "window": 2506,
+      "source": 431,
+      "sourceTargetArbitraryNonzero": 382,
+      "sourceTNonzero": 382,
+      "mixed": 1049
+    },
+    {
+      "q": 17,
+      "N": 64822,
+      "window": 23398,
+      "source": 1752,
+      "sourceTargetArbitraryNonzero": 1586,
+      "sourceTNonzero": 1586,
+      "mixed": 12162
+    },
+    {
+      "q": 19,
+      "N": 200,
+      "window": 300,
+      "source": 138,
+      "sourceTargetArbitraryNonzero": 133,
+      "sourceTNonzero": 133,
+      "mixed": 85
+    },
+    {
+      "q": 23,
+      "N": 200,
+      "window": 310,
+      "source": 139,
+      "sourceTargetArbitraryNonzero": 115,
+      "sourceTNonzero": 115,
+      "mixed": 71
+    },
+    {
+      "q": 29,
+      "N": 200,
+      "window": 291,
+      "source": 148,
+      "sourceTargetArbitraryNonzero": 146,
+      "sourceTNonzero": 146,
+      "mixed": 56
+    },
+    {
+      "q": 31,
+      "N": 200,
+      "window": 510,
+      "source": 229,
+      "sourceTargetArbitraryNonzero": 216,
+      "sourceTNonzero": 216,
+      "mixed": 96
+    },
+    {
+      "q": 37,
+      "N": 200,
+      "window": 589,
+      "source": 300,
+      "sourceTargetArbitraryNonzero": 299,
+      "sourceTNonzero": 299,
+      "mixed": 97
+    },
+    {
+      "q": 41,
+      "N": 200,
+      "window": 644,
+      "source": 235,
+      "sourceTargetArbitraryNonzero": 230,
+      "sourceTNonzero": 230,
+      "mixed": 149
+    },
+    {
+      "q": 43,
+      "N": 200,
+      "window": 731,
+      "source": 331,
+      "sourceTargetArbitraryNonzero": 325,
+      "sourceTNonzero": 325,
+      "mixed": 167
+    },
+    {
+      "q": 47,
+      "N": 200,
+      "window": 846,
+      "source": 357,
+      "sourceTargetArbitraryNonzero": 332,
+      "sourceTNonzero": 332,
+      "mixed": 180
+    },
+    {
+      "q": 53,
+      "N": 200,
+      "window": 913,
+      "source": 526,
+      "sourceTargetArbitraryNonzero": 505,
+      "sourceTNonzero": 505,
+      "mixed": 146
+    },
+    {
+      "q": 59,
+      "N": 200,
+      "window": 1004,
+      "source": 505,
+      "sourceTargetArbitraryNonzero": 476,
+      "sourceTNonzero": 476,
+      "mixed": 176
+    },
+    {
+      "q": 61,
+      "N": 200,
+      "window": 1129,
+      "source": 490,
+      "sourceTargetArbitraryNonzero": 482,
+      "sourceTNonzero": 482,
+      "mixed": 204
+    },
+    {
+      "q": 67,
+      "N": 200,
+      "window": 1234,
+      "source": 608,
+      "sourceTargetArbitraryNonzero": 589,
+      "sourceTNonzero": 589,
+      "mixed": 204
+    },
+    {
+      "q": 71,
+      "N": 200,
+      "window": 1358,
+      "source": 693,
+      "sourceTargetArbitraryNonzero": 681,
+      "sourceTNonzero": 681,
+      "mixed": 159
+    },
+    {
+      "q": 73,
+      "N": 200,
+      "window": 1443,
+      "source": 648,
+      "sourceTargetArbitraryNonzero": 636,
+      "sourceTNonzero": 636,
+      "mixed": 237
+    },
+    {
+      "q": 79,
+      "N": 200,
+      "window": 1559,
+      "source": 816,
+      "sourceTargetArbitraryNonzero": 795,
+      "sourceTNonzero": 795,
+      "mixed": 219
+    },
+    {
+      "q": 83,
+      "N": 200,
+      "window": 1722,
+      "source": 928,
+      "sourceTargetArbitraryNonzero": 900,
+      "sourceTNonzero": 900,
+      "mixed": 242
+    },
+    {
+      "q": 89,
+      "N": 200,
+      "window": 1643,
+      "source": 711,
+      "sourceTargetArbitraryNonzero": 711,
+      "sourceTNonzero": 711,
+      "mixed": 283
+    },
+    {
+      "q": 97,
+      "N": 200,
+      "window": 1704,
+      "source": 711,
+      "sourceTargetArbitraryNonzero": 711,
+      "sourceTNonzero": 711,
+      "mixed": 289
+    }
+  ]
+}

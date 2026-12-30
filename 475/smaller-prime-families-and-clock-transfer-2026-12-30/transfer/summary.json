@@ -1,0 +1,358 @@
+{
+  "rows": [
+    {
+      "q": 7,
+      "N": 9,
+      "plain": 6,
+      "zero": 2,
+      "extraZero": 2,
+      "contract": 2,
+      "extraContract": 2,
+      "bothFail": 1,
+      "strictPair": 0,
+      "allFail": 1,
+      "capPlain": 0,
+      "capZero": 0,
+      "capContract": 0
+    },
+    {
+      "q": 11,
+      "N": 93,
+      "plain": 55,
+      "zero": 22,
+      "extraZero": 22,
+      "contract": 32,
+      "extraContract": 32,
+      "bothFail": 6,
+      "strictPair": 10,
+      "allFail": 6,
+      "capPlain": 0,
+      "capZero": 0,
+      "capContract": 0
+    },
+    {
+      "q": 13,
+      "N": 315,
+      "plain": 256,
+      "zero": 0,
+      "extraZero": 0,
+      "contract": 12,
+      "extraContract": 12,
+      "bothFail": 47,
+      "strictPair": 12,
+      "allFail": 47,
+      "capPlain": 0,
+      "capZero": 0,
+      "capContract": 0
+    },
+    {
+      "q": 17,
+      "N": 3855,
+      "plain": 2306,
+      "zero": 0,
+      "extraZero": 0,
+      "contract": 240,
+      "extraContract": 240,
+      "bothFail": 1309,
+      "strictPair": 240,
+      "allFail": 1309,
+      "capPlain": 0,
+      "capZero": 0,
+      "capContract": 0
+    },
+    {
+      "q": 19,
+      "N": 169,
+      "plain": 145,
+      "zero": 0,
+      "extraZero": 0,
+      "contract": 0,
+      "extraContract": 0,
+      "bothFail": 24,
+      "strictPair": 0,
+      "allFail": 24,
+      "capPlain": 0,
+      "capZero": 0,
+      "capContract": 0
+    },
+    {
+      "q": 23,
+      "N": 187,
+      "plain": 166,
+      "zero": 0,
+      "extraZero": 0,
+      "contract": 0,
+      "extraContract": 0,
+      "bothFail": 21,
+      "strictPair": 0,
+      "allFail": 21,
+      "capPlain": 0,
+      "capZero": 0,
+      "capContract": 0
+    },
+    {
+      "q": 29,
+      "N": 197,
+      "plain": 184,
+      "zero": 0,
+      "extraZero": 0,
+      "contract": 3,
+      "extraContract": 3,
+      "bothFail": 10,
+      "strictPair": 3,
+      "allFail": 10,
+      "capPlain": 0,
+      "capZero": 0,
+      "capContract": 0
+    }
+  ],
+  "first": {
+    "zero": {
+      "q": 7,
+      "a": [
+        1,
+        2,
+        4
+      ],
+      "d": {
+        "p": 5,
+        "y": [
+          4,
+          0,
+          1
+        ],
+        "word": [
+          1,
+          4,
+          2
+        ],
+        "Z": 2,
+        "caps": 0
+      }
+    },
+    "contract": {
+      "q": 7,
+      "a": [
+        1,
+        2,
+        4
+      ],
+      "c": {
+        "best": {
+          "pair": [
+            1,
+            2
+          ],
+          "c": 3,
+          "sf": {
+            "safe": true,
+            "old": true
+          },
+          "model": {
+            "p": 5,
+            "y": [
+              4,
+              1
+            ],
+            "word": [
+              3,
+              4
+            ],
+            "Z": 0,
+            "caps": 0
+          },
+          "w": [
+            1,
+            2,
+            4
+          ]
+        },
+        "strict": null,
+        "caps": 0,
+        "eligible": 3
+      }
+    },
+    "fail": {
+      "q": 7,
+      "a": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "strict": {
+      "q": 11,
+      "a": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "c": {
+        "best": {
+          "pair": [
+            1,
+            2
+          ],
+          "c": 3,
+          "sf": {
+            "safe": true,
+            "old": false
+          },
+          "model": {
+            "p": 7,
+            "y": [
+              4,
+              5,
+              6,
+              1,
+              2,
+              3
+            ],
+            "word": [
+              3,
+              4,
+              5,
+              7,
+              8,
+              6
+            ],
+            "Z": 0,
+            "caps": 0
+          },
+          "w": [
+            2,
+            1,
+            4,
+            5,
+            7,
+            8,
+            6
+          ]
+        },
+        "strict": {
+          "pair": [
+            1,
+            2
+          ],
+          "c": 3,
+          "sf": {
+            "safe": true,
+            "old": false
+          },
+          "model": {
+            "p": 7,
+            "y": [
+              4,
+              5,
+              6,
+              1,
+              2,
+              3
+            ],
+            "word": [
+              3,
+              4,
+              5,
+              7,
+              8,
+              6
+            ],
+            "Z": 0,
+            "caps": 0
+          },
+          "w": [
+            2,
+            1,
+            4,
+            5,
+            7,
+            8,
+            6
+          ]
+        },
+        "caps": 0,
+        "eligible": 1
+      }
+    }
+  },
+  "fixtures": {
+    "F11": {
+      "a": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "b": {
+        "caps": 0
+      },
+      "d": {
+        "p": 7,
+        "y": [
+          6,
+          0,
+          5,
+          1,
+          2
+        ],
+        "word": [
+          2,
+          4,
+          6,
+          7,
+          3
+        ],
+        "Z": 2,
+        "caps": 0
+      },
+      "c": {
+        "best": {
+          "pair": [
+            2,
+            3
+          ],
+          "c": 5,
+          "sf": {
+            "safe": true,
+            "old": true
+          },
+          "model": {
+            "p": 7,
+            "y": [
+              6,
+              5,
+              1,
+              2
+            ],
+            "word": [
+              5,
+              4,
+              6,
+              7
+            ],
+            "Z": 0,
+            "caps": 0
+          },
+          "w": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        "strict": null,
+        "caps": 0,
+        "eligible": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "count": 3910,
+    "eligible": 3619,
+    "models": 3619,
+    "rigid": 291,
+    "failedPrimeAttempts": 0,
+    "alternativeAfterFailure": 0,
+    "rankTransfer": 1640,
+    "large": 1640
+  }
+]

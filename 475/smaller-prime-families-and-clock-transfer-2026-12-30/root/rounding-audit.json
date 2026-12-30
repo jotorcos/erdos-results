@@ -1,0 +1,275 @@
+{
+  "rows": [
+    {
+      "q": 7,
+      "N": 9,
+      "rounds": 7,
+      "atom": 5,
+      "nonatom": 2,
+      "badNonatom": 0,
+      "targetNonatom": 0
+    },
+    {
+      "q": 11,
+      "N": 93,
+      "rounds": 39,
+      "atom": 17,
+      "nonatom": 22,
+      "badNonatom": 10,
+      "targetNonatom": 0
+    },
+    {
+      "q": 13,
+      "N": 315,
+      "rounds": 188,
+      "atom": 49,
+      "nonatom": 139,
+      "badNonatom": 90,
+      "targetNonatom": 0
+    },
+    {
+      "q": 17,
+      "N": 3854,
+      "rounds": 1246,
+      "atom": 166,
+      "nonatom": 1080,
+      "badNonatom": 721,
+      "targetNonatom": 0
+    },
+    {
+      "q": 19,
+      "N": 13745,
+      "rounds": 6782,
+      "atom": 425,
+      "nonatom": 6357,
+      "badNonatom": 4982,
+      "targetNonatom": 0
+    },
+    {
+      "q": 23,
+      "N": 141,
+      "rounds": 349,
+      "atom": 265,
+      "nonatom": 84,
+      "badNonatom": 52,
+      "targetNonatom": 0
+    },
+    {
+      "q": 29,
+      "N": 159,
+      "rounds": 398,
+      "atom": 298,
+      "nonatom": 100,
+      "badNonatom": 46,
+      "targetNonatom": 0
+    },
+    {
+      "q": 31,
+      "N": 156,
+      "rounds": 413,
+      "atom": 257,
+      "nonatom": 156,
+      "badNonatom": 86,
+      "targetNonatom": 0
+    },
+    {
+      "q": 37,
+      "N": 175,
+      "rounds": 602,
+      "atom": 427,
+      "nonatom": 175,
+      "badNonatom": 85,
+      "targetNonatom": 0
+    },
+    {
+      "q": 41,
+      "N": 166,
+      "rounds": 715,
+      "atom": 497,
+      "nonatom": 218,
+      "badNonatom": 115,
+      "targetNonatom": 0
+    },
+    {
+      "q": 43,
+      "N": 172,
+      "rounds": 715,
+      "atom": 513,
+      "nonatom": 202,
+      "badNonatom": 118,
+      "targetNonatom": 0
+    },
+    {
+      "q": 47,
+      "N": 181,
+      "rounds": 860,
+      "atom": 599,
+      "nonatom": 261,
+      "badNonatom": 139,
+      "targetNonatom": 0
+    },
+    {
+      "q": 53,
+      "N": 180,
+      "rounds": 1025,
+      "atom": 757,
+      "nonatom": 268,
+      "badNonatom": 121,
+      "targetNonatom": 1
+    },
+    {
+      "q": 59,
+      "N": 185,
+      "rounds": 985,
+      "atom": 622,
+      "nonatom": 363,
+      "badNonatom": 180,
+      "targetNonatom": 0
+    },
+    {
+      "q": 61,
+      "N": 185,
+      "rounds": 1336,
+      "atom": 1036,
+      "nonatom": 300,
+      "badNonatom": 124,
+      "targetNonatom": 0
+    },
+    {
+      "q": 67,
+      "N": 185,
+      "rounds": 1274,
+      "atom": 928,
+      "nonatom": 346,
+      "badNonatom": 134,
+      "targetNonatom": 1
+    },
+    {
+      "q": 71,
+      "N": 186,
+      "rounds": 1468,
+      "atom": 1048,
+      "nonatom": 420,
+      "badNonatom": 189,
+      "targetNonatom": 0
+    },
+    {
+      "q": 73,
+      "N": 182,
+      "rounds": 1522,
+      "atom": 1063,
+      "nonatom": 459,
+      "badNonatom": 225,
+      "targetNonatom": 1
+    },
+    {
+      "q": 79,
+      "N": 184,
+      "rounds": 1688,
+      "atom": 1197,
+      "nonatom": 491,
+      "badNonatom": 164,
+      "targetNonatom": 4
+    },
+    {
+      "q": 83,
+      "N": 180,
+      "rounds": 1623,
+      "atom": 1157,
+      "nonatom": 466,
+      "badNonatom": 207,
+      "targetNonatom": 2
+    },
+    {
+      "q": 89,
+      "N": 193,
+      "rounds": 1770,
+      "atom": 1213,
+      "nonatom": 557,
+      "badNonatom": 249,
+      "targetNonatom": 2
+    },
+    {
+      "q": 97,
+      "N": 186,
+      "rounds": 1989,
+      "atom": 1402,
+      "nonatom": 587,
+      "badNonatom": 182,
+      "targetNonatom": 3
+    }
+  ],
+  "fixture": {
+    "b": [
+      23,
+      16,
+      10,
+      15,
+      24,
+      21,
+      7
+    ],
+    "e": [
+      12,
+      -3,
+      9,
+      -1,
+      10,
+      -13,
+      -14
+    ],
+    "w": [
+      25,
+      17,
+      16,
+      22,
+      11,
+      7,
+      26
+    ],
+    "v": [
+      23,
+      16,
+      15,
+      21,
+      10,
+      7,
+      24
+    ],
+    "min": -10,
+    "max": 12
+  },
+  "fixtureTargetAtom": false,
+  "failure": {
+    "q": 11,
+    "p": 7,
+    "a": [
+      3,
+      5,
+      6,
+      8
+    ],
+    "r": {
+      "nonatom": true,
+      "word": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "e": [
+        -1,
+        2,
+        -2,
+        1
+      ],
+      "b": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "good": false
+    }
+  }
+}

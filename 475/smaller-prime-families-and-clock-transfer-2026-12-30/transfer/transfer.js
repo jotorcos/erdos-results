@@ -1,0 +1,26 @@
+// Phase151 zero-labelled / nested-safe contraction transfer. Run node transfer.js.
+const mod=(a,p)=>(a%p+p)%p;
+function masks(a,q){let s=new Int32Array(1<<a.length),z=[];for(let m=1;m<s.length;m++){let b=m&-m;s[m]=(s[m^b]+a[31-Math.clz32(b)])%q;if(!s[m])z.push(m)}return {s,z}}
+function proper(a,q){let seen=new Set([0]),s=0;for(let i=0;i<a.length;i++){s=(s+a[i])%q;if(i===a.length-1)return s===0;if(seen.has(s))return false;seen.add(s)}return false}
+function order(y,p){let n=y.length,seen=new Set([0]),res=[],nodes=0;function rec(m,s){if(++nodes>100000)return false;if(m===(1<<n)-1)return s===0;for(let i=0;i<n;i++)if(!(m>>i&1)){let t=(s+y[i])%p,all=(m|1<<i)===(1<<n)-1;if(all?t!==0:seen.has(t))continue;res.push(i);if(!all)seen.add(t);if(rec(m|1<<i,t))return true;if(!all)seen.delete(t);res.pop()}return false}return rec(0,0)?res.slice():null}
+function inv(x,p){for(let i=1;i<p;i++)if(x*i%p===1)return i;throw Error("inverse")}
+function model(a,q,p,allowZero,cap=30000){let n=a.length,{z}=masks(a,q),M=z.map(m=>Array.from({length:n},(_,i)=>(m>>i)&1)),piv=[],r=0;
+for(let c=0;c<n;c++){let t=M.findIndex((v,i)=>i>=r&&v[c]);if(t<0)continue;[M[r],M[t]]=[M[t],M[r]];let u=inv(M[r][c],p);M[r]=M[r].map(x=>x*u%p);for(let i=0;i<M.length;i++)if(i!==r&&M[i][c]){let v=M[i][c];for(let j=c;j<n;j++)M[i][j]=mod(M[i][j]-v*M[r][j],p)}piv.push(c);r++}const free=Array.from({length:n},(_,i)=>i).filter(i=>!piv.includes(i)),y=new Array(n).fill(0);let tested=0,capped=false,result=null;
+function rec(k,started){if(result||capped)return;if(k===free.length){if(!started)return;if(++tested>cap){capped=true;return}for(let j=0;j<piv.length;j++)y[piv[j]]=mod(-free.reduce((s,f)=>s+M[j][f]*y[f],0),p);
+let Z=0,used=new Set,inds=[];for(let i=0;i<n;i++){if(!y[i]){if(!allowZero)return;Z|=1<<i}else{if(used.has(y[i]))return;used.add(y[i]);inds.push(i)}}if(z.some(v=>(v&Z)===v))return;let ys=inds.map(i=>y[i]);if(ys.length<2)return;if(z.some(m=>mod(y.reduce((s,v,i)=>s+((m>>i&1)?v:0),0),p)))throw Error("bad map");let o=order(ys,p);if(!o)throw Error("valid model order search failed or cap");let idx=o.map(i=>inds[i]).concat(Array.from({length:n},(_,i)=>i).filter(i=>Z>>i&1)),w=idx.map(i=>a[i]);if(!proper(w,q))throw Error("bad lift");result={p,y:y.slice(),word:w,Z};return}
+let i=free[k];for(let x=0;x<(started?p:2);x++){if(!allowZero&&x===0)continue;y[i]=x;rec(k+1,started||x!==0);if(result||capped)return}}
+rec(0,false);return {result,capped,tested}}
+const primes=[3,5,7,11,13,17,19,23,29];
+function any(a,q,allowZero){let caps=0;for(let p of primes.slice().reverse())if(p<q&&(allowZero||a.length<p)){let x=model(a,q,p,allowZero);caps+=x.capped;if(x.result)return {...x.result,caps}}return {caps}}
+function safe(a,q,i,j,s,z){let exclude=(1<<i)|(1<<j),all=(1<<a.length)-1,aa=mod(-a[i],q),bb=mod(-a[j],q),U=[],V=[];for(let m=0;m<=all;m++)if(!(m&exclude)){if(s[m]===aa)U.push(m);if(s[m]===bb)V.push(m)}let nested=U.some(u=>V.some(v=>(u&v)===u||(u&v)===v));let nontriv=x=>a.some((_,k)=>k!==x&&z.every(m=>(m>>x&1)===(m>>k&1)));return {safe:!nested,old:nontriv(i)&&nontriv(j)}}
+function compress(a,q){let {s,z}=masks(a,q),best=null,strict=null,caps=0,eligible=0;for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length;j++){let c=(a[i]+a[j])%q,b=a.filter((_,k)=>i!==k&&j!==k);if(!c||b.includes(c))continue;let sf=safe(a,q,i,j,s,z);if(!sf.safe&&!sf.old)continue;eligible++;let m=any([c,...b],q,false);caps+=m.caps;if(!m.word)continue;let k=m.word.indexOf(c),w1=m.word.slice();w1.splice(k,1,a[i],a[j]);let w2=m.word.slice();w2.splice(k,1,a[j],a[i]);let w=proper(w1,q)?w1:proper(w2,q)?w2:null;if(!w)throw Error("bad contraction");let rec={pair:[a[i],a[j]],c,sf,model:m,w};if(!best)best=rec;if(!sf.old&&!strict)strict=rec;
+if(best&&strict)return {best,strict,caps,eligible}}
+return {best,strict,caps,eligible}}
+let seed=151;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+let rows=[],fixtures={},first={},witnesses=[];for(let q of primes.filter(q=>q>=7)){let cases=[];if(q<=17){for(let bits=1;bits<1<<(q-1);bits++){let a=[];for(let i=1;i<q;i++)if(bits>>(i-1)&1)a.push(i);if(a.length>=2&&a.reduce((s,v)=>s+v,0)%q===0)cases.push(a)}}else{for(let k=0;k<250;k++){let n=2+rnd(Math.min(q-2,10)),a=[];while(a.length<n-1){let x=1+rnd(q-1);if(!a.includes(x))a.push(x)}let f=mod(-a.reduce((s,v)=>s+v,0),q);if(f&&!a.includes(f))cases.push([...a,f].sort((a,b)=>a-b))}}
+let R={q,N:0,plain:0,zero:0,extraZero:0,contract:0,extraContract:0,bothFail:0,strictPair:0,allFail:0,capPlain:0,capZero:0,capContract:0};
+for(let a of cases){R.N++;let b=any(a,q,false);R.capPlain+=b.caps;if(b.word){R.plain++;continue}let d=any(a,q,true);R.capZero+=d.caps;let c=compress(a,q);R.capContract+=c.caps;if(d.word||c.best)witnesses.push({q,a,d:d.word?d:null,c:c.best||null,strict:c.strict||null});if(d.word){R.zero++;if(!b.caps){R.extraZero++;if(!first.zero)first.zero={q,a,d}}}
+if(c.best){R.contract++;if(!b.caps){R.extraContract++;if(!first.contract)first.contract={q,a,c}}}if(c.strict){R.strictPair++;if(!first.strict)first.strict={q,a,c}}
+if(!d.word&&!c.best){R.bothFail++;if(!b.caps&&!d.caps&&!c.caps){R.allFail++;if(!first.fail)first.fail={q,a}}}
+if(q===11&&a.join(',')==='2,3,4,6,7')fixtures.F11={a,b,d,c};
+}rows.push(R)}console.log(JSON.stringify({rows,first,fixtures,witnesses},null,2));

@@ -1,0 +1,7 @@
+{
+  "checks": 1889475,
+  "arcs": 4103450,
+  "nonconsecutive": 1873545,
+  "checksGe2": 323910,
+  "splitChecks": 6217
+}
