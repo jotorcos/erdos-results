@@ -1,0 +1,128 @@
+{
+  "rows": [
+    {
+      "p": 13,
+      "attempt": 20000,
+      "feasible": 713,
+      "bothH": 68,
+      "oldBlocked": 6,
+      "new": 3,
+      "checks": 12
+    },
+    {
+      "p": 17,
+      "attempt": 20000,
+      "feasible": 1451,
+      "bothH": 85,
+      "oldBlocked": 13,
+      "new": 12,
+      "checks": 26
+    },
+    {
+      "p": 19,
+      "attempt": 20000,
+      "feasible": 1833,
+      "bothH": 87,
+      "oldBlocked": 9,
+      "new": 9,
+      "checks": 18
+    },
+    {
+      "p": 23,
+      "attempt": 20000,
+      "feasible": 2952,
+      "bothH": 88,
+      "oldBlocked": 9,
+      "new": 9,
+      "checks": 18
+    },
+    {
+      "p": 29,
+      "attempt": 20000,
+      "feasible": 4377,
+      "bothH": 109,
+      "oldBlocked": 8,
+      "new": 7,
+      "checks": 16
+    },
+    {
+      "p": 37,
+      "attempt": 20000,
+      "feasible": 6096,
+      "bothH": 101,
+      "oldBlocked": 8,
+      "new": 7,
+      "checks": 16
+    },
+    {
+      "p": 53,
+      "attempt": 20000,
+      "feasible": 8867,
+      "bothH": 65,
+      "oldBlocked": 0,
+      "new": 0,
+      "checks": 0
+    },
+    {
+      "p": 71,
+      "attempt": 20000,
+      "feasible": 10939,
+      "bothH": 49,
+      "oldBlocked": 0,
+      "new": 0,
+      "checks": 0
+    },
+    {
+      "p": 101,
+      "attempt": 20000,
+      "feasible": 13117,
+      "bothH": 29,
+      "oldBlocked": 0,
+      "new": 0,
+      "checks": 0
+    }
+  ],
+  "first": {
+    "p": 13,
+    "D": [
+      5,
+      12,
+      8,
+      10,
+      7,
+      4
+    ],
+    "X": [
+      2,
+      11
+    ],
+    "u": 6,
+    "H": [
+      11,
+      10,
+      5,
+      2,
+      9
+    ],
+    "x": 2,
+    "W": [
+      5,
+      12,
+      8,
+      7,
+      10,
+      4
+    ],
+    "C": [
+      2,
+      6,
+      11,
+      5,
+      12,
+      8,
+      7,
+      10,
+      4
+    ]
+  }
+}

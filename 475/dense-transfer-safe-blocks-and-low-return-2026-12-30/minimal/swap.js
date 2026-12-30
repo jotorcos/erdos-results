@@ -1,0 +1,14 @@
+const mod=(a,p)=>(a%p+p)%p;
+function pref(A,p){let s=0,v=[0];for(let a of A){s=mod(s+a,p);v.push(s)}return v}
+function path(A,p){let P=pref(A,p);return new Set(P).size===P.length}
+function cyclic(A,p){let P=pref(A,p).slice(1);return P[P.length-1]===0&&new Set(P).size===P.length}
+function subs(X,p){let s=[0];for(let x of X)s.push(...s.map(a=>mod(a+x,p)));return new Set(s)}
+function solve(D,p,u,X,x){let k=D.length,T=u,P=pref(D,p),H=P.slice(1,-1).map(z=>mod(z+T,p)),cand=H.map((h,i)=>[h,mod(h+D[i+1]-D[i],p)]),F=new Set([...subs(X,p)].map(z=>mod(z+u,p)));F.add(0);F.add(T);F.add(x);let n=k-1,g=Array.from({length:2*n},()=>[]);function forbid(i,a,j,b){g[2*i+a].push(2*j+1-b);g[2*j+b].push(2*i+1-a)}for(let i=0;i<n;i++){for(let a=0;a<2;a++)if(F.has(cand[i][a]))forbid(i,a,i,a);if(i+1<n)forbid(i,1,i+1,1);for(let j=i+1;j<n;j++)for(let a=0;a<2;a++)for(let b=0;b<2;b++)if(cand[i][a]===cand[j][b])forbid(i,a,j,b)}
+ let reach=g.map((_,i)=>{let R=new Set([i]),Q=[i];for(let v of Q)for(let w of g[v])if(!R.has(w)){R.add(w);Q.push(w)}return R});for(let i=0;i<n;i++)if(reach[2*i].has(2*i+1)&&reach[2*i+1].has(2*i))return null;
+ let chosen=new Set;for(let i=0;i<n;i++){if(chosen.has(2*i)||chosen.has(2*i+1))continue;let ok=false;for(let a=0;a<2;a++){let R=new Set([...chosen,...reach[2*i+a]]);if([...R].some(v=>R.has(v^1)))continue;chosen=R;ok=true;break}if(!ok)throw Error('assignment')}
+ let W=D.slice();for(let i=0;i<n;i++)if(chosen.has(2*i+1))[W[i],W[i+1]]=[W[i+1],W[i]];return W}
+function brute(D,p,u,X,x){let k=D.length,T=u,forbid=new Set([...subs(X,p)].map(z=>mod(z+u,p)));for(let m=0;m<1<<(k-1);m++){if(m&(m<<1))continue;let W=D.slice();for(let i=0;i<k-1;i++)if(m>>i&1)[W[i],W[i+1]]=[W[i+1],W[i]];if(!path(W,p))continue;let H=pref(W,p).slice(1,-1).map(z=>mod(z+T,p));if(!H.includes(x)&&!H.some(z=>forbid.has(z)))return true}return false}
+let seed=512345;function rnd(n){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n}
+let rows=[],first=null;
+for(let p of [13,17,19,23,29,37,53,71,101]){let row={p,attempt:20000,feasible:0,bothH:0,oldBlocked:0,new:0,checks:0};for(let z=0;z<row.attempt;z++){let k=4+rnd(Math.min(7,p-7)),x=1+rnd(p-1),X=[x,p-x],D=[];while(D.length<k){let a=1+rnd(p-1);if(!D.includes(a)&&!X.includes(a))D.push(a)}let P=pref(D,p),u=mod(-P[k],p);if(!u||D.includes(u)||X.includes(u)||!path(D,p))continue;let H=P.slice(1,-1).map(z=>mod(z+u,p));let F=new Set([...subs(X,p)].map(s=>mod(s+u,p)));if(F.has(0)||H.some(h=>F.has(h)))continue;row.feasible++;if(!X.every(x=>H.includes(x)))continue;row.bothH++;if(X.some(x=>D.some((_,i)=>path([...D.slice(0,i+1),x,...D.slice(i+1)],p))))continue;row.oldBlocked++;
+let found=false;for(let x of X){let W=solve(D,p,u,X,x),is=brute(D,p,u,X,x);row.checks++;if(!!W!==is)throw Error('solver');if(W){let C=[x,u,...X.filter(y=>y!==x),...W];if(!cyclic(C,p))throw Error('cycle');found=true;if(!first)first={p,D,X,u,H,x,W,C}}}if(found)row.new++}rows.push(row)}console.log(JSON.stringify({rows,first}));

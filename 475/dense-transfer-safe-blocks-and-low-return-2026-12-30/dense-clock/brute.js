@@ -1,0 +1,6 @@
+function mod(x,p){return(x%p+p)%p}function order(V,q){let A=V.map((v,i)=>mod(V[(i+1)%V.length]-v,q));return new Set(A).size===A.length&&A.every(Boolean)?A:null}
+function source(p){for(let g=2;g<p;g++){let a=[1];while(a.length<p-1&&a[a.length-1]*g%p!==1)a.push(a[a.length-1]*g%p);if(a.length===p-1)return a}}
+function run(p,q){let A=source(p),V=[0];for(let i=0;i<A.length-1;i++)V.push((V[V.length-1]+A[i])%p);if(!order(V,p))throw Error('source');let S={p,q,embeddings:0,tests:0,valid:0,repeatValid:0,triple:0,repeatTriple:0},fixture=null;
+for(let h=1;h<q;h++)for(let k=h+1;k<q;k++){let f=Array.from({length:q},(_,i)=>i).filter(i=>i!==h&&i!==k),U=V.map(x=>f[x]),M=U.map((v,i)=>mod(U[(i+1)%U.length]-v,q)),H=Array.from({length:q},(_,i)=>i).filter(i=>!U.includes(i)),rep=new Set(M).size<M.length;S.embeddings++;
+for(let i=0;i<U.length;i++)for(let j=i;j<U.length;j++)for(let w of H)for(let z of H)if(w!==z){let T=U.flatMap((v,r)=>r===i?[v,w,...(i===j?[z]:[])]:r===j?[v,z]:[v]);let O=order(T,q);S.tests++;if(O){S.valid++;if(rep)S.repeatValid++;if(i===j){S.triple++;if(rep)S.repeatTriple++}if(!fixture&&rep)fixture={source:A,sourceVertices:V,embedding:f,stretched:M,i,j,w,z,order:O}}}}return {S,fixture}}
+console.log(JSON.stringify([[3,5],[5,7],[11,13],[17,19],[29,31]].map(([p,q])=>run(p,q))));

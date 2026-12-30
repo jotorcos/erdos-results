@@ -1,0 +1,11 @@
+let seed=29571;const r=n=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n};
+function group(k){const N=2*k,mul=(a,b)=>{let x=a%k,y=b%k,s=Math.floor(a/k),t=Math.floor(b/k);return ((x+(s?-y:y))%k+k)%k+k*(s^t)},inv=a=>{for(let b=0;b<N;b++)if(!mul(a,b))return b};return {N,mul,inv}}
+function conv(A,B,g){let C=Array(g.N).fill(0n);for(let i=0;i<g.N;i++)if(A[i])for(let j=0;j<g.N;j++)if(B[j])C[g.mul(i,j)]+=A[i]*B[j];return C}
+function power(A,t,g){let C=Array(g.N).fill(0n);C[0]=1n;for(let i=0;i<t;i++)C=conv(C,A,g);return C}
+function permutations(A,j,cb,B=[]){if(j===0){cb(B);return}for(let i=0;i<A.length;i++)permutations(A.filter((_,k)=>k!==i),j-1,cb,[...B,A[i]])}
+function choose(A,j,cb,B=[],i=0){if(j===0){cb(B);return}for(let k=i;k<=A.length-j;k++)choose(A,j-1,cb,[...B,A[k]],k+1)}
+function binom(n,j){let t=1n;for(let i=1;i<=j;i++)t=t*BigInt(n+1-i)/BigInt(i);return t}
+function check2(D,g,u,j){let sum=0n,count=0n,den=1n;for(let i=0;i<j;i++)den*=BigInt(u-i);choose(D,u,U=>{count++;let vals=Array(g.N).fill(0n);permutations(U,j,A=>{let x=A.reduce(g.mul,0);vals[x]++});sum+=vals.reduce((s,x)=>s+x*x,0n)});let q=binom(u,j),z=BigInt(D.length-Math.min(u,2*j)+1);if(sum*q*z>count*den*den*(z+q))throw Error('Lemma2.1(iii)')}
+let shadow=0,local=0,eq=0;
+for(let k of [3,4,5,7,9,13,17]){let g=group(k);for(let w=0;w<20;w++){let S=[];for(let a=1;a<g.N;a++)if(r(3)===0)S.push(a);if(S.length<2)continue;let A=Array(g.N).fill(0n);A[0]=BigInt(S.length);for(let a of S)A[a]=1n;let check=Array(g.N).fill(0n);for(let i=0;i<g.N;i++)check[g.inv(i)]=A[i];let theta=conv(check,A,g);for(let t=1;t<=3;t++){let pt=power(theta,t,g)[0];for(let q=0;q<5;q++){let C=Array(g.N).fill(0n);C[r(g.N)]=1n;for(let i=0;i<2*t;i++){C=conv(C,A,g);let a=r(g.N),D=Array(g.N).fill(0n);D[a]=1n;C=conv(C,D,g)}for(let x of C){if(x>pt)throw Error('Schatten');if(x===pt)eq++}shadow++}}if(S.length<=8){for(let u=2;u<=Math.min(5,S.length);u++)for(let j=1;j<u;j++){check2(S,g,u,j);local++}}}}
+console.log(JSON.stringify({noncommutativeSchattenTrials:shadow,exactEqualityCoordinates:eq,orderedSampleCollisionChecks:local}));

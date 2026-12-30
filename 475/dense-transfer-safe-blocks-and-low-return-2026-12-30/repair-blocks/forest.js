@@ -1,0 +1,16 @@
+console.log(JSON.stringify((()=>{const mod=(x,p)=>(x%p+p)%p;
+function good(a,p){let s=0,S=new Set;for(let x of a){s=mod(s+x,p);if(S.has(s))return false;S.add(s)}return s===0}
+function permutations(a){return a.length===0?[[]]:a.flatMap((x,i)=>permutations(a.filter((_,j)=>i!==j)).map(t=>[x,...t]))}
+function make(a,p,sizes){let n=a.length,start=0,S=0,ends=new Set,blocks=[];for(let k of sizes){if(ends.has(S))return null;ends.add(S);let b=a.slice(start,start+k);blocks.push({b,S});S=mod(S+b.reduce((s,x)=>s+x,0),p);start+=k}
+if(S!==0||start!==n)throw Error('partition');
+let ds=blocks.map(({b,S})=>permutations(b).map(w=>{let s=S,v=[];for(let i=0;i<w.length-1;i++){s=mod(s+w[i],p);v.push(s)}return {w,v}}).filter(z=>z.v.every(v=>!ends.has(v))&&new Set(z.v).size===z.v.length));return ds}
+function compatible(x,y){return x.v.every(v=>!y.v.includes(v))}
+function forest(ds,kill=-1,forced=null){if(!ds||ds.some(d=>!d.length))return {status:'no'};let D=ds.map((d,i)=>i===kill?[forced]:kill<0?d:d.filter(z=>compatible(z,forced)));if(D.some(d=>!d.length))return {status:'no'};let n=D.length,E=D.map((d,i)=>D.flatMap((e,j)=>i!==j&&i!==kill&&j!==kill&&d.some(x=>e.some(y=>!compatible(x,y)))?[j]:[]));let seen=new Set(),choice=[],roots=[],order=[],par=[];function dfs(i,j){seen.add(i);order.push(i);par[i]=j;for(let k of E[i])if(k!==j){if(seen.has(k)||!dfs(k,i))return false}return true}
+for(let i=0;i<n;i++)if(i!==kill&&!seen.has(i)){roots.push(i);if(!dfs(i,-1))return {status:'cycle'}}
+let viable=D.map(d=>d.slice());for(let i of order.slice().reverse()){viable[i]=viable[i].filter(x=>E[i].filter(j=>par[j]===i).every(j=>viable[j].some(y=>compatible(x,y))));if(!viable[i].length)return {status:'no'}}
+for(let i of order){choice[i]=viable[i].find(x=>par[i]===-1||compatible(x,choice[par[i]]));if(!choice[i])throw Error('dp');}if(kill>=0)choice[kill]=forced;return {status:'yes',w:choice.flatMap(x=>x.w)}}
+function exact(ds){if(!ds||ds.some(d=>!d.length))return null;let out=[];function rec(i){if(i===ds.length)return out.flatMap(x=>x.w);for(let z of ds[i])if(out.every(x=>compatible(x,z))){out.push(z);let t=rec(i+1);if(t)return t;out.pop()}return null}return rec(0)}
+function solve(ds){let F=forest(ds);if(F.status!=='cycle')return F;for(let i=0;i<ds.length;i++){let cyc=false;for(let d of ds[i]){let t=forest(ds,i,d);if(t.status==='yes')return {...t,deleted:true};if(t.status==='cycle')cyc=true}if(!cyc)return {status:'no',deleted:true}}return F}
+let seed=391283,rnd=n=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n},stats=[],strict=[];
+for(let p of [13,17,19,23,31,53]){let row={p,inputs:0,tests:0,yes:0,no:0,cycle:0,del:0,strict:0};for(let k=0;k<2000;k++){let n=6+rnd(Math.min(9,p-6)),a=[],s=0;while(a.length<n-1){let x=1+rnd(p-1);if(!a.includes(x)){a.push(x);s=mod(s+x,p)}}let x=mod(-s,p);if(!x||a.includes(x))continue;a.push(x);row.inputs++;for(let t=0;t<3;t++){let b=a.slice(t).concat(a.slice(0,t)),sizes=[],remain=n;while(remain){let c=remain<=3?remain:2+rnd(2);sizes.push(c);remain-=c}let ds=make(b,p,sizes),r=solve(ds),d=exact(ds);row.tests++;if(r.status==='yes'){row.yes++;if(!d||!good(r.w,p))throw Error('yes');if(r.deleted){row.del++;if(strict.length<6)strict.push({p,a:b,sizes,w:r.w})}}else if(r.status==='no'){row.no++;if(d)throw Error('no')}else row.cycle++}}
+stats.push(row)}return {stats,strict}})()));

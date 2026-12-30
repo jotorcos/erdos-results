@@ -1,0 +1,15 @@
+const mod=(x,p)=>(x%p+p)%p;
+function cycle(A,p){let s=0,v=[0];for(let i=0;i<A.length;i++){s=(s+A[i])%p;if(i<A.length-1)v.push(s)}if(s||new Set(v).size!==v.length)return null;return v}
+function check(v,q){let a=v.map((x,i)=>mod(v[(i+1)%v.length]-x,q));return a.every(Boolean)&&new Set(a).size===a.length?a:null}
+function sig(d){return [...d.entries()].filter(x=>x[1]).sort((a,b)=>a[0]-b[0]).map(x=>x.join(':')).join(',')}
+function search(p,q,maxTrials){let seed=p*1699+q,rnd=n=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)%n},C={p,q,trials:0,passes:0,repeat:0,triple:0,prune:0};let examples={};let A;
+for(let t=0;t<maxTrials;t++){if(t%50===0||!A){let g=2;for(;g<p;g++){let B=[1];while(B.length<p-1&&B[B.length-1]*g%p!==1)B.push(B[B.length-1]*g%p);if(B.length===p-1){A=B.map(x=>x*(1+rnd(p-1))%p); // multiplier must be fixed
+let d=1+rnd(p-1);A=B.map(x=>x*d%p);break}}}else{let i=rnd(p-1),j=rnd(p-1);let B=A.slice();[B[i],B[j]]=[B[j],B[i]];if(cycle(B,p))A=B}
+let V=cycle(A,p);if(!V)throw Error('source');let h=1+rnd(q-1),k=1+rnd(q-1);if(h===k)continue;let f=[];for(let j=0;j<q;j++)if(j!==h&&j!==k)f.push(j);let U=V.map(x=>f[x]),m=U.length,S=U.map((x,i)=>mod(U[(i+1)%m]-x,q)),used=new Set(U),holes=Array.from({length:q},(_,x)=>x).filter(x=>!used.has(x));C.trials++;let want=new Map;for(let i=1;i<q;i++)want.set(i,1);for(let a of S)want.set(a,want.get(a)-1);let neg=[...want.values()].reduce((s,x)=>s+Math.max(0,-x),0);if(neg>2){C.prune++;continue}let mp=new Map;
+function delta(i,w,z){let a=new Map;let add=(x,v)=>a.set(x,(a.get(x)||0)+v);add(S[i],-1);add(mod(w-U[i],q),1);if(z!==undefined){add(mod(z-w,q),1);w=z;}add(mod(U[(i+1)%m]-w,q),1);return a}
+function accept(i,w,j,z,triple=false){let out=[];for(let r=0;r<m;r++){out.push(U[r]);if(r===i){out.push(w);if(triple)out.push(z)}if(!triple&&r===j)out.push(z)}let O=check(out,q);if(!O||O.length!==q-1)throw Error('invalid');C.passes++;if(neg)C.repeat++;if(triple)C.triple++;let ex={p,q,source:A.slice(),sourceVertices:V,embedding:f,stretched:S,vertices:U,split:triple?[[i,w,z]]:[[i,w],[j,z]],order:O};if(!examples.first)examples.first=ex;if(neg&&!examples.repeat)examples.repeat=ex}
+let found=false;for(let i=0;i<m&&!found;i++)for(let w of holes){let d=delta(i,w);let need=new Map(want);for(let [x,v] of d)need.set(x,(need.get(x)||0)-v);let other=(mp.get(sig(need))||[]).find(([j,z])=>i!==j&&w!==z);if(other){accept(i,w,...other);found=true;break}let a=sig(d);if(!mp.has(a))mp.set(a,[]);mp.get(a).push([i,w])}
+if(!found)for(let i=0;i<m&&!found;i++)for(let w of holes){for(let z of holes)if(w!==z&&sig(delta(i,w,z))===sig(want)){accept(i,w,i,z,true);found=true;break}if(found)break}
+if(C.repeat>=3&&C.passes>=8)break
+}return {C,examples}}
+console.log(JSON.stringify([[3,5],[5,7],[11,13],[17,19],[29,31],[41,43],[59,61],[71,73],[101,103]].map(([p,q])=>search(p,q,3000))));
