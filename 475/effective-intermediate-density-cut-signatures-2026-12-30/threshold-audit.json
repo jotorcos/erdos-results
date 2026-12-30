@@ -1,0 +1,50 @@
+[
+  {
+    "alpha": "2/5",
+    "T": 340,
+    "D": 5,
+    "upper_millionths_Klambda": 1,
+    "upper_millionths_LnlambdaD": 70043,
+    "total_upper_millionths": 70044
+  },
+  {
+    "alpha": "1/3",
+    "T": 402,
+    "D": 6,
+    "upper_millionths_Klambda": 1,
+    "upper_millionths_LnlambdaD": 686313,
+    "total_upper_millionths": 686314
+  },
+  {
+    "alpha": "1/4",
+    "T": 684,
+    "D": 9,
+    "upper_millionths_Klambda": 1,
+    "upper_millionths_LnlambdaD": 59081,
+    "total_upper_millionths": 59082
+  },
+  {
+    "alpha": "1/5",
+    "T": 1030,
+    "D": 11,
+    "upper_millionths_Klambda": 1,
+    "upper_millionths_LnlambdaD": 628882,
+    "total_upper_millionths": 628883
+  },
+  {
+    "alpha": "1/10",
+    "T": 3780,
+    "D": 21,
+    "upper_millionths_Klambda": 1,
+    "upper_millionths_LnlambdaD": 66462,
+    "total_upper_millionths": 66463
+  },
+  {
+    "alpha": "1/20",
+    "T": 14200,
+    "D": 41,
+    "upper_millionths_Klambda": 1,
+    "upper_millionths_LnlambdaD": 160,
+    "total_upper_millionths": 161
+  }
+]
