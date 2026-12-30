@@ -1,0 +1,1 @@
+{"cases":333312,"shuffle":207452,"union":230612,"dih":219905,"strict":10707,"unionExtra":23160,"prevUnion":224576,"newExtra":6036,"newEx":{"a":[1,2,3,4],"F":[1,2,3,7],"u":[4,1,3,2]},"ex":{"a":[1,2,3,4],"F":[1,2,3,7],"u":[4,1,3,2]},"seeds":9000,"seedPass":8977,"seedStrict":5,"mut":995}

@@ -1,0 +1,1 @@
+{"cnt":262142,"ok":224933,"oldOK":219960,"newOK":4973,"oldOnly":0,"labels":3746357,"shells":6024,"ex":{"h":9,"A":[2,3,4,6,7],"w":[-2,-4,-6,7,3]},"random":20000,"randomOK":15039,"randomLabels":1647089,"randomNew":199,"shellTrials":40000,"shellTest":27816,"shellAccept":20132,"shellReject":7684,"odd":10421,"even":9711,"rotation":2744,"litLabels":1250162}
