@@ -1,0 +1,20 @@
+// Exact conditional circular interval masses, zero-total, forced oriented blocks.
+const choose=(n,k)=>{if(k<0||k>n)return 0;let z=1;for(let i=1;i<=k;i++)z=z*(n-i+1)/i;return Math.round(z)};
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}const lcm=(a,b)=>a/gcd(a,b)*b;
+function pop(x){let z=0;while(x){x&=x-1;z++}return z;}
+function zeroMasks(A,p){let n=A.length, M=1<<n,s=new Int32Array(M),T=[];for(let m=1;m<M;m++){let low=m&-m,i=31-Math.clz32(low);s[m]=(s[m^low]+A[i])%p;if(s[m]===0&&!(m&1)&&m!==M-1)T.push(m)}return T;}
+function mass(T,blocks,n){let m=blocks.length,B=blocks.map(b=>b.reduce((s,j)=>s|(1<<j),0));let D=1;for(let k=1;k<m;k++)D=lcm(D,choose(m,k));for(let k=0;k<m;k++){D=lcm(D,choose(m-1,k)||1);D=lcm(D,(m-1)*choose(m-2,k)||1)}
+let sum=0;
+for(let t of T){let inc=0,partial=[],mask=[];for(let i=0;i<m;i++){let x=t&B[i];if(x===B[i])inc++;else if(x){partial.push(i);mask.push(x)}}if(!partial.length){if(inc>0&&inc<m)sum+=m*D/choose(m,inc);continue;}if(partial.length>2)continue;
+let flags=partial.map((i,j)=>{let b=blocks[i],v=mask[j],at=b.map(x=>!!(v&(1<<x))),runs=0;for(let k=0;k<at.length;k++)if(at[k]&&(k===0||!at[k-1]))runs++;return {prefix:at[0]&&runs===1,suffix:at.at(-1)&&runs===1,interval:runs===1,compInterval:(()=>{let z=0;for(let k=0;k<at.length;k++)if(!at[k]&&(k===0||at[k-1]))z++;return z===1})()}});
+if(partial.length===1){let f=flags[0];if(inc===0)sum+=f.interval?D:0;else if(inc===m-1)sum+=f.compInterval?D:0;else if(f.prefix||f.suffix)sum+=D/choose(m-1,inc);}
+else if((flags[0].prefix&&flags[1].suffix)||(flags[0].suffix&&flags[1].prefix))sum+=D/((m-1)*choose(m-2,inc));
+}if(!Number.isSafeInteger(sum))throw Error("nonexact");return [sum,D];}
+function blocks(n,selected){let S=new Set(selected.flat());return [...selected,...Array.from({length:n},(_,i)=>[i]).filter(b=>!S.has(b[0]))]}
+function literal(A,p,B){let m=B.length,tot=0,cnt=0;function perm(order,left){if(!left.length){let s=0,M=new Map(),W=order.flatMap(i=>B[i]);for(let i of W){s=(s+A[i])%p;M.set(s,(M.get(s)||0)+1)}for(let g of M.values())tot+=g*(g-1)/2;cnt++;return}for(let i of left)perm([...order,i],left.filter(x=>x!==i))}perm([0],Array.from({length:m-1},(_,i)=>i+1));return [tot,cnt]}
+let seed=314159265;function rng(k){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return Math.floor(seed/2**32*k)}
+function draw(p,n){let A=[],s=0;while(A.length<n-1){let x=1+rng(p-1);if(!A.includes(x)){A.push(x);s=(s+x)%p}}let x=(p-s)%p;if(!x||A.includes(x))return null;A.push(x);return A}
+let aud=0;for(let p of [7,11,13,17,19])for(let n=4;n<=Math.min(8,p-1);n++)for(let q=0;q<45;q++){let A=draw(p,n);if(!A)continue;let T=zeroMasks(A,p);let inds=Array.from({length:n},(_,i)=>i);for(let i=0;i<n;i++){let j=i+rng(n-i);[inds[i],inds[j]]=[inds[j],inds[i]]}let B=blocks(n,[inds.slice(0,2),inds.slice(2,Math.min(n,4))]);let u=mass(T,B,n),v=literal(A,p,B);if(u[0]*v[1]!==v[0]*u[1])throw Error(JSON.stringify({A,B,u,v}));aud++}
+let R={},examples=[];for(let [n,p] of [[8,29],[10,47],[12,67],[14,97],[16,127],[18,163]]){let row={valid:0,plainFail:0,onePair:0,twoPair:0,threeBlock:0,triple:0,examined:0};for(let z=0;z<200;z++){let A=draw(p,n);if(!A)continue;row.valid++;let T=zeroMasks(A,p),u=mass(T,blocks(n,[]),n);if(u[0]<u[1])continue;row.plainFail++;let best=null,bestQ=1e9,bestPair=null;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let v=mass(T,blocks(n,[[i,j]]),n);row.examined++;if(v[0]/v[1]<bestQ){bestQ=v[0]/v[1];best=v;bestPair=[i,j]}}
+let type=null,sel=null;if(best[0]<best[1]){row.onePair++;type="one";sel=[bestPair]}else{for(let q=0;q<30&&!type;q++){let i=rng(n),j=rng(n);if(i===j||bestPair.includes(i)||bestPair.includes(j))continue;let B=[bestPair,[i,j]],v=mass(T,blocks(n,B),n);row.examined++;if(v[0]<v[1]){row.twoPair++;type="two";best=v;sel=B}}if(!type){for(let q=0;q<40&&!type;q++){let i=rng(n);if(bestPair.includes(i))continue;let B=[[bestPair[0],i,bestPair[1]]],v=mass(T,blocks(n,B),n);row.examined++;if(v[0]<v[1]){row.triple++;type="triple";best=v;sel=B}}}}
+if(type&&examples.length<18)examples.push({p,A,plain:u,best,sel,type,zeroSets:T.length});}R[n+","+p]=row;}console.log(JSON.stringify({aud,R,examples},null,2));

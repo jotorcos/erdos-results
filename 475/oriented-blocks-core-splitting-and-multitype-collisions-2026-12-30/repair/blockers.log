@@ -1,0 +1,148 @@
+{
+  "out": [
+    {
+      "p": 7,
+      "d": 1,
+      "accepted": 200,
+      "defects": 95,
+      "strict": 0,
+      "eligible": 785,
+      "blocked": 539,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 11,
+      "d": 1,
+      "accepted": 547,
+      "defects": 175,
+      "strict": 81,
+      "eligible": 1672,
+      "blocked": 1020,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 13,
+      "d": 1,
+      "accepted": 747,
+      "defects": 208,
+      "strict": 91,
+      "eligible": 2274,
+      "blocked": 1412,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 19,
+      "d": 1,
+      "accepted": 939,
+      "defects": 315,
+      "strict": 151,
+      "eligible": 4016,
+      "blocked": 2276,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 37,
+      "d": 1,
+      "accepted": 1368,
+      "defects": 469,
+      "strict": 173,
+      "eligible": 9393,
+      "blocked": 4632,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 97,
+      "d": 1,
+      "accepted": 1618,
+      "defects": 355,
+      "strict": 183,
+      "eligible": 7922,
+      "blocked": 2162,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 3,
+      "d": 2,
+      "accepted": 396,
+      "defects": 134,
+      "strict": 69,
+      "eligible": 1139,
+      "blocked": 780,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 5,
+      "d": 2,
+      "accepted": 1160,
+      "defects": 389,
+      "strict": 159,
+      "eligible": 6359,
+      "blocked": 3583,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 7,
+      "d": 2,
+      "accepted": 1455,
+      "defects": 493,
+      "strict": 197,
+      "eligible": 10104,
+      "blocked": 4090,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    },
+    {
+      "p": 11,
+      "d": 2,
+      "accepted": 1677,
+      "defects": 314,
+      "strict": 172,
+      "eligible": 7324,
+      "blocked": 1700,
+      "oldMax": 2,
+      "m2max": 4,
+      "m3max": 3
+    }
+  ],
+  "witness": {
+    "p": 11,
+    "d": 1,
+    "a": [
+      3,
+      8,
+      5,
+      2,
+      4
+    ],
+    "r": {
+      "eligible": 6,
+      "bad": 2,
+      "z2": 0,
+      "z3": 0,
+      "cap": 2,
+      "strict": true,
+      "cnts": {
+        "old": 2,
+        "m2max": 0,
+        "m3max": 0
+      }
+    }
+  }
+}
