@@ -1,0 +1,17 @@
+Phase145 independent exact graph connectivity and collision formula checker. Hosted V8 JS (standalone reproduction: node graph-check.js), seed 124871. Completed 09:06 UTC, no paid resources. Samples: 15223 exhaustive sets with 2n−p≥7 for p=11,13,17,19; 3500 seeded random sets across 7 primes 23,29,31,43,59,101,211, 5 densities each, 100 per density.
+Pair graphs: 513418 total, 280182 eligible (2n−p≥9), all eligible connected.
+Triangle graphs: 1002 eligible sets, 85834 graphs, all connected; 9320660 literal-vs-linear-exclusion comparisons, all match.
+Lower-threshold 2n−p=7 counterexample to **graph connectivity**, not theorem/quotient: p13,A=[1,2,3,4,5,6,7,8,9,11],s=5, P=[[1,4],[2,3],[7,11]], Q=[[1,7],[2,6],[3,5]]. Also s8 reverse. Ten lower graph failures stored by code; do not lower graph threshold to 7 without extra ideas. 
+Rows p: exact / random / pair eligible / pair total / triangle eligible sets / triangle graph:
+11:11/0/10/110/0/0
+13:79/0/156/948/0/0
+17:2517/0/11152/40272/1/16
+19:12616/0/72864/227088/1/18
+23:0/500/8800/11000/100/2200
+29:0/500/11200/14000/100/2800
+31:0/500/12000/15000/100/3000
+43:0/500/16800/21000/100/4200
+59:0/500/23200/29000/200/11600
+101:0/500/40000/50000/200/20000
+211:0/500/84000/105000/200/42000
+No matrix index claim from graph tests alone; analytic theorem exact, root separately checking actual ranks. No counterexample to Graham conjecture.
