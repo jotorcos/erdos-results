@@ -1,0 +1,3 @@
+exact moments: graphs=600 vertices=8497 pairs=15102 masks=7062380 checks=34278 variance=8497 worst=.035604328608443835 seed=3648393889
+gram: samples=2240 entries=193920 cuts=1593344 checks=12746752 seed=2239417437
+numeric: all 9 margins positive across 5 log N; min degree slack333 at x500000, all others >3984 except degree drift; abort/Gram exponents overflow positive only. exact proof in audit.md

@@ -1,0 +1,86 @@
+{
+  graphs: 600,
+  vertices: 8497,
+  pairs: 15102,
+  masks: 7062380,
+  checks: 34278,
+  variance: 8497,
+  worst: 0.035604328608443835,
+  seed: 3648393889
+}
+=== /tmp/phase147-replay/nibble/gram.mjs
+{
+  samples: 2240,
+  entries: 193920,
+  cuts: 1593344,
+  checks: 12746752,
+  seed: 2239417437
+}
+=== /tmp/phase147-replay/nibble/numeric.mjs
+[
+  [
+    500000,
+    [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array]
+    ]
+  ],
+  [
+    693147.1805599453,
+    [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array]
+    ]
+  ],
+  [
+    1000000,
+    [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array]
+    ]
+  ],
+  [
+    10000000,
+    [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array]
+    ]
+  ],
+  [
+    100000000,
+    [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array]
+    ]
+  ]
+]
+=== /tmp/phase147-replay/connector/audit.mjs
+{
+  "exponentRows": 5,
+  "midpointCases": 354306,
+  "colourConflictCases": 344176,
+  "terminalTripleCases": 334976,
+  "rectangleBase": 0.9010162353515625,
+  "allPass": true
+}
+=== /tmp/phase147-replay/connector/hall.mjs
+{
+  "hallMasks": 1198344,
+  "mutatedRejects": 24,
+  "directPerfectMatchingTests": 112
+}

@@ -1,0 +1,5 @@
+# Explicit quantitative partial coverage of Erdős #475
+
+Josep Tormo Costa, MathMining, 30 December 2026. AI-assisted research by ChatGPT Dot and independent native research agents. Internally checked, external review pending. Start with [proof.md](proof.md). The moderate-density numerical cutoff is p≥2^(3500000); the combined all-below-thin-top cutoff is p≥2^(2^343). These are not practical bounds, not a proof of the entire problem, and not claims of qualitative novelty over the established asymptotic literature. Main new input: explicit balanced-deletion matching and elementary uniform Gram preprocessing, integrated with corrected absorption.
+
+Read [matching](matching.md), [absorption](absorption.md), [matching independent audit](matching-audit.md), [sparse integration audit](integration-audit.md), [local repair](local-repair.md) and [core transfer](core-transfer.md). Earlier local-repair and core-transfer arguments are included solely as dependencies. Source papers are cited in the proofs. Run `python3 bridge.py` and `node` on each `.mjs` for finite supplementary checks. The analytic proofs, not the finite checks, carry the astronomical cutoffs.

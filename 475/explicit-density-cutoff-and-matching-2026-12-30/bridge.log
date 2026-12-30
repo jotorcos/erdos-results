@@ -1,0 +1,1 @@
+{"threshold": [[333, false, 11829592], [334, false, 2783480], [335, true, 739350], [336, true, 173968], [337, true, 46210]], "rank": [{"sets": 3200, "full_rank_certificates": 861, "zero_rows": 80327, "p_rank_checks": 3200, "mutations_rejected": 861}, 101], "bridge_log2": 57596160064}

@@ -1,0 +1,8 @@
+{
+  "exponentRows": 5,
+  "midpointCases": 354306,
+  "colourConflictCases": 344176,
+  "terminalTripleCases": 334976,
+  "rectangleBase": 0.9010162353515625,
+  "allPass": true
+}
