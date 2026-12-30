@@ -1,0 +1,6 @@
+# Short-deletion closure, independent addendum
+Combine the prefix-footprint necessary condition of proof.md §2 with the independent E≥2 lemma of the Phase150 strict-negative cone audit (for every nonpath core of a nonzero feasible cone in a fixed-prime minimal zero-total counterexample A; if core path already handled by signed seam). Suppose balanced support2. For k=1, no internal prefix, so every eligible x≠T admits endpoint insertion. For k=2, if x≠T blocked both endpoints, the single internal prefix must equal both −x and x−T; hence T=2x and both D labels equal −x, impossible. Since E≥2, some x≠T exists. Therefore k≤2 excluded.
+
+For k=3 and blocked x≠T,T/2, the two distinct interior values −x and x−T exhaust P1,P2. In either assignment the first and last labels of D coincide, impossible because A distinct. Thus all blocked eligible x belong to {T,T/2}. E≥2 forces E={T,T/2}. If X zero-total, minimality gives its cyclic proper order, so E=X; sum X=3T/2 nonzero in F_p when p>3 (necessarily with D length3 and two supported labels). Thus k≤3 excluded in zero-total core subclass, and k3 with nonzero core sum requires exactly E={T,T/2}. No unrestricted support2 closure.
+
+This is conditional on the independent E≥2 lemma; no computation needed for algebra.

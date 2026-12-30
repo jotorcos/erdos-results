@@ -1,0 +1,4 @@
+graphprime {"sets":28288,"chains":1361518,"path":1172517,"zsf":322876,"small":243740,"eligible":243740,"graphs":953707,"isolated":207506,"leaf":36234,"cycles":0,"anchorConnected":0,"valid":243740,"nontrivial":88302}
+closure {"plain":33866,"signed":10000,"negative":17937,"positive":25929,"checkCuts":140380}
+pairrank {"sets":1963,"pairs":30927,"empty":13497,"rigid":14,"singles":11667,"rowsTested":78356}
+Hosted V8, scripts use text(...); ordinary Node run with global.text=console.log. No external packages.

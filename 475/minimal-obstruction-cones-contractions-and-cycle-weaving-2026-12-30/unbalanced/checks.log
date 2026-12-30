@@ -1,0 +1,2 @@
+{"exceptions":165,"controls":8970,"saturation":8970,"tried":64337,"accepted":22780,"pathCores":22243,"blocked":537,"noCore":0,"support1":8211,"checkedCycles":14569,"cases":{"path":14382,"equal":85,"large":44,"small":58},"noWitness":0,"nonpath":[],"sup1cases":{"path":7861,"outside":350}}
+{"cnt":227052,"yes":227052,"no":0,"cutCounts":{"1":227052},"first":{"p":13,"D":[8,11,10,4],"T":6,"X":[1,12],"word":[6,1,8,12,11,10,4],"i":1},"open":null}

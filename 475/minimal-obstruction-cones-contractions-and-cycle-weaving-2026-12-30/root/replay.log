@@ -1,0 +1,241 @@
+weave-hist.js status=0
+balanced-geometry.js status=0
+coneexist-pairrank.js status=0
+weave-both.js status=0
+coneexist-closure.js status=0
+unbalanced-checker.js status=0
+unbalanced-target.js status=0
+coneexist-graphprime.js status=0
+{
+  D: [ 2, 3, 5, 7, 8, 9 ],
+  a: 4,
+  b: 6,
+  dcount: 4,
+  single: 56,
+  pair: 224,
+  sok: 0,
+  pok: 0,
+  w0: [ 8, 5, 7, 9, 3, 2 ],
+  found: [
+    4, 6, 10, 3, 2,
+    5, 8,  1, 7, 9
+  ]
+}
+{
+  D: [ 2, 3, 4, 6, 8, 9 ],
+  a: 5,
+  b: 7,
+  dcount: 4,
+  single: 56,
+  pair: 224,
+  sok: 0,
+  pok: 0,
+  w0: [ 9, 8, 2, 4, 6, 3 ],
+  found: [
+    5, 7, 1, 2, 10,
+    6, 8, 4, 9,  3
+  ]
+}
+{
+  D: [ 2, 3, 5, 7, 8, 9 ],
+  a: 6,
+  b: 4,
+  dcount: 4,
+  single: 56,
+  pair: 224,
+  sok: 0,
+  pok: 0,
+  w0: [ 9, 7, 5, 3, 2, 8 ],
+  found: [
+    6, 4, 10, 3, 2,
+    5, 7,  1, 8, 9
+  ]
+}
+{
+  D: [ 2, 3, 4, 6, 8, 9 ],
+  a: 7,
+  b: 5,
+  dcount: 4,
+  single: 56,
+  pair: 224,
+  sok: 0,
+  pok: 0,
+  w0: [ 3, 9, 8, 6, 4, 2 ],
+  found: [
+    7, 5, 1, 2, 10,
+    3, 4, 9, 8,  6
+  ]
+}
+{
+  cnt: {
+    valid: 26280,
+    windows: 1143370,
+    positive: 666914,
+    adjHole: 210505,
+    failedBoth: 54,
+    universal: 0
+  },
+  seed: 272085503
+}
+{
+  plain: 33866,
+  signed: 10000,
+  negative: 17937,
+  positive: 25929,
+  checkCuts: 140380
+}
+{
+  sets: 28288,
+  chains: 1361518,
+  path: 1172517,
+  zsf: 322876,
+  small: 243740,
+  eligible: 243740,
+  graphs: 953707,
+  isolated: 207506,
+  leaf: 36234,
+  cycles: 0,
+  anchorConnected: 0,
+  valid: 243740,
+  nontrivial: 88302
+}
+{
+  sets: 1963,
+  pairs: 30927,
+  empty: 13497,
+  rigid: 14,
+  singles: 11667,
+  rowsTested: 78356
+}
+{
+  tests: 2034,
+  strict: 64,
+  lit: 3758,
+  states: 144957,
+  fixtures: [
+    {
+      p: 13,
+      D: [Array],
+      B: [Array],
+      total: 20,
+      bestPair: 27,
+      best: 0,
+      wit: [Array],
+      bcount: 26
+    },
+    {
+      p: 13,
+      D: [Array],
+      B: [Array],
+      total: 20,
+      bestPair: 27,
+      best: 1,
+      wit: [Array],
+      bcount: 26
+    },
+    {
+      p: 13,
+      D: [Array],
+      B: [Array],
+      total: 17,
+      bestPair: 26,
+      best: 1,
+      wit: [Array],
+      bcount: 13
+    }
+  ],
+  seed: 3598184947
+}
+{
+  sets: 10000,
+  sumChecks: 10000,
+  pollardChecks: 42458,
+  matchChecks: 10000,
+  dpNodes: 261397,
+  universal: 1328,
+  seed: 2457792119
+}
+{"subsets":1118202,"zero":56,"mixed":6,"words":7000,"vertices":168000,"zseed":1466860642}
+{"tested":800,"pure":3468,"mixed":26082,"valid":297,"strict":59,"full":150,"orders":324000,"greedyCount":297,"fixture":{"p":29,"B":[[13,12,4],[15,10,25,8],[28,7,23]],"ins":[1,1,1],"cyc":[0,1,2],"num":848,"den":864,"base":1.1865079365079365,"pure":3,"mixed":15,"w":[4,7,12,25,13,15,10,28,8,23]},"seed":2398222}
+{
+  exceptions: 165,
+  controls: 8970,
+  saturation: 8970,
+  tried: 64337,
+  accepted: 22780,
+  pathCores: 22243,
+  blocked: 537,
+  noCore: 0,
+  support1: 8211,
+  checkedCycles: 14569,
+  cases: { path: 14382, equal: 85, large: 44, small: 58 },
+  noWitness: 0,
+  nonpath: [],
+  sup1cases: { path: 7861, outside: 350 }
+}
+{
+  cnt: 227052,
+  yes: 227052,
+  no: 0,
+  cutCounts: { '1': 227052 },
+  first: {
+    p: 13,
+    D: [ 8, 11, 10, 4 ],
+    T: 6,
+    X: [ 1, 12 ],
+    word: [
+       6,  1, 8, 12,
+      11, 10, 4
+    ],
+    i: 1
+  },
+  open: null
+}
+{
+  nonatom: true,
+  p: 37,
+  D: [ 2, 9, 6, 12, 22, 23 ],
+  B: [
+     5, 29, 16,  8,
+    36, 18,  3, 33
+  ],
+  b: 38,
+  bd: 48,
+  v: [
+     0,  1, -1,  2, -1,  3,
+    -1,  4,  5, -1,  6, -1,
+     7, -1
+  ],
+  w: [ 5, 5 ],
+  good: 20
+}
+{
+  nonatom: true,
+  p: 37,
+  D: [ 24, 16, 14, 21, 19, 17 ],
+  B: [
+    10,  7, 12, 29,
+    11, 27, 13,  2
+  ],
+  b: 42,
+  bd: 48,
+  v: [
+     0,  1, -1,  2, -1,  3,
+    -1,  4,  5, -1,  6, -1,
+     7, -1
+  ],
+  w: [ 5, 7 ],
+  good: 26
+}
+{
+  tests: 3301,
+  exact: 171323,
+  cert: 17,
+  gcert: 0,
+  nonatom: 5,
+  strict: 0,
+  example: null,
+  large: 446600,
+  seed: 1279089857
+}
+{ tests: 1982 }
