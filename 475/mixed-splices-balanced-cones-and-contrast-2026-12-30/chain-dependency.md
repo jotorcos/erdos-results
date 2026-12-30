@@ -1,0 +1,14 @@
+# Ordered-deletion-chain cone criterion, dependency
+30 December 2026. Josep Tormo Costa / MathMining, AI-assisted. Sufficient result; no unrestricted theorem or priority claim.
+
+## Theorem (chain extension, arbitrary abelian group)
+Let A be a finite set of distinct nonzero group elements with sum zero, D=(d_1,...,d_k) an ordered proper nonempty subset with all nonempty interval sums nonzero (in particular total nonzero), and B=A\D. Let H be the set of negatives of the nonempty proper suffix sums of D, i.e. -(d_i+...+d_k) for i=2,...,k. They are distinct, nonzero, and none is sum B. Suppose integer weights v on B, not all zero, satisfy:
+1. Every zero-sum subset of B has weight zero.
+2. Sum_B v <= 0.
+3. Every subset of B summing to an element of H has weight >=0.
+4. The zero-coordinate core X={b:v_b=0} admits a path order (possibly empty).
+
+Then A admits a cyclic proper Graham order. Proof: use the signed-list lemma (reproduced here) (Kravitz-inspired, arXiv:2407.01835v2), ordering the negative-magnitude labels and positive-magnitude labels so that opposite-list nonempty prefixes with equal weight and combined group sum -sum X can only be both entire lists. For clarity the inductive proof is here. Swap lists so larger total P>=N. Empty list or larger singleton is immediate. If some weight x on the larger list has P-x != N, delete x, apply induction and append x to that list. A newly exceptional prefix using appended x has mass P, can match only when P=N and the smaller prefix is full; an old exceptional pair cannot have equal masses by P-x != N. Otherwise all m>=2 weights of the larger list equal x=P-N, and N=(m-1)x. Arbitrarily order smaller list. At step j<m, at least two unused larger labels remain and at most one smaller prefix with weight jx; avoid the unique label that would give combined sum -sum X. Last step mass P>N has no matching prefix.
+
+Use reversed negative list, path-ordered X, positive list, then D. Negative list is nonempty since total weight <=0 and v!=0. A zero interval within B has weight zero, thus cannot use one sign alone. Inside X excluded by path order. Using both signs, it spans X; the signed-list lemma forces both full sign lists, so the interval would be B, whose group total is nonzero. (If positive list empty this case cannot occur.) Thus B path. Every nonempty proper prefix of B has strictly negative weight: negative magnitudes accumulate, hold across X, and positive magnitudes restore at most zero only at the end. Consequently no such prefix has sum in H by condition 3. Empty and full B prefixes cannot hit H because D is a path. Appending D gives distinct old/new prefixes except the intended full cyclic closure: new intermediate prefixes are exactly H because sum A=0. Distinct by D path. This proves theorem. Balanced equality and k=2 recover Phase144. Strict inequality is allowed. k=3 allows opposite first/last D, but adjacent opposite labels forbidden.
+

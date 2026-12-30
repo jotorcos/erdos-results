@@ -1,0 +1,12 @@
+function mod(x,p){return ((x%p)+p)%p}
+function prime(n){if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true}
+function prefs(A,p){let s=0;return A.map(x=>{let y=s;s=mod(s+x,p);return y})}
+function def(A,p){let v=prefs(A,p),m=new Map();for(let x of v)m.set(x,(m.get(x)||0)+1);return [...m.values()].reduce((s,x)=>s+x*(x-1)/2,0)}
+function cyclicB(B,p){let n=B.length;let used=new Set(),seq=[],v=new Set([0]);function dfs(s){if(seq.length===n)return s===0;for(let x of B)if(!used.has(x)){let t=mod(s+x,p),last=seq.length===n-1;if(last?t!==0:v.has(t))continue;used.add(x);seq.push(x);if(!last)v.add(t);if(dfs(t))return true;if(!last)v.delete(t);seq.pop();used.delete(x)}return false}if(!dfs(0))throw Error("B");return seq}
+function insertion(D,B,p){let U=prefs(B,p),S=new Set(U);let n=D.length;function run(A){let W=prefs(A,p);for(let t of U){let V=W.map(x=>mod(x+t,p));if(V.filter(x=>S.has(x)).length===1){let j=U.indexOf(t);return [A, B.slice(j).concat(B.slice(0,j))]}}return null}function rec(A,i){if(i===n)return run(A);for(let j=i;j<n;j++){[A[i],A[j]]=[A[j],A[i]];let r=rec(A,i+1);if(r)return r;[A[i],A[j]]=[A[j],A[i]]}return null}return rec(D.slice(),0)}
+function count(A,k,p){let n=A.length,all=(1<<n)-1,sum=new Int32Array(1<<n);let o={old2:0,old3:0,cross2:0,cross3:0};for(let m=1;m<all;m++){let b=m&-m,i=31-Math.clz32(b);sum[m]=mod(sum[m-b]+A[i],p);if(!(m&1)||sum[m]!==0||m===(1<<k)-1)continue;let c=m;let z=0;while(c){c&=c-1;z++}let sz=Math.min(z,n-z),d=m&((1<<k)-1),cross=d!==0&&d!==(1<<k)-1;o[sz===2?"old2":"old3"]++;if(cross)o[sz===2?"cross2":"cross3"]++}return o}
+let rows=[];
+for(let r=3;r<=8;r++){let g=Array.from({length:r},(_,i)=>3**i),T=g.reduce((s,x)=>s+x,0),L=3*T+1,p=10*L+1;while(!prime(p))p++;let D=[L,-L+T,3*L,-3*L-T].map(x=>mod(x,p)),B=g.flatMap(x=>[x,mod(-x,p)]);let BB=cyclicB(B,p),q=insertion(D,BB,p);if(!q)throw Error("insertion");let A=q[0].concat(q[1]);if(def(A,p)!==1)throw Error("defect");let c=count(A,4,p),ok=0;for(let i=1;i<=2;i++)for(let j=4;j<A.length;j++){let Z=A.slice();[Z[i],Z[j]]=[Z[j],Z[i]];if(def(Z,p)===0)ok++}
+if(c.cross2!==0||c.cross3!==1||c.old2!==r||c.old3!==2**r-1-r||ok<4*r-3)throw Error(JSON.stringify({r,c,ok}));
+rows.push({r,p,n:A.length,oldBound:2+4*c.old2+3*c.old3,eligibleOld:8*r,newBound:4*c.cross2+3*c.cross3,eligibleNew:4*r,actual:ok,D:q[0],B:q[1]})}
+console.log(JSON.stringify(rows));

@@ -1,0 +1,4 @@
+general: {"candidate":34200,"feasible":7237,"equal":454,"unequal":6783,"reverse":2772,"blockedCore":76,"success":7237,"supports":{"3":3587,"4":2784,"5":734,"6":132}}, seed691872930
+four: {"candidates":49048,"feasible":13460,"zero":76,"nonzero":6421,"empty":6963,"construct":13460,"collisionTests":53840,"blockedCore":99}, seed3222748452
+interpolation: {"paths":7000,"labels":138043,"cuts":734148,"endpointBlocked":8119,"newInsertions":365}, seed2643106008
+pilot: {"trials":46205,"feasible":29281,"oldBlocked":54,"new":2}, seed59229044

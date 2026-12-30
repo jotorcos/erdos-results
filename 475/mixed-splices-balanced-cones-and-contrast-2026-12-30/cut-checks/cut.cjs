@@ -1,0 +1,33 @@
+// Independent cut formula and literal circular checks.
+let seed=1472026;function rnd(m){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%m}
+function assert(a,msg){if(!a)throw Error(msg)}
+const F=[1n];for(let i=1;i<=40;i++)F.push(F[i-1]*BigInt(i));
+function counts(A,p){let d=Array.from({length:A.length+1},()=>new Float64Array(p));d[0][0]=1;let i=0;for(let x of A){for(let k=++i;k>0;k--)for(let s=0;s<p;s++)d[k][(s+x)%p]+=d[k-1][s]}return d}
+function cut(A,p,W){let n=A.length,l=W.length,r=n-l,ws=new Set(W),L=counts(W.map(i=>A[i]),p),R=counts(A.filter((a,i)=>!ws.has(i)),p),ord=0n,tot=0n,energy=0;for(let a=0;a<=l;a++)for(let b=0;b<=r;b++){let k=a+b;if(k<2||k>n-2)continue;let c=0;for(let z=0;z<p;z++)c+=L[a][z]*R[b][(p-z)%p];let C=BigInt(c);let w=F[k]*F[n-k];ord+=C*w;tot+=C*(BigInt(a*b)*F[k-1]*F[n-k]+BigInt((l-a)*(r-b))*F[k]*F[n-k-1]+BigInt(a*(r-b)+(l-a)*b)*F[k-1]*F[n-k-1]);energy+=c*Number(w)/(2*Number(F[n-1]))*(a-k/2)**2/(k*(n-k));}
+let U=Number(ord)/Number(2n*F[n-1]),V=Number(tot)/Number(2n*F[n-2]*BigInt(l*r));if(l===r)assert(Math.abs(V-(U*(1+(n-2)/n**2)-4*(n-1)*(n-2)*energy/n**2))<1e-10,"balanced energy");return {U,V,ord:ord.toString(),tot:tot.toString(),den:(2n*F[n-2]*BigInt(l*r)).toString()}}
+function collision(A,p){let v=new Int32Array(p),s=0,z=0;for(let a of A){z+=v[s]++;s=(s+a)%p}return z}
+function eachPerm(A,cb,i=0){if(i===A.length){cb(A);return}for(let j=i;j<A.length;j++){[A[i],A[j]]=[A[j],A[i]];eachPerm(A,cb,i+1);[A[i],A[j]]=[A[j],A[i]]}}
+function forced(A,p,i,j){let n=A.length,rest=A.filter((a,k)=>k!==i&&k!==j),num=0,den=0;eachPerm(rest,B=>{num+=collision([A[i],A[j],...B],p);den++});return [num,den]}
+function shuffle(n){let a=Array.from({length:n},(_,i)=>i);for(let i=n-1;i>0;i--){let j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function gen(n,p){let B=[],S=new Set();for(let i=0;i<n-1;i++){let x;do{x=1+rnd(p-1)}while(S.has(x)||S.has(p-x));B.push(x);S.add(x)}let last=(p-B.reduce((x,y)=>(x+y)%p,0))%p;if(!last||S.has(last)||S.has(p-last))return null;return [...B,last]}
+let ctl={cases:0,pairs:0,perms:0},fixtures=[];for(let it=0;it<250;it++){let n=5+rnd(4),p=[19,23,29][rnd(3)],A=gen(n,p);if(!A)continue;for(let l=1;l<n;l++){let W=shuffle(n).slice(0,l),s=new Set(W),q=cut(A,p,W);let num=0,den;for(let i of W)for(let j=0;j<n;j++)if(!s.has(j)){let [a,b]=forced(A,p,i,j);num+=a;den=b;ctl.pairs++;ctl.perms+=b}assert(BigInt(num)*BigInt(q.den)===BigInt(q.tot)*BigInt(den*l*(n-l)),"literal exact");ctl.cases++}}
+let tests={draws:0,fail:0,hit:0}, hits=[];for(let it=0;it<450;it++){let n=24,p=241,A=gen(n,p);if(!A)continue;tests.draws++;let q=cut(A,p,shuffle(n).slice(0,n/2));if(q.U<1)continue;tests.fail++;let best={...q,W:[]};for(let k=0;k<60;k++){let W=shuffle(n).slice(0,n/2),r=cut(A,p,W);if(r.V<best.V)best={...r,W};if(r.V<1){tests.hit++;hits.push({A,p,...r,W,Wlabels:W.map(i=>A[i])});break}}}
+let known=[124,150,103,143,181,74,22,191,145,32,115,135,204,131,10,41,68,170,89,3,148,7,17,107];let knownBest={V:Infinity};for(let k=0;k<500;k++){let W=shuffle(24).slice(0,12),r=cut(known,241,W);if(r.V<knownBest.V)knownBest={...r,W,Wlabels:W.map(i=>known[i])};} 
+console.log(JSON.stringify({ctl,tests,hits,knownBest},null,2));
+// Structural short-atom clustering. Weight matrix H_{ij} sums w/[k(n-k)] over short zero masks containing both i,j.
+// Maximize sum H_ij sign_i sign_j using exact local balanced swaps, with deterministic tie breaking.
+// No random choice in cut selection. The full DP subsequently certifies the cut.
+function clustered(A,p){let n=A.length,H=Array.from({length:n},()=>new Float64Array(n)),cnt={3:0,4:0};function add(I){if(I.reduce((s,i)=>s+A[i],0)%p)return;let k=I.length;cnt[k]++;let w=Number(F[k]*F[n-k])/Number(F[n-1])/k/(n-k);for(let i of I)for(let j of I)if(i!==j)H[i][j]+=w}
+for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=j+1;k<n;k++){add([i,j,k]);for(let m=k+1;m<n;m++)add([i,j,k,m])}
+function score(W){let sign=Array(n).fill(-1);for(let i of W)sign[i]=1;let sc=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)sc+=H[i][j]*sign[i]*sign[j];return sc}
+let best={V:Infinity};for(let root=0;root<n;root++){let W=[root];while(W.length<n/2){let mx=-Infinity,idx=-1;for(let i=0;i<n;i++)if(!W.includes(i)){let s=0;for(let j of W)s+=H[i][j];if(s>mx){mx=s;idx=i}}W.push(idx)}
+for(let iter=0;iter<n;iter++){let old=score(W),bs=old,bw=W;let s=new Set(W);for(let i=0;i<W.length;i++)for(let j=0;j<n;j++)if(!s.has(j)){let C=W.slice();C[i]=j;let z=score(C);if(z>bs+1e-14){bs=z;bw=C}}if(bw===W)break;W=bw}
+let q=cut(A,p,W);if(q.V<best.V)best={...q,W,Wlabels:W.map(i=>A[i]),cnt}}
+return best}
+let struct={draws:0,fail:0,hit:0}, shits=[];for(let it=0;it<300;it++){let A=gen(24,241);if(!A)continue;struct.draws++;let q=cut(A,241,Array.from({length:12},(_,i)=>i));if(q.U<1)continue;struct.fail++;let B=clustered(A,241);if(B.V<1){struct.hit++;shits.push({A,p:241,...B})}}
+console.log(JSON.stringify({struct,shits},null,2));
+// Independent forced-pair DP from indexed remaining labels; short-relation rank,
+// and literal witness order for every strict structural-cut example.
+function pairDP(A,p,i,j){let n=A.length,rest=A.filter((_,k)=>k!==i&&k!==j),D=counts(rest,p),z=0n;for(let k=0;k<=n-2;k++)for(let mask=0;mask<4;mask++){let a=mask&1,b=(mask>>1)&1,h=k+a+b;if(h<2||h>n-2)continue;let c=BigInt(D[k][(2*p-a*A[i]-b*A[j])%p]);let w=a===b?(a?F[h-1]*F[n-h]:F[h]*F[n-h-1]):F[h-1]*F[n-h-1];z+=c*w}return z}
+function rank(A,p){let n=A.length,q=1009,rows=[];function add(I){if(I.reduce((s,i)=>s+A[i],0)%p)return;let r=Array(n).fill(0);for(let i of I)r[i]=1;rows.push(r)}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=j+1;k<n;k++){add([i,j,k]);for(let m=k+1;m<n;m++)add([i,j,k,m])}let R=0;for(let j=0;j<n;j++){let i=R;while(i<rows.length&&!rows[i][j])i++;if(i===rows.length)continue;[rows[i],rows[R]]=[rows[R],rows[i]];let u=rows[R][j];for(let k=R+1;k<rows.length;k++){let v=rows[k][j];for(let h=j;h<n;h++)rows[k][h]=(rows[k][h]*u-rows[R][h]*v+q*q)%q}R++}return R}
+let witnesses=[];for(let hit of [...hits,...shits]){let {A,p,W}=hit,n=A.length,S=new Set(W),sum=0n,found=null;for(let i of W)for(let j=0;j<n;j++)if(!S.has(j)){let z=pairDP(A,p,i,j);sum+=z;if(z<2n*F[n-2]&&found===null)found=[i,j,z.toString()]}assert(sum.toString()===hit.tot,"pair DP entire cut aggregate");assert(found!==null,"strict cut pair");let [i,j,z]=found,rem=A.filter((_,k)=>k!==i&&k!==j),word=null,trial;for(trial=0;trial<1000;trial++){let B=[A[i],A[j],...shuffle(n-2).map(k=>rem[k])];if(collision(B,p)===0){word=B;break}}assert(word,"literal witness");witnesses.push({A,p,W,rank:rank(A,p),pair:[A[i],A[j]],num:z,den:(2n*F[n-2]).toString(),word,tries:trial+1})}console.log(JSON.stringify({witnesses},null,2));

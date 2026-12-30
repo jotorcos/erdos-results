@@ -1,0 +1,119 @@
+{
+  "words": 27110,
+  "defects": 7236,
+  "strict": 996,
+  "strict3only": 489,
+  "swaps": 155330,
+  "zeroPairs": 281204,
+  "max3": 2,
+  "max2mixed": 4,
+  "max2internal": 1,
+  "near3": 8782,
+  "example": {
+    "r": 4,
+    "m": 2,
+    "M2": 2,
+    "M3": 1,
+    "internal2": 2,
+    "internal3": 0,
+    "mixed2": 0,
+    "mixed3": 1,
+    "oldBound": 13,
+    "newBound": 6,
+    "literal": 6,
+    "counts": [
+      [
+        false,
+        2,
+        true,
+        1,
+        4
+      ],
+      [
+        true,
+        2,
+        true,
+        2,
+        2
+      ],
+      [
+        false,
+        3,
+        false,
+        2,
+        3
+      ],
+      [
+        false,
+        2,
+        true,
+        1,
+        4
+      ]
+    ],
+    "a": [
+      1,
+      4,
+      6,
+      3,
+      2,
+      5
+    ],
+    "p": 7,
+    "success": 2
+  },
+  "example3only": {
+    "r": 2,
+    "m": 5,
+    "M2": 0,
+    "M3": 3,
+    "internal2": 0,
+    "internal3": 0,
+    "mixed2": 0,
+    "mixed3": 3,
+    "oldBound": 11,
+    "newBound": 8,
+    "literal": 8,
+    "counts": [
+      [
+        true,
+        2,
+        true,
+        2,
+        2
+      ],
+      [
+        false,
+        3,
+        false,
+        2,
+        3
+      ],
+      [
+        false,
+        3,
+        false,
+        2,
+        3
+      ],
+      [
+        false,
+        3,
+        false,
+        2,
+        3
+      ]
+    ],
+    "a": [
+      10,
+      3,
+      5,
+      11,
+      12,
+      4,
+      7
+    ],
+    "p": 13,
+    "success": 2
+  }
+}
