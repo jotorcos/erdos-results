@@ -1,0 +1,5 @@
+node windows.js (equivalent ESM V8 checks, console.log replaced by text in hosted runtime; literal signed examples separately checked)
+{"N":333312,"counts":[230612,236861,251611],"strict":[6249,14750]}
+{"N":337312,"counts":[233563,239812,254562],"strict":[6249,14750]}
+{"N":6000,"counts":[2898,3007,3454],"strict":[109,447],"mutations":1000}
+[{"A":[1,2,5,7],"F":[3,7,8,13],"pos":[2,5,1,4,16],"w":[2,7,1,5],"path":[{"l":0,"m":2,"r":4,"x":true,"y":false,"w":[5,7,2,1]}],"signed":[-5,-7,-2,-1,2,5,1,4,16],"prefix":[-5,-12,-14,-15,-13,-8,-7,-3,13]},{"A":[1,3,4,7],"F":[5,7,8,11],"pos":[4,3,1,2,16],"w":[3,7,4,1],"path":[{"l":0,"m":1,"b":3,"r":4,"rev":false,"w":[3,7,4,1]}],"signed":[-3,-7,-4,-1,4,3,1,2,16],"prefix":[-3,-10,-14,-15,-11,-8,-7,-5,11]}]
