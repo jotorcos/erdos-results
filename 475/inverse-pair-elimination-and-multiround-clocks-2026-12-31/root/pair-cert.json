@@ -1,0 +1,59 @@
+{
+  "stats": {
+    "draws": 24628,
+    "proper": 14225,
+    "direct": 14212,
+    "swap": 12,
+    "certified": 1,
+    "incompatible": 3451,
+    "restricted": 3020,
+    "strict": 431
+  },
+  "fixtures": {
+    "certificate": {
+      "p": 13,
+      "a": 10,
+      "R": [
+        12,
+        11,
+        9,
+        8,
+        7,
+        1,
+        6,
+        5,
+        4,
+        2
+      ],
+      "c": {
+        "restricted": [
+          3,
+          36
+        ],
+        "unrestricted": [
+          3,
+          36
+        ]
+      }
+    },
+    "strict": {
+      "p": 19,
+      "a": 3,
+      "R": [
+        17,
+        4,
+        13,
+        8,
+        5,
+        10
+      ],
+      "c": {
+        "restricted": null,
+        "unrestricted": [
+          17,
+          42
+        ]
+      }
+    }
+  }
+}

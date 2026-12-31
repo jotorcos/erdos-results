@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "cases": 150,
+    "orig": 6764,
+    "kept": 230,
+    "maxKept": 3,
+    "strict": 150,
+    "words": 31088,
+    "pairchecks": 1347200
+  },
+  "large": [
+    {
+      "q": 31,
+      "n": 30,
+      "models": 145,
+      "kept": 4,
+      "pairs": 9106
+    },
+    {
+      "q": 61,
+      "n": 60,
+      "models": 180,
+      "kept": 5,
+      "pairs": 40576
+    },
+    {
+      "q": 101,
+      "n": 100,
+      "models": 206,
+      "kept": 7,
+      "pairs": 117536
+    }
+  ]
+}

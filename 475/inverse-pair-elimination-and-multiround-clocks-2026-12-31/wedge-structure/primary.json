@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "draws": 9168,
+    "pairedPairs": 159924,
+    "profileClasses": 36310,
+    "cliques": 96394,
+    "zsf": 95176,
+    "dissociation": 95176,
+    "properSubsets": 587918,
+    "properPresent": 14844,
+    "properInverseInside": 14844,
+    "closed": 4919,
+    "maxClique": 8,
+    "maxClosed": 2,
+    "threeOrMore": 61600,
+    "allPairSumsPresent": 0
+  },
+  "fixtures": {
+    "present": {
+      "p": 13,
+      "A": [
+        4,
+        9,
+        3,
+        10,
+        2,
+        11
+      ],
+      "clique": [
+        9,
+        3,
+        2
+      ],
+      "subset": [
+        9,
+        2
+      ],
+      "sum": 11
+    }
+  }
+}

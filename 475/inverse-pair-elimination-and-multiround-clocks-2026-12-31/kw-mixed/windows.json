@@ -1,0 +1,7 @@
+{
+  "tests": 5000,
+  "runs": 42609,
+  "windows": 66982,
+  "sharpMaxSlack": 19,
+  "strictToOld": 1610
+}

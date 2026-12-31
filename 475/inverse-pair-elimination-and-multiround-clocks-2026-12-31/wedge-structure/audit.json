@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "inputs": 728,
+    "pairTests": 20688,
+    "ternaryStates": 34858752,
+    "profileChecks": 2704,
+    "twins": 640,
+    "cliques": 554,
+    "properChecks": 360,
+    "present": 52,
+    "zeroResidualAtoms": 114,
+    "nonneighbor": 228
+  },
+  "fixtures": {
+    "nonadjacent": {
+      "p": 13,
+      "A": [
+        2,
+        9,
+        4,
+        7,
+        1,
+        12,
+        6,
+        11
+      ],
+      "clique": [
+        2,
+        4
+      ],
+      "sum": 6,
+      "atom": [
+        7,
+        6
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "stats": {
+    "sets": 2880,
+    "pairs": 3172,
+    "compatible": 1891,
+    "cycles": 75394,
+    "initialInsertion": 75359,
+    "antipodal": 35,
+    "swaps": 210,
+    "blockedSwaps": 0,
+    "lifted": 75394
+  },
+  "examples": {
+    "trap": {
+      "A": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "d": 4,
+      "original": [
+        2,
+        3,
+        9,
+        10,
+        7,
+        5
+      ],
+      "swapped": [
+        5,
+        3,
+        9,
+        10,
+        7,
+        2
+      ],
+      "lift": [
+        8,
+        5,
+        4,
+        3,
+        9,
+        10,
+        7,
+        2
+      ]
+    }
+  }
+}

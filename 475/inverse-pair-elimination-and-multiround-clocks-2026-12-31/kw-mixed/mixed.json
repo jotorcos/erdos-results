@@ -1,0 +1,14 @@
+{
+  "draws": 320,
+  "eligible": 146,
+  "mixedEvents": 1920,
+  "positiveEvents": 633,
+  "tableAssignments": 5406720,
+  "conditionalChecks": 2336,
+  "localRejects": 42,
+  "completed": 146,
+  "reserveCompleted": 146,
+  "fullLiteral": 146,
+  "firstResHits": 0,
+  "allLocalIntervals": 54896
+}

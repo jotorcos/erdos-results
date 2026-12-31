@@ -1,0 +1,58 @@
+{
+  "stats": {
+    "cases": 1291,
+    "yes": 799,
+    "neg": 492,
+    "widthDown": 535,
+    "optionsDown": 0,
+    "statesDown": 444,
+    "oldWidthSum": 8811,
+    "newWidthSum": 5589,
+    "oldStates": 258994,
+    "newStates": 92395,
+    "oldOptions": 132431,
+    "newOptions": 132431,
+    "maxOld": 58,
+    "maxNew": 36,
+    "strictLarge": 141,
+    "oracleWords": 122896
+  },
+  "best": {
+    "q": 53,
+    "U": [
+      49,
+      24,
+      18,
+      5,
+      22,
+      44,
+      1
+    ],
+    "A": [
+      46,
+      16,
+      38,
+      8,
+      4,
+      1,
+      12,
+      20,
+      14
+    ],
+    "D": 3,
+    "K": 3,
+    "old": 54,
+    "new": 19,
+    "W": [
+      49,
+      12,
+      20,
+      24,
+      44,
+      5,
+      51,
+      36,
+      37
+    ]
+  }
+}

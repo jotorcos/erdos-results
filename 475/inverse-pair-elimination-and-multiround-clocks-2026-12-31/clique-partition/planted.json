@@ -1,0 +1,35 @@
+{
+  "s": {
+    "draws": 40000,
+    "valid": 9037,
+    "compatible": 5428,
+    "traps": 0,
+    "swap": 5428,
+    "double": 5428,
+    "blocked": 865
+  },
+  "examples": {
+    "compatible": {
+      "p": 17,
+      "d": 13,
+      "W": [
+        0,
+        15,
+        16,
+        13,
+        2,
+        12
+      ],
+      "R": [
+        15,
+        1,
+        14,
+        6,
+        10,
+        5
+      ],
+      "sw": true,
+      "ds": true
+    }
+  }
+}

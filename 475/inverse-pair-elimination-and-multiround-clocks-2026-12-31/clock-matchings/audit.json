@@ -1,0 +1,8 @@
+{
+  "cases": 125,
+  "words": 3236,
+  "pairs": 62228,
+  "literalValid": 1237,
+  "formulaValid": 1237,
+  "coverage": 59434
+}

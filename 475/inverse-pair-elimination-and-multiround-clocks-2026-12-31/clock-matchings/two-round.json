@@ -1,0 +1,61 @@
+{
+  "stats": {
+    "cases": 468,
+    "tests": 124754,
+    "models": 18436,
+    "maxModels": 78,
+    "demands": 107190,
+    "sat": 459,
+    "brute": 468,
+    "strict": 14,
+    "nodes": 2790,
+    "independentPrefixes": 909552
+  },
+  "fixture": {
+    "q": 7,
+    "a": [
+      1,
+      3,
+      2,
+      5,
+      4,
+      6
+    ],
+    "w": [
+      1,
+      3,
+      2,
+      6,
+      5,
+      4
+    ],
+    "models": 32,
+    "clauses": 18
+  },
+  "large": [
+    {
+      "q": 31,
+      "n": 30,
+      "models": 145,
+      "pairs": 9106,
+      "demands": 8882,
+      "clauses": 254
+    },
+    {
+      "q": 61,
+      "n": 60,
+      "models": 180,
+      "pairs": 40576,
+      "demands": 40112,
+      "clauses": 710
+    },
+    {
+      "q": 101,
+      "n": 100,
+      "models": 206,
+      "pairs": 117536,
+      "demands": 116752,
+      "clauses": 1168
+    }
+  ]
+}
