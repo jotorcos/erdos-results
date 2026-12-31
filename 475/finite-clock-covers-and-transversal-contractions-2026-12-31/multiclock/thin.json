@@ -1,0 +1,18 @@
+{
+  "draws": 1880,
+  "models": 11808,
+  "subsetChecks": 898832,
+  "nonzero": 864433,
+  "zero": 34399,
+  "floorCeil": 898832,
+  "tiedTransitions": 822,
+  "arbitrary": 557,
+  "composite": 750,
+  "maxModels": 13,
+  "naiveTieFailures": 2946,
+  "naivePrimeFailure": null,
+  "naiveCoverageFailures": 12,
+  "thinTests": 893444,
+  "thinModels": 6226,
+  "thinCases": 1839
+}

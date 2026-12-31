@@ -1,0 +1,11 @@
+{
+  "draws": 498,
+  "cliques": 12564,
+  "nonZSF": 3415,
+  "transversals": 8902,
+  "properCycles": 16352,
+  "subsetUnblocked": 4332,
+  "separatorCycles": 16307,
+  "separatorGreedy": 44517,
+  "transversalNoFree": 27
+}

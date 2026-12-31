@@ -1,0 +1,15 @@
+{
+  "draws": 854,
+  "eligible": 406,
+  "certified": 298,
+  "chains": 39932,
+  "properCycles": 5744,
+  "greedyChoices": 20280,
+  "strictVsPair": 1,
+  "bidirCertified": 362,
+  "strictBi": 64,
+  "bidirCycles": 13620,
+  "bidirChoices": 31272,
+  "negative": 108,
+  "negativeActuallyExpandable": 85
+}

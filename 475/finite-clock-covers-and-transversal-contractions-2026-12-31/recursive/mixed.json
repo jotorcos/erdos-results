@@ -1,0 +1,68 @@
+[
+  {
+    "p": 13,
+    "draws": 300,
+    "tests": 46984,
+    "eligible": 246,
+    "wideEligible": 45,
+    "wideYes": 43,
+    "yes": 127,
+    "maxRuns": 128,
+    "cap": 54
+  },
+  {
+    "p": 17,
+    "draws": 353,
+    "tests": 31832,
+    "eligible": 281,
+    "wideEligible": 60,
+    "wideYes": 57,
+    "yes": 187,
+    "maxRuns": 256,
+    "cap": 72
+  },
+  {
+    "p": 19,
+    "draws": 390,
+    "tests": 36128,
+    "eligible": 317,
+    "wideEligible": 78,
+    "wideYes": 77,
+    "yes": 218,
+    "maxRuns": 256,
+    "cap": 73
+  },
+  {
+    "p": 23,
+    "draws": 435,
+    "tests": 47464,
+    "eligible": 351,
+    "wideEligible": 88,
+    "wideYes": 88,
+    "yes": 245,
+    "maxRuns": 50,
+    "cap": 84
+  },
+  {
+    "p": 31,
+    "draws": 506,
+    "tests": 51896,
+    "eligible": 399,
+    "wideEligible": 126,
+    "wideYes": 125,
+    "yes": 308,
+    "maxRuns": 98,
+    "cap": 107
+  },
+  {
+    "p": 53,
+    "draws": 600,
+    "tests": 87392,
+    "eligible": 507,
+    "wideEligible": 193,
+    "wideYes": 193,
+    "yes": 440,
+    "maxRuns": 82,
+    "cap": 93
+  }
+]

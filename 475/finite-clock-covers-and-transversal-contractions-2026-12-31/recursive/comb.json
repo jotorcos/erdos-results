@@ -1,0 +1,50 @@
+[
+  {
+    "p": 13,
+    "draws": 300,
+    "tests": 81032,
+    "yes": 169,
+    "maxStates": 651,
+    "wideYes": 147
+  },
+  {
+    "p": 17,
+    "draws": 353,
+    "tests": 67480,
+    "yes": 248,
+    "maxStates": 584,
+    "wideYes": 211
+  },
+  {
+    "p": 19,
+    "draws": 390,
+    "tests": 69088,
+    "yes": 277,
+    "maxStates": 529,
+    "wideYes": 238
+  },
+  {
+    "p": 23,
+    "draws": 435,
+    "tests": 93864,
+    "yes": 347,
+    "maxStates": 486,
+    "wideYes": 282
+  },
+  {
+    "p": 31,
+    "draws": 506,
+    "tests": 119160,
+    "yes": 419,
+    "maxStates": 426,
+    "wideYes": 349
+  },
+  {
+    "p": 53,
+    "draws": 600,
+    "tests": 154464,
+    "yes": 549,
+    "maxStates": 297,
+    "wideYes": 422
+  }
+]

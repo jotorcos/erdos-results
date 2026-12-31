@@ -1,0 +1,491 @@
+[
+  {
+    "p": 13,
+    "validDraws": 1020,
+    "cliques": 222,
+    "eligible": 0,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 0,
+    "blocked": 0,
+    "choices": 0,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null
+  },
+  {
+    "p": 17,
+    "validDraws": 1140,
+    "cliques": 300,
+    "eligible": 0,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 0,
+    "blocked": 0,
+    "choices": 0,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null
+  },
+  {
+    "p": 19,
+    "validDraws": 1252,
+    "cliques": 344,
+    "eligible": 16,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 8,
+    "blocked": 0,
+    "choices": 56,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null,
+    "robust3": 8,
+    "robust4": 8,
+    "cycle3": 8,
+    "cycle4": 8,
+    "fixture3": {
+      "A": [
+        16,
+        3,
+        13,
+        7,
+        6,
+        12,
+        11,
+        8
+      ],
+      "Q": [
+        3,
+        13,
+        7,
+        6,
+        12,
+        11,
+        8
+      ],
+      "atoms": [
+        [
+          13,
+          6
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "anchors": [
+        13,
+        12,
+        8
+      ],
+      "w": [
+        3,
+        16
+      ],
+      "expanded": [
+        13,
+        12,
+        6,
+        11,
+        7,
+        3,
+        8,
+        16
+      ],
+      "robust": true
+    },
+    "fixture4": {
+      "A": [
+        16,
+        3,
+        13,
+        7,
+        6,
+        12,
+        11,
+        8
+      ],
+      "Q": [
+        3,
+        13,
+        7,
+        6,
+        12,
+        11,
+        8
+      ],
+      "atoms": [
+        [
+          13,
+          6
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "anchors": [
+        13,
+        7,
+        12,
+        11
+      ],
+      "w": [
+        3,
+        16
+      ],
+      "expanded": [
+        13,
+        7,
+        6,
+        3,
+        8,
+        12,
+        11,
+        16
+      ],
+      "robust": true
+    }
+  },
+  {
+    "p": 23,
+    "validDraws": 1488,
+    "cliques": 489,
+    "eligible": 32,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 16,
+    "blocked": 0,
+    "choices": 112,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null,
+    "robust3": 16,
+    "robust4": 16,
+    "cycle3": 16,
+    "cycle4": 16,
+    "fixture3": {
+      "A": [
+        17,
+        13,
+        21,
+        20,
+        6,
+        3,
+        2,
+        10
+      ],
+      "Q": [
+        13,
+        21,
+        20,
+        6,
+        3,
+        2,
+        10
+      ],
+      "atoms": [
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "anchors": [
+        20,
+        13,
+        2
+      ],
+      "w": [
+        6,
+        17
+      ],
+      "expanded": [
+        20,
+        13,
+        6,
+        21,
+        10,
+        3,
+        2,
+        17
+      ],
+      "robust": true
+    },
+    "fixture4": {
+      "A": [
+        17,
+        13,
+        21,
+        20,
+        6,
+        3,
+        2,
+        10
+      ],
+      "Q": [
+        13,
+        21,
+        20,
+        6,
+        3,
+        2,
+        10
+      ],
+      "atoms": [
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "anchors": [
+        3,
+        21,
+        20,
+        13
+      ],
+      "w": [
+        6,
+        17
+      ],
+      "expanded": [
+        3,
+        21,
+        10,
+        6,
+        2,
+        20,
+        13,
+        17
+      ],
+      "robust": true
+    }
+  },
+  {
+    "p": 31,
+    "validDraws": 1724,
+    "cliques": 405,
+    "eligible": 0,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 0,
+    "blocked": 0,
+    "choices": 0,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null
+  },
+  {
+    "p": 53,
+    "validDraws": 1992,
+    "cliques": 872,
+    "eligible": 0,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 0,
+    "blocked": 0,
+    "choices": 0,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null
+  },
+  {
+    "p": 101,
+    "validDraws": 2212,
+    "cliques": 1392,
+    "eligible": 40,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 20,
+    "blocked": 0,
+    "choices": 192,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null,
+    "robust3": 20,
+    "robust4": 20,
+    "cycle3": 20,
+    "cycle4": 20,
+    "fixture3": {
+      "A": [
+        44,
+        30,
+        9,
+        92,
+        100,
+        7,
+        65,
+        61,
+        57,
+        40
+      ],
+      "Q": [
+        30,
+        9,
+        92,
+        100,
+        7,
+        65,
+        61,
+        57,
+        40
+      ],
+      "atoms": [
+        [
+          9,
+          92
+        ],
+        [
+          30,
+          100,
+          7,
+          65
+        ],
+        [
+          61,
+          40
+        ]
+      ],
+      "anchors": [
+        40,
+        9,
+        100
+      ],
+      "w": [
+        57,
+        44
+      ],
+      "expanded": [
+        40,
+        9,
+        30,
+        7,
+        61,
+        57,
+        92,
+        65,
+        100,
+        44
+      ],
+      "robust": true
+    },
+    "fixture4": {
+      "A": [
+        44,
+        30,
+        9,
+        92,
+        100,
+        7,
+        65,
+        61,
+        57,
+        40
+      ],
+      "Q": [
+        30,
+        9,
+        92,
+        100,
+        7,
+        65,
+        61,
+        57,
+        40
+      ],
+      "atoms": [
+        [
+          9,
+          92
+        ],
+        [
+          30,
+          100,
+          7,
+          65
+        ],
+        [
+          61,
+          40
+        ]
+      ],
+      "anchors": [
+        40,
+        7,
+        9,
+        100
+      ],
+      "w": [
+        57,
+        44
+      ],
+      "expanded": [
+        40,
+        7,
+        57,
+        92,
+        61,
+        30,
+        65,
+        9,
+        100,
+        44
+      ],
+      "robust": true
+    }
+  },
+  {
+    "p": 251,
+    "validDraws": 2317,
+    "cliques": 1269,
+    "eligible": 0,
+    "robust": 0,
+    "zeroAnchor": 0,
+    "oneAnchor": 0,
+    "cycleOnly": 0,
+    "noPair": 0,
+    "blocked": 0,
+    "choices": 0,
+    "fixture0": null,
+    "fixture1": null,
+    "negative": null
+  }
+]

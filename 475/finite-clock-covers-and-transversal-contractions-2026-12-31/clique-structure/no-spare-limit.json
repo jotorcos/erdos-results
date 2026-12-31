@@ -1,0 +1,12 @@
+{
+  "draws": 123,
+  "cliques": 1311,
+  "minimalTransversals": 4528,
+  "eligible": 27,
+  "cycles": 67,
+  "expanded": 36288,
+  "detours": 0,
+  "negativeNonCliques": 10994,
+  "nonCliqueUncolourable": 0,
+  "bad": 7280
+}

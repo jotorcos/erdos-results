@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "p": 11,
+      "draws": 313,
+      "orientations": 37240,
+      "proper": 880,
+      "treeYes": 149,
+      "twoSat": 50,
+      "twoSatYes": 34,
+      "strict": 0,
+      "unconditionalNodes": 128
+    },
+    {
+      "p": 13,
+      "draws": 260,
+      "orientations": 14736,
+      "proper": 1582,
+      "treeYes": 179,
+      "twoSat": 48,
+      "twoSatYes": 34,
+      "strict": 0,
+      "unconditionalNodes": 77
+    },
+    {
+      "p": 17,
+      "draws": 334,
+      "orientations": 37312,
+      "proper": 3472,
+      "treeYes": 236,
+      "twoSat": 58,
+      "twoSatYes": 52,
+      "strict": 0,
+      "unconditionalNodes": 91
+    },
+    {
+      "p": 19,
+      "draws": 417,
+      "orientations": 47160,
+      "proper": 5744,
+      "treeYes": 318,
+      "twoSat": 93,
+      "twoSatYes": 73,
+      "strict": 0,
+      "unconditionalNodes": 97
+    },
+    {
+      "p": 23,
+      "draws": 466,
+      "orientations": 60128,
+      "proper": 10146,
+      "treeYes": 366,
+      "twoSat": 108,
+      "twoSatYes": 94,
+      "strict": 0,
+      "unconditionalNodes": 96
+    },
+    {
+      "p": 31,
+      "draws": 519,
+      "orientations": 62456,
+      "proper": 18988,
+      "treeYes": 441,
+      "twoSat": 145,
+      "twoSatYes": 125,
+      "strict": 0,
+      "unconditionalNodes": 76
+    },
+    {
+      "p": 53,
+      "draws": 576,
+      "orientations": 77112,
+      "proper": 38338,
+      "treeYes": 526,
+      "twoSat": 192,
+      "twoSatYes": 181,
+      "strict": 0,
+      "unconditionalNodes": 48
+    }
+  ],
+  "fixture": null
+}

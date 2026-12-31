@@ -1,0 +1,121 @@
+{
+  "rows": [
+    {
+      "q": 7,
+      "draws": 84,
+      "numeric": 71,
+      "yes": 69,
+      "no": 15,
+      "positive": 13,
+      "strict": 0,
+      "loopShape": 0
+    },
+    {
+      "q": 9,
+      "draws": 73,
+      "numeric": 362,
+      "yes": 46,
+      "no": 27,
+      "positive": 3,
+      "strict": 11,
+      "loopShape": 1
+    },
+    {
+      "q": 11,
+      "draws": 67,
+      "numeric": 240,
+      "yes": 40,
+      "no": 27,
+      "positive": 9,
+      "strict": 6,
+      "loopShape": 1
+    },
+    {
+      "q": 13,
+      "draws": 68,
+      "numeric": 98,
+      "yes": 26,
+      "no": 42,
+      "positive": 9,
+      "strict": 4,
+      "loopShape": 0
+    },
+    {
+      "q": 17,
+      "draws": 89,
+      "numeric": 29,
+      "yes": 29,
+      "no": 60,
+      "positive": 20,
+      "strict": 8,
+      "loopShape": 0
+    }
+  ],
+  "fixture": {
+    "q": 9,
+    "U": [
+      0,
+      6,
+      8,
+      5,
+      3
+    ],
+    "B": [
+      6,
+      2,
+      6,
+      7,
+      6
+    ],
+    "A": [
+      4,
+      5,
+      8,
+      6,
+      1,
+      3,
+      2,
+      7
+    ],
+    "ans": {
+      "W": [
+        0,
+        1,
+        6,
+        8,
+        7,
+        2,
+        5,
+        3
+      ],
+      "V": [
+        6,
+        6
+      ],
+      "C": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          8,
+          3
+        ]
+      ],
+      "E": [
+        0,
+        2
+      ],
+      "H": [
+        [
+          1
+        ],
+        [
+          7,
+          2
+        ]
+      ]
+    }
+  }
+}

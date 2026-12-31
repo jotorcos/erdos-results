@@ -1,0 +1,230 @@
+[
+  {
+    "p": 13,
+    "draws": 349,
+    "cliques": 943,
+    "coloured": 943,
+    "expanded": 584,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 336,
+    "twoCommon": 506,
+    "direct": 78
+  },
+  {
+    "p": 17,
+    "draws": 385,
+    "cliques": 1747,
+    "coloured": 1747,
+    "expanded": 1230,
+    "detours": 0,
+    "noTwoHit": 8,
+    "fixture": {
+      "A": [
+        9,
+        13,
+        2,
+        8,
+        4,
+        1,
+        15,
+        16
+      ],
+      "Q": [
+        13,
+        2,
+        8,
+        4,
+        1,
+        15,
+        16
+      ],
+      "atoms": [
+        [
+          13,
+          4
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          16
+        ]
+      ],
+      "compressed": [
+        8,
+        9
+      ],
+      "expanded": [
+        4,
+        15,
+        16,
+        8,
+        13,
+        2,
+        1,
+        9
+      ],
+      "separator": 8
+    },
+    "oneSpare": 548,
+    "twoCommon": 1078,
+    "direct": 152
+  },
+  {
+    "p": 19,
+    "draws": 420,
+    "cliques": 1931,
+    "coloured": 1931,
+    "expanded": 1428,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 667,
+    "twoCommon": 1238,
+    "direct": 190
+  },
+  {
+    "p": 23,
+    "draws": 490,
+    "cliques": 2448,
+    "coloured": 2448,
+    "expanded": 1796,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 737,
+    "twoCommon": 1659,
+    "direct": 137
+  },
+  {
+    "p": 31,
+    "draws": 574,
+    "cliques": 3085,
+    "coloured": 3085,
+    "expanded": 2282,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 957,
+    "twoCommon": 2169,
+    "direct": 113
+  },
+  {
+    "p": 53,
+    "draws": 392,
+    "cliques": 3790,
+    "coloured": 3790,
+    "expanded": 3031,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 1012,
+    "twoCommon": 2886,
+    "direct": 145
+  },
+  {
+    "p": 101,
+    "draws": 288,
+    "cliques": 3742,
+    "coloured": 3742,
+    "expanded": 3040,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 879,
+    "twoCommon": 2967,
+    "direct": 73
+  },
+  {
+    "p": 251,
+    "draws": 148,
+    "cliques": 3407,
+    "coloured": 3407,
+    "expanded": 3006,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 775,
+    "twoCommon": 2910,
+    "direct": 96
+  },
+  {
+    "p": 1009,
+    "draws": 91,
+    "cliques": 3185,
+    "coloured": 3185,
+    "expanded": 3023,
+    "detours": 0,
+    "noTwoHit": 0,
+    "fixture": null,
+    "oneSpare": 351,
+    "twoCommon": 3013,
+    "direct": 10
+  },
+  {
+    "p": 1000003,
+    "draws": 300,
+    "cliques": 300,
+    "coloured": 300,
+    "expanded": 300,
+    "detours": 0,
+    "noTwoHit": 300,
+    "fixture": {
+      "A": [
+        930425,
+        69578,
+        791269,
+        208734,
+        373801,
+        626202,
+        121400,
+        878603
+      ],
+      "Q": [
+        930425,
+        69578,
+        791269,
+        208734,
+        373801,
+        626202,
+        121400
+      ],
+      "atoms": [
+        [
+          930425,
+          69578
+        ],
+        [
+          791269,
+          208734
+        ],
+        [
+          373801,
+          626202
+        ]
+      ],
+      "compressed": [
+        121400,
+        878603
+      ],
+      "expanded": [
+        69578,
+        208734,
+        626202,
+        121400,
+        791269,
+        373801,
+        930425,
+        878603
+      ],
+      "separator": 121400
+    },
+    "oneSpare": 300,
+    "twoCommon": 0,
+    "direct": 300
+  }
+]

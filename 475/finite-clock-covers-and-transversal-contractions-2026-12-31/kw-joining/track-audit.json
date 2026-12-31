@@ -1,0 +1,10 @@
+{
+  "ordinary": 900,
+  "bridges": 892,
+  "opposite": 100,
+  "windows": 43689,
+  "translations": 16728925,
+  "pairChecks": 8942,
+  "maxHits": 3,
+  "maxWraps": 6
+}

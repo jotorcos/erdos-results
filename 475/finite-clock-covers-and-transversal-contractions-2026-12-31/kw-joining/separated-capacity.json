@@ -1,0 +1,11 @@
+{
+  "cases": 18,
+  "labels": 43238,
+  "greedyChoices": 43162,
+  "bridgePairs": 38,
+  "remaining": 0,
+  "maxRemaining": 0,
+  "maxD": 147,
+  "weak": 18,
+  "wraps": 2
+}

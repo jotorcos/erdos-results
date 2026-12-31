@@ -1,0 +1,93 @@
+[
+  {
+    "p": 101,
+    "cases": 500,
+    "labels": 12163,
+    "vertices": 11490,
+    "checks": 13265,
+    "stalls": 450,
+    "weak": 318,
+    "remMax": 6,
+    "strictRemaining": 182,
+    "maxRatio": 0.6666666666666666,
+    "guaranteed": 0
+  },
+  {
+    "p": 211,
+    "cases": 500,
+    "labels": 22559,
+    "vertices": 21676,
+    "checks": 23982,
+    "stalls": 585,
+    "weak": 270,
+    "remMax": 8,
+    "strictRemaining": 230,
+    "maxRatio": 0.6666666666666666,
+    "guaranteed": 0
+  },
+  {
+    "p": 509,
+    "cases": 500,
+    "labels": 51190,
+    "vertices": 50219,
+    "checks": 52828,
+    "stalls": 634,
+    "weak": 249,
+    "remMax": 10,
+    "strictRemaining": 251,
+    "maxRatio": 0.4,
+    "guaranteed": 0
+  },
+  {
+    "p": 1009,
+    "cases": 500,
+    "labels": 92749,
+    "vertices": 91654,
+    "checks": 94692,
+    "stalls": 732,
+    "weak": 225,
+    "remMax": 13,
+    "strictRemaining": 275,
+    "maxRatio": 0.6666666666666666,
+    "guaranteed": 0
+  },
+  {
+    "p": 5003,
+    "cases": 500,
+    "labels": 117200,
+    "vertices": 116518,
+    "checks": 118271,
+    "stalls": 417,
+    "weak": 303,
+    "remMax": 8,
+    "strictRemaining": 197,
+    "maxRatio": 0.42857142857142855,
+    "guaranteed": 0
+  },
+  {
+    "p": 10000,
+    "cases": 500,
+    "labels": 116567,
+    "vertices": 115867,
+    "checks": 117754,
+    "stalls": 471,
+    "weak": 313,
+    "remMax": 6,
+    "strictRemaining": 187,
+    "maxRatio": 0.5555555555555556,
+    "guaranteed": 0
+  },
+  {
+    "p": 50021,
+    "cases": 500,
+    "labels": 119087,
+    "vertices": 118393,
+    "checks": 120179,
+    "stalls": 438,
+    "weak": 302,
+    "remMax": 7,
+    "strictRemaining": 198,
+    "maxRatio": 0.5555555555555556,
+    "guaranteed": 0
+  }
+]

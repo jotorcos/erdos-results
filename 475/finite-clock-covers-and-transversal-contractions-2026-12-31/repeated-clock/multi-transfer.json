@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "p": 5,
+      "q": 7,
+      "draws": 25,
+      "numeric": 25,
+      "yes": 25,
+      "no": 0,
+      "strict": 0
+    },
+    {
+      "p": 5,
+      "q": 9,
+      "draws": 0,
+      "numeric": 0,
+      "yes": 0,
+      "no": 0,
+      "strict": 0
+    },
+    {
+      "p": 5,
+      "q": 11,
+      "draws": 0,
+      "numeric": 0,
+      "yes": 0,
+      "no": 0,
+      "strict": 0
+    },
+    {
+      "p": 7,
+      "q": 9,
+      "draws": 23,
+      "numeric": 30,
+      "yes": 20,
+      "no": 3,
+      "strict": 3
+    },
+    {
+      "p": 7,
+      "q": 11,
+      "draws": 2,
+      "numeric": 1,
+      "yes": 1,
+      "no": 1,
+      "strict": 0
+    },
+    {
+      "p": 7,
+      "q": 13,
+      "draws": 0,
+      "numeric": 0,
+      "yes": 0,
+      "no": 0,
+      "strict": 0
+    },
+    {
+      "p": 11,
+      "q": 13,
+      "draws": 29,
+      "numeric": 11,
+      "yes": 11,
+      "no": 18,
+      "strict": 2
+    },
+    {
+      "p": 11,
+      "q": 15,
+      "draws": 21,
+      "numeric": 11,
+      "yes": 11,
+      "no": 10,
+      "strict": 2
+    },
+    {
+      "p": 11,
+      "q": 17,
+      "draws": 9,
+      "numeric": 4,
+      "yes": 4,
+      "no": 5,
+      "strict": 0
+    },
+    {
+      "p": 13,
+      "q": 15,
+      "draws": 48,
+      "numeric": 26,
+      "yes": 26,
+      "no": 22,
+      "strict": 5
+    },
+    {
+      "p": 13,
+      "q": 17,
+      "draws": 24,
+      "numeric": 9,
+      "yes": 9,
+      "no": 15,
+      "strict": 2
+    },
+    {
+      "p": 13,
+      "q": 19,
+      "draws": 13,
+      "numeric": 6,
+      "yes": 6,
+      "no": 7,
+      "strict": 0
+    }
+  ],
+  "strict": null
+}

@@ -1,0 +1,14 @@
+{
+  "draws": 854,
+  "eligible": 262,
+  "certified": 227,
+  "chains": 11112,
+  "properCycles": 2584,
+  "greedyChoices": 2906,
+  "strictVsPair": 0,
+  "negative": 35,
+  "negativeActuallyExpandable": 0,
+  "endpointCases": 251,
+  "viablePairs": 2028,
+  "nonCliqueCertified": 169
+}

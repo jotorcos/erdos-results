@@ -1,0 +1,202 @@
+[
+  {
+    "n": 4,
+    "q": 19,
+    "A": [
+      5,
+      15,
+      6,
+      12
+    ],
+    "properNonzeroSubsets": 14,
+    "provedLower": 1,
+    "strongBothLower": 2,
+    "explicitSharpMasks": [
+      3
+    ],
+    "modelsExhausted": 6,
+    "greedyUpper": 1,
+    "witnessMasks": [
+      3
+    ],
+    "exactMinimumThrough3": 1,
+    "exactWitness": [
+      3
+    ],
+    "lastSearchNodes": 1
+  },
+  {
+    "n": 6,
+    "q": 53,
+    "A": [
+      40,
+      14,
+      41,
+      15,
+      42,
+      7
+    ],
+    "properNonzeroSubsets": 62,
+    "provedLower": 2,
+    "strongBothLower": 3,
+    "explicitSharpMasks": [
+      7,
+      11
+    ],
+    "modelsExhausted": 20,
+    "greedyUpper": 2,
+    "witnessMasks": [
+      7,
+      11
+    ],
+    "exactMinimumThrough3": 2,
+    "exactWitness": [
+      7,
+      11
+    ],
+    "lastSearchNodes": 2
+  },
+  {
+    "n": 8,
+    "q": 101,
+    "A": [
+      76,
+      26,
+      77,
+      27,
+      78,
+      28,
+      79,
+      13
+    ],
+    "properNonzeroSubsets": 254,
+    "provedLower": 2,
+    "strongBothLower": 4,
+    "explicitSharpMasks": [
+      15,
+      51
+    ],
+    "modelsExhausted": 70,
+    "greedyUpper": 2,
+    "witnessMasks": [
+      15,
+      51
+    ],
+    "exactMinimumThrough3": 2,
+    "exactWitness": [
+      15,
+      51
+    ],
+    "lastSearchNodes": 10
+  },
+  {
+    "n": 10,
+    "q": 163,
+    "A": [
+      41,
+      123,
+      42,
+      124,
+      43,
+      125,
+      44,
+      126,
+      45,
+      102
+    ],
+    "properNonzeroSubsets": 1022,
+    "provedLower": 3,
+    "strongBothLower": 5,
+    "explicitSharpMasks": [
+      31,
+      115,
+      227
+    ],
+    "modelsExhausted": 252,
+    "greedyUpper": 3,
+    "witnessMasks": [
+      31,
+      103,
+      155
+    ],
+    "exactMinimumThrough3": 3,
+    "exactWitness": [
+      31,
+      47,
+      211
+    ],
+    "lastSearchNodes": 41
+  },
+  {
+    "n": 12,
+    "q": 251,
+    "A": [
+      63,
+      189,
+      64,
+      190,
+      65,
+      191,
+      66,
+      192,
+      67,
+      193,
+      68,
+      158
+    ],
+    "properNonzeroSubsets": 4094,
+    "provedLower": 3,
+    "strongBothLower": 6,
+    "explicitSharpMasks": [
+      63,
+      243,
+      963
+    ],
+    "modelsExhausted": 924,
+    "greedyUpper": 4,
+    "witnessMasks": [
+      63,
+      455,
+      504,
+      603
+    ],
+    "exactMinimumThrough3": 3,
+    "exactWitness": [
+      63,
+      207,
+      819
+    ],
+    "lastSearchNodes": 11148
+  },
+  {
+    "n": 16,
+    "q": 457,
+    "A": [
+      343,
+      115,
+      344,
+      116,
+      345,
+      117,
+      346,
+      118,
+      347,
+      119,
+      348,
+      120,
+      349,
+      121,
+      350,
+      58
+    ],
+    "properNonzeroSubsets": 65534,
+    "provedLower": 4,
+    "strongBothLower": 8,
+    "explicitSharpMasks": [
+      255,
+      1011,
+      4035,
+      16131
+    ]
+  }
+]

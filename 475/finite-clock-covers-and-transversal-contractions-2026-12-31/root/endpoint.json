@@ -1,0 +1,389 @@
+[
+  {
+    "p": 13,
+    "draws": 1281,
+    "blocks": 544,
+    "clique": 36,
+    "eligibleEndpoint": 382,
+    "certified": 299,
+    "strictNonClique": 263,
+    "literal": 299,
+    "fixture": {
+      "A": [
+        2,
+        12,
+        9,
+        4,
+        7,
+        5
+      ],
+      "Q": [
+        2,
+        12,
+        9,
+        4
+      ],
+      "R": [
+        7,
+        5
+      ],
+      "compressed": [
+        1,
+        7,
+        5
+      ],
+      "expanded": [
+        2,
+        9,
+        12,
+        4,
+        7,
+        5
+      ],
+      "anchors": [
+        2,
+        4
+      ],
+      "viableEdges": 6
+    }
+  },
+  {
+    "p": 17,
+    "draws": 1430,
+    "blocks": 655,
+    "clique": 58,
+    "eligibleEndpoint": 518,
+    "certified": 433,
+    "strictNonClique": 375,
+    "literal": 433,
+    "fixture": {
+      "A": [
+        5,
+        6,
+        9,
+        13,
+        2,
+        4,
+        14,
+        15
+      ],
+      "Q": [
+        5,
+        6,
+        9,
+        13,
+        2,
+        4
+      ],
+      "R": [
+        14,
+        15
+      ],
+      "compressed": [
+        5,
+        14,
+        15
+      ],
+      "expanded": [
+        6,
+        5,
+        9,
+        4,
+        2,
+        13,
+        14,
+        15
+      ],
+      "anchors": [
+        6,
+        13
+      ],
+      "viableEdges": 10
+    }
+  },
+  {
+    "p": 19,
+    "draws": 1595,
+    "blocks": 721,
+    "clique": 75,
+    "eligibleEndpoint": 555,
+    "certified": 475,
+    "strictNonClique": 400,
+    "literal": 475,
+    "fixture": {
+      "A": [
+        1,
+        18,
+        16,
+        10,
+        5,
+        3,
+        4
+      ],
+      "Q": [
+        1,
+        18,
+        16
+      ],
+      "R": [
+        10,
+        5,
+        3,
+        4
+      ],
+      "compressed": [
+        16,
+        10,
+        5,
+        3,
+        4
+      ],
+      "expanded": [
+        1,
+        16,
+        18,
+        10,
+        5,
+        3,
+        4
+      ],
+      "anchors": [
+        1,
+        18
+      ],
+      "viableEdges": 2
+    }
+  },
+  {
+    "p": 23,
+    "draws": 1813,
+    "blocks": 755,
+    "clique": 81,
+    "eligibleEndpoint": 596,
+    "certified": 532,
+    "strictNonClique": 451,
+    "literal": 532,
+    "fixture": {
+      "A": [
+        3,
+        14,
+        1,
+        9,
+        17,
+        12,
+        21,
+        15
+      ],
+      "Q": [
+        3,
+        14,
+        1,
+        9,
+        17,
+        12
+      ],
+      "R": [
+        21,
+        15
+      ],
+      "compressed": [
+        10,
+        21,
+        15
+      ],
+      "expanded": [
+        3,
+        1,
+        9,
+        17,
+        12,
+        14,
+        21,
+        15
+      ],
+      "anchors": [
+        3,
+        14
+      ],
+      "viableEdges": 16
+    }
+  },
+  {
+    "p": 31,
+    "draws": 2135,
+    "blocks": 808,
+    "clique": 95,
+    "eligibleEndpoint": 691,
+    "certified": 634,
+    "strictNonClique": 539,
+    "literal": 634,
+    "fixture": {
+      "A": [
+        5,
+        21,
+        10,
+        15,
+        12,
+        8,
+        3,
+        17,
+        19,
+        14
+      ],
+      "Q": [
+        5,
+        21,
+        10,
+        15,
+        12,
+        8
+      ],
+      "R": [
+        3,
+        17,
+        19,
+        14
+      ],
+      "compressed": [
+        9,
+        3,
+        17,
+        19,
+        14
+      ],
+      "expanded": [
+        5,
+        10,
+        15,
+        12,
+        8,
+        21,
+        3,
+        17,
+        19,
+        14
+      ],
+      "anchors": [
+        5,
+        21
+      ],
+      "viableEdges": 18
+    }
+  },
+  {
+    "p": 53,
+    "draws": 2481,
+    "blocks": 696,
+    "clique": 124,
+    "eligibleEndpoint": 655,
+    "certified": 620,
+    "strictNonClique": 496,
+    "literal": 620,
+    "fixture": {
+      "A": [
+        19,
+        47,
+        6,
+        46,
+        10,
+        14,
+        18,
+        52
+      ],
+      "Q": [
+        19,
+        47,
+        6,
+        46,
+        10,
+        14
+      ],
+      "R": [
+        18,
+        52
+      ],
+      "compressed": [
+        36,
+        18,
+        52
+      ],
+      "expanded": [
+        19,
+        6,
+        46,
+        10,
+        14,
+        47,
+        18,
+        52
+      ],
+      "anchors": [
+        19,
+        47
+      ],
+      "viableEdges": 18
+    }
+  },
+  {
+    "p": 101,
+    "draws": 2740,
+    "blocks": 498,
+    "clique": 153,
+    "eligibleEndpoint": 496,
+    "certified": 481,
+    "strictNonClique": 328,
+    "literal": 481,
+    "fixture": {
+      "A": [
+        61,
+        7,
+        14,
+        50,
+        26,
+        87,
+        74,
+        46,
+        59,
+        81
+      ],
+      "Q": [
+        61,
+        7,
+        14,
+        50,
+        26,
+        87
+      ],
+      "R": [
+        74,
+        46,
+        59,
+        81
+      ],
+      "compressed": [
+        43,
+        74,
+        46,
+        59,
+        81
+      ],
+      "expanded": [
+        61,
+        7,
+        50,
+        87,
+        26,
+        14,
+        74,
+        46,
+        59,
+        81
+      ],
+      "anchors": [
+        61,
+        14
+      ],
+      "viableEdges": 14
+    }
+  }
+]
