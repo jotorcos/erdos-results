@@ -1,0 +1,151 @@
+{
+  "out": [
+    {
+      "p": 13,
+      "n": 28,
+      "weighted": 23,
+      "exact": 28,
+      "strict": 5,
+      "states": 1159,
+      "pruned": 251,
+      "actualCycles": 320,
+      "negative": 0,
+      "conservative": 0
+    },
+    {
+      "p": 17,
+      "n": 56,
+      "weighted": 27,
+      "exact": 56,
+      "strict": 29,
+      "states": 4332,
+      "pruned": 1618,
+      "actualCycles": 1866,
+      "negative": 0,
+      "conservative": 0
+    },
+    {
+      "p": 19,
+      "n": 176,
+      "weighted": 97,
+      "exact": 148,
+      "strict": 51,
+      "states": 49131,
+      "pruned": 19132,
+      "actualCycles": 11358,
+      "negative": 8,
+      "conservative": 0
+    },
+    {
+      "p": 23,
+      "n": 341,
+      "weighted": 216,
+      "exact": 304,
+      "strict": 88,
+      "states": 129548,
+      "pruned": 46080,
+      "actualCycles": 15148,
+      "negative": 5,
+      "conservative": 0
+    },
+    {
+      "p": 29,
+      "n": 524,
+      "weighted": 378,
+      "exact": 499,
+      "strict": 121,
+      "states": 230492,
+      "pruned": 84236,
+      "actualCycles": 15028,
+      "negative": 2,
+      "conservative": 0
+    },
+    {
+      "p": 53,
+      "n": 1343,
+      "weighted": 1176,
+      "exact": 1338,
+      "strict": 162,
+      "states": 599012,
+      "pruned": 240330,
+      "actualCycles": 15192,
+      "negative": 0,
+      "conservative": 0
+    },
+    {
+      "p": 101,
+      "n": 2062,
+      "weighted": 2042,
+      "exact": 2061,
+      "strict": 19,
+      "states": 619256,
+      "pruned": 309603,
+      "actualCycles": 15256,
+      "negative": 0,
+      "conservative": 0
+    }
+  ],
+  "examples": {
+    "strict": {
+      "p": 13,
+      "Q": [
+        7,
+        10,
+        1,
+        4
+      ],
+      "R": [
+        11,
+        2,
+        8,
+        6,
+        3
+      ],
+      "o": {
+        "den": 24,
+        "basic": false,
+        "best": 34,
+        "adaptive": 32,
+        "crude": 40,
+        "chosen": [
+          0,
+          7,
+          16,
+          9,
+          20
+        ],
+        "t": 9,
+        "fullUniform": 34,
+        "choices": [
+          [
+            "uniform"
+          ],
+          [
+            "last",
+            2
+          ],
+          [
+            "both",
+            2,
+            1
+          ],
+          [
+            "both",
+            0,
+            1
+          ],
+          [
+            "both",
+            3,
+            2
+          ]
+        ]
+      },
+      "e": {
+        "safe": true,
+        "states": 198,
+        "pruned": 73
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "draws": 501,
+  "eligible": 2696,
+  "cycles": 15835,
+  "siblingChecks": 158203,
+  "choices": 58250,
+  "negativePairs": 8968
+}

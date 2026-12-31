@@ -1,0 +1,298 @@
+{
+  "out": [
+    {
+      "p": 13,
+      "eligible": 53,
+      "basic": 35,
+      "chainStrict": 5,
+      "conditioned": 0,
+      "adaptive": 7,
+      "exactAudit": 53,
+      "auditCycles": 708,
+      "unsafe": 0
+    },
+    {
+      "p": 17,
+      "eligible": 110,
+      "basic": 50,
+      "chainStrict": 50,
+      "conditioned": 0,
+      "adaptive": 0,
+      "exactAudit": 110,
+      "auditCycles": 3420,
+      "unsafe": 0
+    },
+    {
+      "p": 19,
+      "eligible": 347,
+      "basic": 179,
+      "chainStrict": 62,
+      "conditioned": 6,
+      "adaptive": 21,
+      "exactAudit": 150,
+      "auditCycles": 10224,
+      "unsafe": 7
+    },
+    {
+      "p": 23,
+      "eligible": 623,
+      "basic": 319,
+      "chainStrict": 83,
+      "conditioned": 5,
+      "adaptive": 52,
+      "exactAudit": 150,
+      "auditCycles": 14544,
+      "unsafe": 6
+    },
+    {
+      "p": 29,
+      "eligible": 1028,
+      "basic": 611,
+      "chainStrict": 177,
+      "conditioned": 13,
+      "adaptive": 73,
+      "exactAudit": 150,
+      "auditCycles": 14036,
+      "unsafe": 2
+    },
+    {
+      "p": 53,
+      "eligible": 2528,
+      "basic": 2010,
+      "chainStrict": 777,
+      "conditioned": 24,
+      "adaptive": 144,
+      "exactAudit": 150,
+      "auditCycles": 21420,
+      "unsafe": 0
+    },
+    {
+      "p": 101,
+      "eligible": 3851,
+      "basic": 3752,
+      "chainStrict": 1615,
+      "conditioned": 11,
+      "adaptive": 62,
+      "exactAudit": 150,
+      "auditCycles": 30282,
+      "unsafe": 0
+    }
+  ],
+  "examples": {
+    "chain": {
+      "p": 13,
+      "Q": [
+        9,
+        12,
+        7,
+        2
+      ],
+      "R": [
+        11,
+        6,
+        5
+      ],
+      "o": {
+        "den": 24,
+        "basic": true,
+        "best": 22,
+        "adaptive": 0,
+        "crude": 24,
+        "chosen": [
+          9,
+          9,
+          12
+        ],
+        "t": 4,
+        "fullUniform": 22,
+        "choices": [
+          [
+            "both",
+            0,
+            1
+          ],
+          [
+            "both",
+            0,
+            1
+          ],
+          [
+            "both",
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "unsafe": {
+      "p": 19,
+      "Q": [
+        18,
+        7,
+        10,
+        15
+      ],
+      "R": [
+        14,
+        9,
+        6,
+        3,
+        2,
+        11
+      ],
+      "o": {
+        "den": 24,
+        "basic": false,
+        "best": 30,
+        "adaptive": 30,
+        "crude": 40,
+        "chosen": [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": 12,
+        "fullUniform": 30,
+        "choices": [
+          [
+            "both",
+            3,
+            2
+          ],
+          [
+            "uniform"
+          ],
+          [
+            "uniform"
+          ],
+          [
+            "uniform"
+          ],
+          [
+            "uniform"
+          ],
+          [
+            "uniform"
+          ]
+        ]
+      },
+      "a": {
+        "visits": 448,
+        "bad": 8
+      }
+    },
+    "conditioned": {
+      "p": 19,
+      "Q": [
+        7,
+        6,
+        1,
+        2
+      ],
+      "R": [
+        8,
+        11,
+        4,
+        18
+      ],
+      "o": {
+        "den": 24,
+        "basic": false,
+        "best": 12,
+        "adaptive": 0,
+        "crude": 30,
+        "chosen": [
+          14,
+          19,
+          14,
+          19
+        ],
+        "t": 16,
+        "fullUniform": 24,
+        "choices": [
+          [
+            "both",
+            1,
+            3
+          ],
+          [
+            "both",
+            3,
+            1
+          ],
+          [
+            "both",
+            1,
+            3
+          ],
+          [
+            "both",
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    "adaptive": {
+      "p": 19,
+      "Q": [
+        6,
+        7,
+        18,
+        9
+      ],
+      "R": [
+        8,
+        15,
+        4,
+        17,
+        11
+      ],
+      "o": {
+        "den": 24,
+        "basic": false,
+        "best": 26,
+        "adaptive": 16,
+        "crude": 40,
+        "chosen": [
+          13,
+          16,
+          13,
+          1,
+          16
+        ],
+        "t": 2,
+        "fullUniform": 26,
+        "choices": [
+          [
+            "both",
+            1,
+            2
+          ],
+          [
+            "both",
+            2,
+            1
+          ],
+          [
+            "both",
+            1,
+            2
+          ],
+          [
+            "first",
+            0
+          ],
+          [
+            "both",
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "rows": [
+    {
+      "q": 11,
+      "eligible": 258,
+      "single": 68,
+      "multi": 72,
+      "strict": 4,
+      "denseStrict": 4
+    },
+    {
+      "q": 13,
+      "eligible": 218,
+      "single": 43,
+      "multi": 44,
+      "strict": 1,
+      "denseStrict": 1
+    },
+    {
+      "q": 17,
+      "eligible": 197,
+      "single": 17,
+      "multi": 18,
+      "strict": 1,
+      "denseStrict": 1
+    },
+    {
+      "q": 19,
+      "eligible": 191,
+      "single": 14,
+      "multi": 15,
+      "strict": 1,
+      "denseStrict": 1
+    },
+    {
+      "q": 23,
+      "eligible": 190,
+      "single": 16,
+      "multi": 16,
+      "strict": 0,
+      "denseStrict": 0
+    },
+    {
+      "q": 29,
+      "eligible": 177,
+      "single": 6,
+      "multi": 6,
+      "strict": 0,
+      "denseStrict": 0
+    },
+    {
+      "q": 43,
+      "eligible": 155,
+      "single": 6,
+      "multi": 7,
+      "strict": 1,
+      "denseStrict": 1
+    },
+    {
+      "q": 61,
+      "eligible": 146,
+      "single": 5,
+      "multi": 5,
+      "strict": 0,
+      "denseStrict": 0
+    },
+    {
+      "q": 101,
+      "eligible": 143,
+      "single": 3,
+      "multi": 3,
+      "strict": 0,
+      "denseStrict": 0
+    }
+  ],
+  "cases": 1675,
+  "audit": 545,
+  "baseInvalid": 1625,
+  "strict": {
+    "q": 11,
+    "a": [
+      8,
+      1,
+      3,
+      7,
+      9,
+      6,
+      10,
+      5,
+      2,
+      4
+    ],
+    "ps": [
+      3,
+      5,
+      7
+    ],
+    "x": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "w": [
+      4,
+      1,
+      3,
+      9,
+      7,
+      10,
+      6,
+      2,
+      5,
+      8
+    ],
+    "initialValid": false
+  },
+  "strictDense": {
+    "q": 11,
+    "a": [
+      8,
+      1,
+      3,
+      7,
+      9,
+      6,
+      10,
+      5,
+      2,
+      4
+    ],
+    "ps": [
+      3,
+      5,
+      7
+    ],
+    "x": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "w": [
+      4,
+      1,
+      3,
+      9,
+      7,
+      10,
+      6,
+      2,
+      5,
+      8
+    ],
+    "initialValid": false
+  }
+}
