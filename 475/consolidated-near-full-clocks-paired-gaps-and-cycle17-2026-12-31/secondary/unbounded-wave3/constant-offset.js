@@ -1,0 +1,4 @@
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+function frac(n,k){let r=(n-1)/2;if(k%2===0)return [k/2,r];if(k>r){let [j,q]=frac(n,n-k-1);return[q-j,q]}let t;if(3*k>=n)t=3;else{t=Math.ceil(n/k);if(t%2===0)t++}if(k*t<n||(k+1)*t>2*n)throw Error('t interval');return[(k-1)/2,(n-t)/2]}
+let count=0,max=0,steps=0;for(let n=7;n<=501;n+=2)for(let d=4;d<=n-3;d+=2){let k=d-1,[j,q]=frac(n,k),g=gcd(j,q);j/=g;q/=g;if(q>(n-1)/2||j*n<k*q||j*n>(k+1)*q)throw Error('bad fraction');let V=[],dif=[];for(let t=0;t<q;t++){let a=Math.floor(t*j*n/q),b=Math.floor((t+1)*j*n/q);V.push(a%n);dif.push(b-a);steps++}if(new Set(V).size!==q||dif.some(x=>x!==d&&x!==d-1))throw Error('bad arc');V.sort((a,b)=>a-b);for(let i=0;i<q;i++)if((V[(i+1)%q]-V[i]+n)%n<2)throw Error('adj conflict');count++;max=Math.max(max,q)}
+console.log(JSON.stringify({count,max,steps}))

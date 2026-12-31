@@ -1,0 +1,52 @@
+# Unbounded closed-cycle constraints, dependency trees, and integral fiber certificates
+
+31 Dec 2026 UTC, Josep Tormo Costa and ChatGPT native agent. Follow-on to secondary/proof.md. Mathematical necessary conditions only; no universal solution or claim of all-pattern isolation for lengths >15. 
+
+Use the same notation as the earlier closed-cycle proof: A a hypothetical cardinality-minimal zero-total counterexample, C a sum-closed cycle of compatible noninverse pairs, length m odd (even excluded by matching), indices modulo m, pi the permutation of colors a_i+a_{i+1}=a_{pi(i)}. Let E_i={i,i+1} denote edge i. The known exposure parity is i−pi(i) mod m in {1,3,...,m−2}. No nonempty matching I of edge indices has pi(I)⊂I∪(I+1), by safe simultaneous contraction (Phase155).
+
+## A. Two Hamilton permutations (unbounded)
+
+**Theorem.** Both pi and Q:i↦pi(i)−1 are single cycles on all m indices. Suppose a nonempty proper U is invariant under pi. Break it into maximal circular runs. Choose I by alternating starting at the FIRST vertex of each run, so I independent in the circular adjacency graph and U⊂I∪(I+1). Different runs separated by at least one unchosen index cannot cause adjacency. Then pi(I)⊂U, forbidden closed matching. If U invariant under Q, instead alternate starting at the LAST index of each run and moving backwards; then U+1⊂I∪(I+1), hence pi(I)⊂U+1, forbidden. A permutation with more than one orbit has such a proper invariant U. More generally, if all maximal runs of a proper nonempty U have odd lengths and pi(U)⊂U∪(U+1), alternating from their first index covers U∪(U+1), again impossible. Thus every such weakly closed U has an even run. These results are purely combinatorial, no characteristic assumption beyond the original noninverse contraction hypotheses.
+
+Hamilton alone is insufficient: m7 pi=[4,5,6,0,1,2,3] has both Hamilton permutations but an independent dependency cycle (length2). In all m≤13 prior exhaustive matching survivors, both permutations Hamilton as predicted.
+
+## B. Rooted binary dependency trees (unbounded)
+
+Expose vertex x, use alternating matching M(x) on C minus x. Exactly one edge colored x (pi permutation) is the root. For every other edge, its color lies in one and only one matched edge's endpoints; direct it to that edge. Any directed cycle would be a forbidden closed matching, so every node flows to the unique root, forming one rooted tree. Each node has at most two children, because its two endpoint labels are distinct and pi is injective. Recursively each edge output is sum of subtree leaf labels: cancel a child output with the parent input of the same label. Leaves are distinct because all source edges are disjoint; no leaf equals node's output since that output is an input of its parent outside subtree (or x outside matching at root). This yields an explicit subset exchange for every node, in any group, without solving for the labels. If some leaf is a compatible neighbor of node output (in particular adjacency on C), a forbidden-projection singleton exchange is certified by the earlier fiber lemma. Over all m exposures there are ≤m(m−1)/2 such node relations (possibly duplicates), hence at most polynomial many rules; deterministic tree traversal with list/set operations polynomial in m.
+
+For the root, its leaf set is D_x=C\T_x, where T_x=colors(M(x)). Thus |D_x|=(m+1)/2, a_x=ΣD_x, x∉D_x. Both adjacent neighbors x−1,x+1 are in D_x: M(x) selects edges i with i−x odd in 1..m−2; their offsets relative to either x-neighbor are even in 0..m−1, impossible for that neighbor's color by exposure parity. Consequently every x has singleton↔subset equal-sum rule involving BOTH neighbors, and all global zero-set projections of sums equal ±a_x are excluded. In fact every subset S⊂T_x containing x gives a forbidden fiber, replacing x by D_x (disjoint S). This direct family alone does not isolate all fibers for all patterns, even constant shifts.
+
+Equivalent alternate cycle explanation: add edge g=(x,y) to M(x) for y adjacent x. g's color points into M(x) and its unique path to root then root→g closes. Must contain unique matched edge h through y; otherwise independent cycle. Thus exactly one adjacency conflict, g/h sharing y. Shared y cannot be a color of this directed cycle (otherwise shortcut to other of g/h removes one and creates independent cycle). Summing chosen edge equations leaves 2a_y plus distinct singleton unconsumed endpoints Y equal zero, where neither neighbor of y is in Y. Since ΣC=0, singleton a_y=Σ(C\({y}∪Y)), D contains both neighbors. This follows for every y by exposing an adjacent x, independently of field size.
+
+## C. Integral fiber grouping: stronger finite certificate, no prime arithmetics
+
+Let B be the m×m integer relation matrix with row e_i+e_{i+1}−e_{pi(i)}. Let L be the lattice spanned by its rows in Z^m. Any realization of labels in ANY abelian group annihilates each relation and therefore L. If two subset indicators S,T have S−T∈L, they have exactly the same group sum. In particular masks congruent to zero have sum zero in every realization. When det B≠0, classify masks by row-vector S·adj(B) modulo |det B| (integer columns Cramer's rule). Equality of full signatures is exactly S−T∈L: multiply integer coefficients back by B. If one adjugate column has gcd of its entries and det equal1, it alone yields a surjective homomorphism to Z/|det|, vanishes on L, hence kernel L by index; primary uses this speedup. Independent verifier uses all columns and explicitly reconstructs coefficients.
+
+A **forbidden mask** is {x}∪Z or its complement, where a_x=ΣD by some certified relation, x∉D, D contains known neighbor y of x, Z disjoint x,D. It admits a same-sum mask D∪Z with singleton difference x and neighbor y. If a global zero subset E of A has E∩C in the same lattice class as forbidden mask, substitute that mask and its witness while fixing outside labels; E_1 and A\E_2 form forbidden wedge. Thus any represented nonzero lattice class which includes a forbidden mask cannot occur as projection of a zero set. If every nonzero represented class contains one, separation follows for ALL group realizations, without prime-specific calculations. If C⊊A, smaller cyclic orders and the earlier weave contradiction apply in any abelian group with safe contraction theorem. If A=C, separate proper ordering of C needed; the prime-field case through m15 is already proved by independent concrete orders in secondary/proof.md. No all-group claim for A=C made here.
+
+### Generating exchange relations
+
+Primary uses legal comb expansions: start a_x, replace current chosen label a_j by its two distinct parents under pi^{-1}(j), hold one as leaf and continue expanding the other. Branch both choices, memoize current endpoint and leaf mask, reject repeated label or reappearance of x. Any leaf representation D including a neighbor of x and not x proves the exchange exactly by telescoping equations; all labels distinct. Not every relation is needed. Independent BFS on (mask, active bit) generates equivalent rules then certifies each explicitly by integer relation coefficients. Tree rules from §B provide a polynomial-size alternative family and are even smaller.
+
+### Results and independence
+
+Main full exact enumeration of no-closed-matching rotation reps as in earlier proof, determinant Bareiss and quotient signatures:
+|m|reps|isolated|comb rules|mask incidences|
+|--:|--:|--:|--:|--:|
+|3|1|1|3|3|
+|5|2|2|20|60|
+|7|3|3|60|544|
+|9|8|8|258|7088|
+|11|42|42|2016|170880|
+|13|316|316|21852|5941888|
+|15|2832|2832|272110|243172480|
+
+All 3,204 no-match rotation reps through m15 yield fiber separation over the universal integral relation quotient; no open nonzero classes. The m15 main quotient run completed uncapped; independent prime arithmetic m15 earlier complete, separate independent INTEGRAL coefficient reconstruction presently through m13. The latter uses inverse-permutation enumeration, transformed-rotation canonical representative, dependency directed-cycle DFS, all adjugate columns with B*adj=det I exact, BFS comb rules, explicit coefficient reconstruction on every rule and each safe mask against zero or forbidden witness. Through m13 verified 24,209 distinct comb rules, 40,646 safe-mask integral certificates (39,648 same-fiber-to-conflict, 998 zero-class); exact per-size log. No unbounded assertion.
+
+Tree-rule-only alternative primary enumeration through m13 (all 372 reps) ALSO isolates every represented nonzero class. Rules per size 3,20,57,210,1348,12506; incidences 3,60,516,5664,109408,3245568. This confirms smaller polynomial-size rule family sufficient in audited scope; no general theorem about complete coverage.
+
+### Negative controls / barriers
+
+Direct binary local consensus on a single subset S insufficient: legal split/merge graph can contain nontrivial stable singleton components with nonzero integral quotient class. Example m11 pi=[4,7,1,2,10,0,5,6,3,8,9], S mask150, det103, signature [-24,3,-21,-18,97,5,102,4,-39,68,29] mod103 nonzero. No legal single split/merge and no direct comb forbidden pattern on this mask; its class nevertheless contains a conflicting mask, so full same-fiber equivalence is essential. Computed across all no-match m≤13: 2 of8 m9,27 of42 m11,276 of316 m13 patterns have such extra stable singleton components (some zero classes). Using only root relations D_x fails complete isolation already one m7 pattern (p24 lattice), all m11 and m13 patterns; e.g. constant-shift m11 det199 leaves22 nonzero classes. Both Hamilton permutations alone insufficient. The relation matrix after diagonal alternating-sign conjugation does NOT always have all nonnegative principal minors: m11 pi=[2,3,8,5,6,0,1,9,10,4,7], principal mask823 determinant−1 (same under conjugation). Therefore generic P-matrix nonsingularity proof not supported. No counterexample to #475 or to unbounded quotient isolation found; proof of all-length isolation remains open.
+
+Reproduce Node: `node lattice-main.js` (optional size arguments; m15 takes minutes), `node lattice-audit.js` (default m≤13), `node tree-main.js` (default ≤13). Logs are exact JSON arrays; primary m≤13 and m15 runs saved separately. All actual runs hosted JS, no paid resources, no public changes. New work cycles: combinatorial Hamilton theorem, binary dependency tree and root exchanges, comb closure experiments incl negative local propagation, universal lattice census, independent integral reconstruction, polynomial tree-rule refinement.
