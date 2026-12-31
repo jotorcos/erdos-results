@@ -1,0 +1,1 @@
+{"tests":1800,"interfaces":51185,"atomchecks":1803821,"width":28,"cross":75,"zero":215,"nonzero":1585,"strictComb":535,"strictBalanced":562,"strictBoth":379,"witness":{"A":[4,3,2,5],"p":7,"order":[4,2,3,5],"close":true},"restrictedNo":0,"negative":null}

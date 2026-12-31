@@ -1,0 +1,16 @@
+// Phase155. Primary exhaustive small sets + deterministic planted controls.
+let seed=155;function rng(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return Math.floor(seed/4294967296*n)}const mod=(x,p)=>(x%p+p)%p,bit=x=>31-Math.clz32(x&-x),pc=x=>{let n=0;while(x){n++;x&=x-1}return n},sum=(a,p)=>mod(a.reduce((s,x)=>s+x,0),p);
+function sums(A,p){let s=new Int32Array(1<<A.length);for(let m=1;m<s.length;m++)s[m]=mod(s[m&(m-1)]+A[bit(m)],p);return s}
+function list(A,m){return A.filter((x,i)=>m>>i&1)}
+function perms(a,cb){if(!a.length)return cb([]);a.forEach((v,i)=>perms(a.filter((_,j)=>i!==j),w=>cb([v,...w])))}
+function prefixes(a,p){let s=0;return a.map(x=>s=mod(s+x,p))}
+const out={sets:0,cliques:0,legal:0,nonZSF:0,contractedCycles:0,nonZSFCycles:0,siblingStates:0,internalOnly:0,externalOnly:0,bothSame:0,greedyPaths:0,arbitraryPrefixChecks:0,lastChecks:0,examples:[]};
+function analyze(A,p,limit){let K=(1<<A.length)-1,s=sums(A,p);if(s[K])throw Error("total");out.sets++;let atoms=[];for(let m=1;m<=K;m++)if(!s[m]&&!atoms.some(a=>(a&m)===a))atoms.push(m);let C=A.map((_,i)=>K^(1<<i));for(let e of atoms)for(let f of atoms)if(pc(e&f)===1)C[bit(e&f)]&=e|f;let done=0;
+for(let Q=1;Q<K;Q++){if(pc(Q)<2||!s[Q])continue;let ok=true;for(let m=Q;m;m&=m-1){let i=bit(m);if((Q^(1<<i))&~C[i])ok=false}if(!ok)continue;out.cliques++;let R=K^Q,t=s[Q],qa=list(A,Q),ra=list(A,R);if(ra.includes(t))continue;out.legal++;let nz=atoms.some(a=>(a&Q)===a);if(nz)out.nonZSF++;if(limit&&done++>=limit)break;
+let run=r=>{let old=prefixes([t,...r],p);if(new Set(old).size!==old.length)return;out.contractedCycles++;if(nz)out.nonZSFCycles++;let O=new Set(old);function inspect(w,u,arbitrary=false){let L=[0,...prefixes(w,p)],c=L[L.length-1],bad=[];for(let x of u){let nx=mod(c+x,p),I=L.includes(nx),E=O.has(nx);if(I||E)bad.push([x,I,E])}if(bad.length>1)throw Error(JSON.stringify({A,Q,r,w,u,bad}));out.siblingStates++;if(arbitrary)out.arbitraryPrefixChecks++;if(bad.length){let [x,I,E]=bad[0];if(I&&E)out.bothSame++;else if(I)out.internalOnly++;else out.externalOnly++}return bad.map(b=>b[0]);}
+let w=[],u=qa.slice();while(u.length>1){let z=inspect(w,u);let choices=u.filter(x=>!z.includes(x));let x=choices[rng(choices.length)];w.push(x);u=u.filter(y=>x!==y)}let prev=[0,...prefixes(w,p)];if(prev.includes(t))throw Error("last");out.lastChecks++;let order=w.concat(u,r);if(new Set(prefixes(order,p)).size!==A.length)throw Error("greedy");out.greedyPaths++;
+if(nz&&out.examples.length<3)out.examples.push({p,A,Q:qa,contracted:[t,...r],order});let random=qa.slice();for(let i=random.length-1;i;i--){let j=rng(i+1);[random[i],random[j]]=[random[j],random[i]]}for(let i=0;i<random.length-1;i++)inspect(random.slice(0,i),random.slice(i),true);
+};if(ra.length<=4)perms(ra,run);else{let r=ra.slice();for(let j=0;j<3;j++){for(let i=r.length-1;i;i--){let k=rng(i+1);[r[i],r[k]]=[r[k],r[i]]}run(r)}}}}
+for(let p of [5,7,11,13])for(let m=1;m<(1<<(p-1));m++){let A=Array.from({length:p-1},(_,i)=>i+1).filter((_,i)=>m>>i&1);if(sum(A,p)===0)analyze(A,p,0)}
+for(let p of [17,19,23,31,53,101,1009])for(let j=0;j<150;j++){let n=5+rng(6),A=[];while(A.length<n-1){let x=1+rng(p-1);if(!A.includes(x))A.push(x)}let y=mod(-sum(A,p),p);if(y&&!A.includes(y))analyze(A.concat(y),p,80)}
+console.log(JSON.stringify(out,null,2));

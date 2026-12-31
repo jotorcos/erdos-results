@@ -1,0 +1,9 @@
+{
+  "draws": 342,
+  "states": 12352,
+  "chains": 269961,
+  "covering": 1716,
+  "cycles": 3533,
+  "certified": 290,
+  "nonZSF": 145
+}

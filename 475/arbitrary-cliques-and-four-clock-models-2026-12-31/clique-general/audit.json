@@ -1,0 +1,15 @@
+{
+  "groups": 13,
+  "sets": 1388,
+  "validPairs": 10408,
+  "incompatiblePairs": 10729,
+  "cliques": 16405,
+  "nonZSFClques": 3696,
+  "cycles": 78094,
+  "nonZSFCycles": 8191,
+  "states": 395889,
+  "badInternal": 52503,
+  "badExternal": 124066,
+  "greedyChoices": 784108,
+  "fullLiteral": 466313
+}

@@ -1,0 +1,1 @@
+{"stats":{"sets":4343,"atomCliques":4975,"eligible":5750,"incompatibleZ":3651,"cycles":23534,"strictCycles":19910,"greedyChoices":24832},"fixture":{"p":11,"A":[2,7,1,5,8,10],"D":[2,1,8],"z":7,"contracted":[7,5,10],"expanded":[2,7,1,8,5,10]}}
