@@ -1,0 +1,2 @@
+# Erratum, 31 December 2026 — seam recognition scope
+The original exact-recognition claim was too broad. Exactness and the reported 1,124 cases require every merged sum to have a magnitude omitted from the base. The broader literal count is 1,392; explicit counterexample and reproducible correction: [joint erratum](../dense-recognition-erratum-2026-12-31/README.md). [External review](https://erdosproblemaday.com/submission/4v3mes). Original immutable files and hashes preserved; verdict PARTIAL pending external update.

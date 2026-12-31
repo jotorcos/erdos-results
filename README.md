@@ -6,3 +6,5 @@ Public MathMining results organized by problem. This repository contains only re
 - No #585 results have been released.
 
 No new mathematical claims are published by this migration.
+
+- [Published corrections and errata for #475](475/ERRATA.md).
