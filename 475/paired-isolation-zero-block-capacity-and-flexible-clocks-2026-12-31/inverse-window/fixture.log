@@ -1,0 +1,8 @@
+{"i":0,"w":[11,4,10,6,9,7,5],"proper":true,"direct":0,"first":null}
+{"i":1,"w":[4,10,11,6,9,7,5],"proper":false,"direct":0,"first":{"i":4,"j":2,"sign":1,"order":[1,9,7,12,5,4,10,11,6]}}
+{"i":2,"w":[4,11,6,10,9,7,5],"proper":false,"direct":0,"first":{"i":1,"j":4,"sign":1,"order":[1,11,6,10,9,12,7,5,4]}}
+{"i":3,"w":[4,11,10,9,6,7,5],"proper":false,"direct":0,"first":null}
+{"i":4,"w":[4,11,10,6,7,9,5],"proper":false,"direct":0,"first":null}
+{"i":5,"w":[4,11,10,6,9,5,7],"proper":true,"direct":0,"first":null}
+{"i":6,"w":[5,11,10,6,9,7,4],"proper":false,"direct":0,"first":{"i":1,"j":4,"sign":1,"order":[1,11,10,6,9,12,7,4,5]}}
+{"failedScopeControl":[8,3,5,7,9,11,1,4,6,10,2,12],"proper":true}

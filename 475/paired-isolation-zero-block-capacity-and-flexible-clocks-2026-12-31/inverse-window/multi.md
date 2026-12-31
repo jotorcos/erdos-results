@@ -1,0 +1,2 @@
+## Multi-defect independent control
+Four adjacent swaps of 2,324 proper residual cycles yielded 1,665 proper,579 one-pair,72 with multiple repeated pairs,8 with multiplicity≥3. Every one of 32,144 independently enumerated shortest-window comparisons agrees. 46 of the 72 multi-pair words admit an interval repair. Strict F13 parent R=(9,8,3,10,11,7,4), with TWO repeated vertex pairs, becomes proper final (1,9,8,3,12,10,11,7,4). The multiplicity≥3 controls admit no window, as proven. See multi.js and multi.json. This tests the full multiplicity theorem beyond one-swap cases.

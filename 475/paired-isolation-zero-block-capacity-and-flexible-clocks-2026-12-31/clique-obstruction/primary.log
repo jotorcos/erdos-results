@@ -1,0 +1,1 @@
+{"sets":1630,"partitions":5569,"transversals":14887,"zsf":14041,"unpaired":9504,"subsetSums":173996,"existingProper":41016,"localized":41016,"closed":2527,"localCapacity":55465,"maxH":6,"planted":[{"n":9,"atoms":3,"h":3,"transversals":54},{"n":12,"atoms":4,"h":4,"transversals":243},{"n":15,"atoms":5,"h":5,"transversals":1008},{"n":18,"atoms":6,"h":6,"transversals":4077}]}

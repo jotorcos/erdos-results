@@ -1,0 +1,1 @@
+{"sets":2668,"graphPairs":67280,"disjointComparisons":564663,"centralComparisons":11680,"mixedActive":740,"zeroAvoidance":2224,"zeroDBounds":766,"tightDBounds":39,"strictMixed":{"p":11,"A":[1,2,4,5,6,7,8],"x":7,"neighbor":[8]}}

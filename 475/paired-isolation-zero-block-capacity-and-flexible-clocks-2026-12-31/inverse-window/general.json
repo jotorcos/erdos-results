@@ -1,0 +1,9 @@
+{
+  "draws": 10880,
+  "valid": 3468,
+  "proper": 15271,
+  "improper": 1635,
+  "strictRepairs": 1558,
+  "windows": 988208,
+  "shortest": 200018
+}

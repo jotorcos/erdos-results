@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "draw": 50400,
+    "valid": 15214,
+    "windows": 626222,
+    "swapCounts": 76263,
+    "windowChecks": 15214,
+    "shortestChecks": 144950,
+    "betterWindows": 0,
+    "trapped": 3,
+    "allSwapsFailed": 0
+  },
+  "examples": {}
+}

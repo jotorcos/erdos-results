@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "draws": 15040,
+    "valid": 2324,
+    "proper": 1665,
+    "onePair": 579,
+    "multiple": 72,
+    "triple": 8,
+    "successMultiple": 46,
+    "shortest": 32144
+  },
+  "examples": {
+    "multiple": {
+      "p": 13,
+      "R": [
+        9,
+        8,
+        3,
+        10,
+        11,
+        7,
+        4
+      ],
+      "win": {
+        "i": 0,
+        "j": 3,
+        "sign": 1,
+        "order": [
+          1,
+          9,
+          8,
+          3,
+          12,
+          10,
+          11,
+          7,
+          4
+        ]
+      }
+    }
+  }
+}

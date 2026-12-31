@@ -1,0 +1,1 @@
+{'sets': 2611, 'pairs': 35208, 'edges': 10920, 'sign_checks': 27702, 'subset_sums': 25782, 'residual_zero_set_checks': 726, 'no_inverse_compatible': 729, 'forbid': 99162, 'maxd': 4, 'paired_subsum': 112, 'colorcheck': 1410}

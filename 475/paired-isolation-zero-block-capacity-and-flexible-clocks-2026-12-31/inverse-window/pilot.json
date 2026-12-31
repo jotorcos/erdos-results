@@ -1,0 +1,14 @@
+{
+  "count": {
+    "draw": 87000,
+    "valid": 1863,
+    "trap": 1863,
+    "matching": 1863,
+    "noWindow": 1863,
+    "noOne": 0,
+    "strict": 0,
+    "swapWindow": 0,
+    "noEither": 0
+  },
+  "examples": {}
+}
